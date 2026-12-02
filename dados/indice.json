@@ -1,16 +1,16 @@
 {
  "edicoes": [
+  "2026-12-02",
   "2026-12-01",
   "2026-11-30",
   "2026-11-29",
   "2026-11-28",
   "2026-11-27",
-  "2026-11-26",
-  "2026-11-25"
+  "2026-11-26"
  ],
- "ultima_tentativa": "2026-12-01T08:21-03:00",
+ "ultima_tentativa": "2026-12-02T08:19-03:00",
  "ultima_tentativa_falhou": false,
- "edicao_tentada": "2026-12-01",
+ "edicao_tentada": "2026-12-02",
  "fontes_indisponiveis": [],
  "total_fontes": 16
 }
