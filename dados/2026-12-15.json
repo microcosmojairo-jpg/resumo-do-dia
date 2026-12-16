@@ -1,0 +1,3401 @@
+{
+ "edicao": "2026-12-15",
+ "gerado_em": "2026-12-16T01:17-03:00",
+ "janela": {
+  "inicio": "2026-12-14T06:00-03:00",
+  "fim": "2026-12-15T06:00-03:00"
+ },
+ "tres_do_dia": [
+  {
+   "titulo": "'Você começou a guerra', 'não estão combatendo nazistas': a reação dos líderes europeus a Putin no G20",
+   "trecho": "G20: Daniel Sousa diz que Trump tenta 'pressionar' presidente ucraniano Líderes europeus confrontaram o presidente da Rússia, Vladimir Putin, e cobraram o fim da guerra na Ucrânia durante a reunião do G20 nos Estados Unidos. Os discursos ocorreram diante do presidente americano…",
+   "fonte_texto": "G1",
+   "cat": "mundo",
+   "hora": "2026-12-15T03:00-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/mundo/noticia/2026/12/15/voce-comecou-a-guerra-nao-estao-combatendo-nazistas-a-reacao-dos-lideres-europeus-a-putin-no-g20.ghtml",
+     "paywall": false
+    },
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/putin-defende-guerra-e-ataca-europa-ucrania-e-sancoes-na-volta-ao-g20.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Colômbia rompe relações diplomáticas com Cuba e Nicarágua",
+   "trecho": "Presidente da Colômbia diz ter sido alvo de atentado terrorista O presidente da Colômbia, Abelardo de la Espriella, rompeu nesta segunda-feira (14) as relações diplomáticas com Cuba e Nicarágua, por considerar os dois países \"regimes autoritários\". ✅ Siga o canal de notícias…",
+   "fonte_texto": "G1",
+   "cat": "mundo",
+   "hora": "2026-12-15T02:55-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/colombia-corta-gastos-em-meio-a-deficit-crescente-e-rompe-relacoes-com-cuba-e-nicaragua.shtml",
+     "paywall": true
+    },
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/mundo/noticia/2026/12/15/colombia-rompe-relacoes-diplomaticas-com-cuba-e-nicaragua.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Crise do BRB: Durigan e Celina Leão se reúnem com Banco Central, Caixa e FGC nesta terça; possível solução é mantida em segredo",
+   "trecho": "Governadora do DF, Celina Leão, em reunião com o ministro da Fazenda, Dario Durigan, na segunda (14) Washington Costa/MF O ministro da Fazenda, Dario Durigan, e a governadora do Distrito Federal, Celina Leão (PP), voltam a se reunir em Brasília na manhã desta terça-feira (15)…",
+   "fonte_texto": "G1",
+   "cat": "economia",
+   "hora": "2026-12-15T00:00-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/15/crise-do-brb-durigan-e-celina-leao-se-reunem-com-banco-central-caixa-e-fgc-nesta-terca-possivel-solucao-e-mantida-em-segredo.ghtml",
+     "paywall": false
+    },
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/financas/2026/12/ministro-da-fazenda-rejeita-compra-do-brb-pela-caixa-como-solucao-para-crise.shtml",
+     "paywall": true
+    }
+   ]
+  }
+ ],
+ "categorias": {
+  "politica": [
+   {
+    "titulo": "Salários de juízes aumentaram em 23 tribunais após decisão do STF sobre penduricalhos, diz estudo",
+    "trecho": "Os salários de magistrados aumentaram em 23 dos 40 tribunais analisados após a decisão do Supremo Tribunal Federal (STF) que estabeleceu limites para o pagamento dos chamados \"penduricalhos\". Isso é o que aponta um levantamento da Transparência Brasil, do Movimento Pessoas à…",
+    "fonte_texto": "G1",
+    "cat": "politica",
+    "hora": "2026-12-14T16:00-03:00",
+    "fontes": [
+     {
+      "nome": "G1",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/14/salarios-de-juizes-aumentaram-em-23-tribunais-apos-decisao-do-stf-sobre-penduricalhos-diz-estudo.ghtml",
+      "paywall": false
+     },
+     {
+      "nome": "Folha",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/salarios-de-juizes-subiram-em-23-tribunais-apos-decisao-do-stf-sobre-penduricalhos-aponta-estudo.shtml",
+      "paywall": true
+     }
+    ]
+   },
+   {
+    "titulo": "Lula e Trump: as arestas entre os presidentes que irão se encontrar no G20",
+    "trecho": "Os presidentes dos Estados Unidos, Donald Trump, e do Brasil, Luiz Inácio Lula da Silva (PT), falam com jornalistas antes de reunião em Kuala Lumpur. Evelyn Hockstein/Reuters Pouco mais de um mês após vencer as eleições que lhe garantiram um quarto mandato, o presidente Luiz…",
+    "fonte_texto": "G1",
+    "cat": "politica",
+    "hora": "2026-12-14T06:57-03:00",
+    "fontes": [
+     {
+      "nome": "G1",
+      "link": "https://g1.globo.com/mundo/noticia/2026/12/14/lula-e-trump-as-arestas-entre-os-presidentes-que-irao-se-encontrar-no-g20.ghtml",
+      "paywall": false
+     },
+     {
+      "nome": "BBC News Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cr894jw1j95eo?at_medium=RSS&at_campaign=rss",
+      "paywall": false
+     }
+    ]
+   }
+  ],
+  "economia": [
+   {
+    "titulo": "Dólar sobe 0,40% e fecha a R$ 5,77 com pressão externa",
+    "trecho": "O dólar fechou em alta nesta segunda-feira (14), acompanhando a valorização da moeda estadunidense no mercado internacional. A bolsa brasileira teve mais um pregão de perdas, pressionada principalmente pelas ações de mineradoras. O Ibovespa recuou quase 1%, para a faixa dos 163…",
+    "fonte_texto": "Agência Brasil",
+    "cat": "economia",
+    "hora": "2026-12-14T19:44-03:00",
+    "fontes": [
+     {
+      "nome": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-sobe-040-e-fecha-r-577-com-pressao-externa",
+      "paywall": false
+     },
+     {
+      "nome": "G1",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/14/dolar-ibovespa.ghtml",
+      "paywall": false
+     }
+    ]
+   },
+   {
+    "titulo": "Você fala, a IA faz: OpenAI lança ferramenta que controla o computador por voz e promete ser 26 vezes mais rápida que o ChatGPT",
+    "trecho": "Divulgação/OpenAI OpenAI lançou o Skydive, uma ferramenta que permite controlar o computador usando comandos de voz ou texto. Integrado ao aplicativo do ChatGPT para Mac, o recurso consegue abrir e navegar por programas, clicar em botões, digitar e executar tarefas na tela em…",
+    "fonte_texto": "G1",
+    "cat": "economia",
+    "hora": "2026-12-14T17:23-03:00",
+    "fontes": [
+     {
+      "nome": "G1",
+      "link": "https://g1.globo.com/tecnologia/noticia/2026/12/14/voce-fala-a-ia-faz-openai-lanca-ferramenta-que-controla-o-computador-por-voz-e-promete-ser-26-vezes-mais-rapida-que-o-chatgpt.ghtml",
+      "paywall": false
+     },
+     {
+      "nome": "Folha",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/openai-lanca-interface-do-chatgpt-que-promete-controlar-computador-na-velocidade-do-pensamento.shtml",
+      "paywall": true
+     }
+    ]
+   }
+  ],
+  "mundo": [
+   {
+    "titulo": "Venezuela concede anistia a cerca de 1.200 pessoas, incluindo 300 presos políticos",
+    "trecho": "EUA anunciam acordo de nova parceria militar com a Venezuela A presidente interina da Venezuela, Delcy Rodríguez, anunciou nesta segunda-feira um indulto presidencial para cerca de 1.200 pessoas. Segundo ela, todas haviam sido processadas ou condenadas por atos de violência…",
+    "fonte_texto": "G1",
+    "cat": "mundo",
+    "hora": "2026-12-14T21:42-03:00",
+    "fontes": [
+     {
+      "nome": "G1",
+      "link": "https://g1.globo.com/mundo/noticia/2026/12/14/venezuela-concede-anistia-a-cerca-de-1200-pessoas.ghtml",
+      "paywall": false
+     },
+     {
+      "nome": "Folha",
+      "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/regime-da-venezuela-anuncia-anistia-a-cerca-de-1200-pessoas-incluindo-ao-menos-300-presos-politicos.shtml",
+      "paywall": true
+     }
+    ]
+   },
+   {
+    "titulo": "Governo da Argentina anuncia que vai classificar PCC e Comando Vermelho como terroristas",
+    "trecho": "Javier Milei classifica PCC e CV como organizações terroristas O governo da Argentina anunciou nesta segunda-feira (14) que vai classificar o Primeiro Comando da Capital (PCC) e o Comando Vermelho (CV) como organizações terroristas. ✅ Siga o canal de notícias internacionais do…",
+    "fonte_texto": "G1",
+    "cat": "mundo",
+    "hora": "2026-12-14T20:45-03:00",
+    "fontes": [
+     {
+      "nome": "Estadão",
+      "link": "https://www.estadao.com.br/internacional/governo-argentina-anuncia-classificar-pcc-comando-vermelho-terroristas-npr/",
+      "paywall": true
+     },
+     {
+      "nome": "G1",
+      "link": "https://g1.globo.com/mundo/noticia/2026/12/14/governo-da-argentina-diz-que-vai-classificar-pcc-e-comando-vermelho-como-grupos-terroristas.ghtml",
+      "paywall": false
+     }
+    ]
+   },
+   {
+    "titulo": "Lula lamenta morte do cacique Raoni e decreta luto oficial de três dias; ministério destaca atuação na defesa da Amazônia",
+    "trecho": "Morre Cacique Raoni aos 94 anos O presidente Luiz Inácio Lula da Silva (PT) lamentou nesta segunda-feira (14) o falecimento do cacique Raoni Metukire, a quem chamou de \"gigante\" na defesa do meio ambiente. Aos 94 anos, Raoni foi diagnosticado com câncer no sistema digestório e…",
+    "fonte_texto": "G1",
+    "cat": "mundo",
+    "hora": "2026-12-14T18:25-03:00",
+    "fontes": [
+     {
+      "nome": "DW Brasil",
+      "link": "https://www.dw.com/pt-br/macron-lamenta-morte-do-cacique-raoni-lula-decreta-luto-de-três-dias/a-80224855?maca=bra-rss-br-all-1030-rdf",
+      "paywall": false
+     },
+     {
+      "nome": "G1",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/14/ministerio-dos-povos-indigenas-manifesta-pesar-pela-morte-de-raoni-dedicou-sua-vida-a-protecao-da-floresta-amazonica.ghtml",
+      "paywall": false
+     }
+    ]
+   }
+  ],
+  "tecnologia": [
+   {
+    "titulo": "Google lança assistente de IA que avisa sobre e-mails urgentes, organiza a agenda e executa tarefas em segundo plano",
+    "trecho": "DeepSeek, ChatGPT e Gemini: qual é a melhor inteligência artificial? O Google lançou nesta segunda-feira (14) um assistente de inteligência artificial do Gemini que pode destacar e-mails urgentes, organizar a agenda e executar tarefas em segundo plano. Ou seja, o usuário pode…",
+    "fonte_texto": "G1",
+    "cat": "tecnologia",
+    "hora": "2026-12-14T19:35-03:00",
+    "fontes": [
+     {
+      "nome": "Folha",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/google-lanca-assistente-de-ia-do-gemini-para-lidar-com-emails-e-tarefas.shtml",
+      "paywall": true
+     },
+     {
+      "nome": "G1",
+      "link": "https://g1.globo.com/tecnologia/noticia/2026/12/14/google-ia-email.ghtml",
+      "paywall": false
+     }
+    ]
+   },
+   {
+    "titulo": "Ministra Luciana Santos anuncia criação do Instituto Nacional de Inteligência Artificial no Recife",
+    "trecho": "Ministra Luciana Santos anuncia Instituto Nacional de Inteligência Artificial no Recife A ministra da Ciência, Tecnologia e Inovação, Luciana Santos, esteve no Recife nesta segunda-feira (14) para anunciar a implantação do Instituto Nacional de Inteligência Artificial (Inia)…",
+    "fonte_texto": "G1",
+    "cat": "tecnologia",
+    "hora": "2026-12-14T19:57-03:00",
+    "fontes": [
+     {
+      "nome": "G1",
+      "link": "https://g1.globo.com/pe/pernambuco/noticia/2026/12/14/ministra-luciana-santos-anuncia-criacao-do-instituto-nacional-de-inteligencia-artificial-no-recife.ghtml",
+      "paywall": false
+     }
+    ]
+   }
+  ],
+  "esportes": [
+   {
+    "titulo": "Qual o segredo dos sobreviventes da Chapecoense? Livro investiga mistérios da tragédia",
+    "trecho": "Jornalista argentino passou dez anos investigando a queda do avião que levava a equipe da Chapecoense e as circunstâncias que permitiram a sobrevivência de seis pessoas.",
+    "fonte_texto": "BBC News Brasil",
+    "cat": "esportes",
+    "hora": "2026-12-14T23:00-03:00",
+    "fontes": [
+     {
+      "nome": "Folha",
+      "link": "https://redir.folha.com.br/redir/online/esporte/rss091/*https://www1.folha.uol.com.br/esporte/2026/12/qual-o-segredo-dos-sobreviventes-da-chapecoense-livro-investiga-falhas-e-misterios-da-tragedia.shtml",
+      "paywall": true
+     },
+     {
+      "nome": "BBC News Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cmge3r3g314zo?at_medium=RSS&at_campaign=rss",
+      "paywall": false
+     }
+    ]
+   },
+   {
+    "titulo": "CBF muda regulamento de transferências de jogadores para o próximo Brasileiro",
+    "trecho": "A CBF (Confederação Brasileira de Futebol ) divulgou nesta segunda-feira (14) o regulamento para a edição de 2027 do Campeonato Brasileiro com as mudanças aprovadas em conselho com os clubes em novembro. A principal delas diz respeito a inscrição e transferência de jogadores…",
+    "fonte_texto": "Folha",
+    "cat": "esportes",
+    "hora": "2026-12-15T00:01-03:00",
+    "fontes": [
+     {
+      "nome": "Folha",
+      "link": "https://redir.folha.com.br/redir/online/esporte/rss091/*https://www1.folha.uol.com.br/esporte/2026/12/cbf-muda-regulamento-de-transferencias-de-jogadores-para-o-proximo-brasileiro.shtml",
+      "paywall": true
+     }
+    ]
+   }
+  ],
+  "bahia": [
+   {
+    "titulo": "Previsão do tempo hoje para Varzedo (BA): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+    "trecho": "Previsão do tempo hoje em Varzedo g1 A previsão do tempo para esta terça-feira (15) para Varzedo (BA) é de sol com muitas nuvens durante o dia e períodos de céu nublado. Noite com muitas nuvens. As máximas são de 33°C e as mínimas de 22°C. Clique aqui para ver a previsão em todo…",
+    "fonte_texto": "G1 Bahia",
+    "cat": "bahia",
+    "hora": "2026-12-15T04:13-03:00",
+    "fontes": [
+     {
+      "nome": "G1 Bahia",
+      "link": "https://g1.globo.com/ba/bahia/previsao-do-tempo/noticia/2026/12/15/previsao-do-tempo-hoje-para-uaua-ba-sol-com-algumas-nuvens-nao-chove.ghtml",
+      "paywall": false
+     }
+    ]
+   }
+  ]
+ },
+ "acervo": [
+  {
+   "titulo": "'Você começou a guerra', 'não estão combatendo nazistas': a reação dos líderes europeus a Putin no G20",
+   "trecho": "G20: Daniel Sousa diz que Trump tenta 'pressionar' presidente ucraniano Líderes europeus confrontaram o presidente da Rússia, Vladimir Putin, e cobraram o fim da guerra na Ucrânia durante a reunião do G20 nos Estados Unidos. Os discursos ocorreram diante do presidente americano…",
+   "fonte_texto": "G1",
+   "cat": "mundo",
+   "hora": "2026-12-15T03:00-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/mundo/noticia/2026/12/15/voce-comecou-a-guerra-nao-estao-combatendo-nazistas-a-reacao-dos-lideres-europeus-a-putin-no-g20.ghtml",
+     "paywall": false
+    },
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/putin-defende-guerra-e-ataca-europa-ucrania-e-sancoes-na-volta-ao-g20.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Colômbia rompe relações diplomáticas com Cuba e Nicarágua",
+   "trecho": "Presidente da Colômbia diz ter sido alvo de atentado terrorista O presidente da Colômbia, Abelardo de la Espriella, rompeu nesta segunda-feira (14) as relações diplomáticas com Cuba e Nicarágua, por considerar os dois países \"regimes autoritários\". ✅ Siga o canal de notícias…",
+   "fonte_texto": "G1",
+   "cat": "mundo",
+   "hora": "2026-12-15T02:55-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/colombia-corta-gastos-em-meio-a-deficit-crescente-e-rompe-relacoes-com-cuba-e-nicaragua.shtml",
+     "paywall": true
+    },
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/mundo/noticia/2026/12/15/colombia-rompe-relacoes-diplomaticas-com-cuba-e-nicaragua.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Crise do BRB: Durigan e Celina Leão se reúnem com Banco Central, Caixa e FGC nesta terça; possível solução é mantida em segredo",
+   "trecho": "Governadora do DF, Celina Leão, em reunião com o ministro da Fazenda, Dario Durigan, na segunda (14) Washington Costa/MF O ministro da Fazenda, Dario Durigan, e a governadora do Distrito Federal, Celina Leão (PP), voltam a se reunir em Brasília na manhã desta terça-feira (15)…",
+   "fonte_texto": "G1",
+   "cat": "economia",
+   "hora": "2026-12-15T00:00-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/15/crise-do-brb-durigan-e-celina-leao-se-reunem-com-banco-central-caixa-e-fgc-nesta-terca-possivel-solucao-e-mantida-em-segredo.ghtml",
+     "paywall": false
+    },
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/financas/2026/12/ministro-da-fazenda-rejeita-compra-do-brb-pela-caixa-como-solucao-para-crise.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Qual o segredo dos sobreviventes da Chapecoense? Livro investiga mistérios da tragédia",
+   "trecho": "Jornalista argentino passou dez anos investigando a queda do avião que levava a equipe da Chapecoense e as circunstâncias que permitiram a sobrevivência de seis pessoas.",
+   "fonte_texto": "BBC News Brasil",
+   "cat": "esportes",
+   "hora": "2026-12-14T23:00-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/esporte/rss091/*https://www1.folha.uol.com.br/esporte/2026/12/qual-o-segredo-dos-sobreviventes-da-chapecoense-livro-investiga-falhas-e-misterios-da-tragedia.shtml",
+     "paywall": true
+    },
+    {
+     "nome": "BBC News Brasil",
+     "link": "https://www.bbc.com/portuguese/articles/cmge3r3g314zo?at_medium=RSS&at_campaign=rss",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Venezuela concede anistia a cerca de 1.200 pessoas, incluindo 300 presos políticos",
+   "trecho": "EUA anunciam acordo de nova parceria militar com a Venezuela A presidente interina da Venezuela, Delcy Rodríguez, anunciou nesta segunda-feira um indulto presidencial para cerca de 1.200 pessoas. Segundo ela, todas haviam sido processadas ou condenadas por atos de violência…",
+   "fonte_texto": "G1",
+   "cat": "mundo",
+   "hora": "2026-12-14T21:42-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/mundo/noticia/2026/12/14/venezuela-concede-anistia-a-cerca-de-1200-pessoas.ghtml",
+     "paywall": false
+    },
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/regime-da-venezuela-anuncia-anistia-a-cerca-de-1200-pessoas-incluindo-ao-menos-300-presos-politicos.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Governo da Argentina anuncia que vai classificar PCC e Comando Vermelho como terroristas",
+   "trecho": "Javier Milei classifica PCC e CV como organizações terroristas O governo da Argentina anunciou nesta segunda-feira (14) que vai classificar o Primeiro Comando da Capital (PCC) e o Comando Vermelho (CV) como organizações terroristas. ✅ Siga o canal de notícias internacionais do…",
+   "fonte_texto": "G1",
+   "cat": "mundo",
+   "hora": "2026-12-14T20:45-03:00",
+   "fontes": [
+    {
+     "nome": "Estadão",
+     "link": "https://www.estadao.com.br/internacional/governo-argentina-anuncia-classificar-pcc-comando-vermelho-terroristas-npr/",
+     "paywall": true
+    },
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/mundo/noticia/2026/12/14/governo-da-argentina-diz-que-vai-classificar-pcc-e-comando-vermelho-como-grupos-terroristas.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Dólar sobe 0,40% e fecha a R$ 5,77 com pressão externa",
+   "trecho": "O dólar fechou em alta nesta segunda-feira (14), acompanhando a valorização da moeda estadunidense no mercado internacional. A bolsa brasileira teve mais um pregão de perdas, pressionada principalmente pelas ações de mineradoras. O Ibovespa recuou quase 1%, para a faixa dos 163…",
+   "fonte_texto": "Agência Brasil",
+   "cat": "economia",
+   "hora": "2026-12-14T19:44-03:00",
+   "fontes": [
+    {
+     "nome": "Agência Brasil",
+     "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-sobe-040-e-fecha-r-577-com-pressao-externa",
+     "paywall": false
+    },
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/economia/noticia/2026/12/14/dolar-ibovespa.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Google lança assistente de IA que avisa sobre e-mails urgentes, organiza a agenda e executa tarefas em segundo plano",
+   "trecho": "DeepSeek, ChatGPT e Gemini: qual é a melhor inteligência artificial? O Google lançou nesta segunda-feira (14) um assistente de inteligência artificial do Gemini que pode destacar e-mails urgentes, organizar a agenda e executar tarefas em segundo plano. Ou seja, o usuário pode…",
+   "fonte_texto": "G1",
+   "cat": "tecnologia",
+   "hora": "2026-12-14T19:35-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/google-lanca-assistente-de-ia-do-gemini-para-lidar-com-emails-e-tarefas.shtml",
+     "paywall": true
+    },
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/tecnologia/noticia/2026/12/14/google-ia-email.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Lula lamenta morte do cacique Raoni e decreta luto oficial de três dias; ministério destaca atuação na defesa da Amazônia",
+   "trecho": "Morre Cacique Raoni aos 94 anos O presidente Luiz Inácio Lula da Silva (PT) lamentou nesta segunda-feira (14) o falecimento do cacique Raoni Metukire, a quem chamou de \"gigante\" na defesa do meio ambiente. Aos 94 anos, Raoni foi diagnosticado com câncer no sistema digestório e…",
+   "fonte_texto": "G1",
+   "cat": "mundo",
+   "hora": "2026-12-14T18:25-03:00",
+   "fontes": [
+    {
+     "nome": "DW Brasil",
+     "link": "https://www.dw.com/pt-br/macron-lamenta-morte-do-cacique-raoni-lula-decreta-luto-de-três-dias/a-80224855?maca=bra-rss-br-all-1030-rdf",
+     "paywall": false
+    },
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/politica/noticia/2026/12/14/ministerio-dos-povos-indigenas-manifesta-pesar-pela-morte-de-raoni-dedicou-sua-vida-a-protecao-da-floresta-amazonica.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Você fala, a IA faz: OpenAI lança ferramenta que controla o computador por voz e promete ser 26 vezes mais rápida que o ChatGPT",
+   "trecho": "Divulgação/OpenAI OpenAI lançou o Skydive, uma ferramenta que permite controlar o computador usando comandos de voz ou texto. Integrado ao aplicativo do ChatGPT para Mac, o recurso consegue abrir e navegar por programas, clicar em botões, digitar e executar tarefas na tela em…",
+   "fonte_texto": "G1",
+   "cat": "economia",
+   "hora": "2026-12-14T17:23-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/tecnologia/noticia/2026/12/14/voce-fala-a-ia-faz-openai-lanca-ferramenta-que-controla-o-computador-por-voz-e-promete-ser-26-vezes-mais-rapida-que-o-chatgpt.ghtml",
+     "paywall": false
+    },
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/openai-lanca-interface-do-chatgpt-que-promete-controlar-computador-na-velocidade-do-pensamento.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Salários de juízes aumentaram em 23 tribunais após decisão do STF sobre penduricalhos, diz estudo",
+   "trecho": "Os salários de magistrados aumentaram em 23 dos 40 tribunais analisados após a decisão do Supremo Tribunal Federal (STF) que estabeleceu limites para o pagamento dos chamados \"penduricalhos\". Isso é o que aponta um levantamento da Transparência Brasil, do Movimento Pessoas à…",
+   "fonte_texto": "G1",
+   "cat": "politica",
+   "hora": "2026-12-14T16:00-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/politica/noticia/2026/12/14/salarios-de-juizes-aumentaram-em-23-tribunais-apos-decisao-do-stf-sobre-penduricalhos-diz-estudo.ghtml",
+     "paywall": false
+    },
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/salarios-de-juizes-subiram-em-23-tribunais-apos-decisao-do-stf-sobre-penduricalhos-aponta-estudo.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Extrema direita vai participar da transição de poder na Espanha a convite de Feijóo",
+   "trecho": "O vencedor das eleições e provável futuro primeiro-ministro da Espanha, Alberto Núñez Feijóo, anunciou nesta segunda-feira (14) que o Vox aceitou sua proposta para \"participar\" da transição de poder com o governo socialista. A decisão representa mais um sinal da aproximação…",
+   "fonte_texto": "RFI Brasil",
+   "cat": "mundo",
+   "hora": "2026-12-14T14:52-03:00",
+   "fontes": [
+    {
+     "nome": "RFI Brasil",
+     "link": "https://www.rfi.fr/br/europa/20261214-extrema-direita-vai-participar-da-transi%C3%A7%C3%A3o-de-poder-na-espanha-a-convite-de-feij%C3%B3o",
+     "paywall": false
+    },
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/mundo/noticia/2026/12/14/feijoo-conservador-diz-que-extrema-direita-participara-transicao-de-poder-espanha.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "G20: leia o discurso do presidente Lula na íntegra",
+   "trecho": "aceitar tarifaço é aceitar comércio como arma, diz lula no g20 O presidente Luiz Inácio Lula da Silva (PT) discursou nesta segunda-feira (14) durante reunião do G20, em Miami, nos Estados Unidos. ASSISTA a transmissão ao vivo no g1. Leia a íntegra do discurso: \"Esta é a nona…",
+   "fonte_texto": "G1",
+   "cat": "mundo",
+   "hora": "2026-12-14T14:23-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/lula-discursa-no-g20-sob-presidencia-de-trump-e-critica-tarifaco-e-guerras.shtml",
+     "paywall": true
+    },
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/politica/noticia/2026/12/14/g20-veja-discurso-do-presidente-lula-na-integra.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Reino Unido acusa Rússia de ataque cibernético contra sua infraestrutura energética e promete resposta; Kremlin nega",
+   "trecho": "Andy Burnham AP Photo/Kin Cheung, Pool O Reino Unido acusou a Rússia nesta segunda-feira (14) de ter realizado um ataque contra sua infraestrutura energética em junho, afirmou o primeiro-ministro britânico, Andy Burnham. O governo russo negou. Segundo ele, seu governo tem \"quase…",
+   "fonte_texto": "G1",
+   "cat": "mundo",
+   "hora": "2026-12-14T09:07-03:00",
+   "fontes": [
+    {
+     "nome": "DW Brasil",
+     "link": "https://www.dw.com/pt-br/reino-unido-acusa-rússia-de-ataque-cibernético-contra-setor-energético/a-80218905?maca=bra-rss-br-all-1030-rdf",
+     "paywall": false
+    },
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/mundo/noticia/2026/12/14/reino-unido-acusa-russia-ataque-cibernetico-infraestrutura-energetica.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Lula e Trump: as arestas entre os presidentes que irão se encontrar no G20",
+   "trecho": "Os presidentes dos Estados Unidos, Donald Trump, e do Brasil, Luiz Inácio Lula da Silva (PT), falam com jornalistas antes de reunião em Kuala Lumpur. Evelyn Hockstein/Reuters Pouco mais de um mês após vencer as eleições que lhe garantiram um quarto mandato, o presidente Luiz…",
+   "fonte_texto": "G1",
+   "cat": "politica",
+   "hora": "2026-12-14T06:57-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/mundo/noticia/2026/12/14/lula-e-trump-as-arestas-entre-os-presidentes-que-irao-se-encontrar-no-g20.ghtml",
+     "paywall": false
+    },
+    {
+     "nome": "BBC News Brasil",
+     "link": "https://www.bbc.com/portuguese/articles/cr894jw1j95eo?at_medium=RSS&at_campaign=rss",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Visita de chefe da diplomacia europeia marca guinada nas relações externas do novo governo de Israel",
+   "trecho": "A chefe da diplomacia da União Europeia, Kaja Kallas, deve visitar Jerusalém para abrir uma nova etapa nas relações com Israel após a posse de Gadi Eisenkot. A viagem marca a tentativa israelense de superar o isolamento agravado durante o governo de Benjamin Netanyahu. O…",
+   "fonte_texto": "RFI Brasil",
+   "cat": "mundo",
+   "hora": "2026-12-15T05:50-03:00",
+   "fontes": [
+    {
+     "nome": "RFI Brasil",
+     "link": "https://www.rfi.fr/br/mundo/20261215-visita-de-chefe-da-diplomacia-europeia-marca-guinada-nas-rela%C3%A7%C3%B5es-externas-do-novo-governo-de-israel",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "China habilita mais sete unidades de carnes para exportação",
+   "trecho": "O governo da China habilitou mais sete unidades brasileiras para exportação de carnes ao seu mercado. A Administração-Geral de Aduanas da China (GACC) informou, na sexta-feira (11/12), que a permissão inclui três unidades produtoras de carne bovina, três de carne de aves e uma…",
+   "fonte_texto": "Globo Rural",
+   "cat": "agro",
+   "hora": "2026-12-15T05:10-03:00",
+   "fontes": [
+    {
+     "nome": "Globo Rural",
+     "link": "https://globorural.globo.com/negocios/noticia/2026/12/china-habilita-mais-sete-unidades-de-carnes-para-exportacao.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Assembleia da JBS vota nomeação de Wesley Filho como CEO",
+   "trecho": "A assembleia geral extraordinária da JBS N.V., marcada para esta terça-feira (15/12), em Amsterdã, na Holanda, irá colocar em votação propostas que enfrentam objeções de alguns investidores da companhia, que apontam um enfraquecimento dos mecanismos de governança corporativa…",
+   "fonte_texto": "Globo Rural",
+   "cat": "agro",
+   "hora": "2026-12-15T05:08-03:00",
+   "fontes": [
+    {
+     "nome": "Globo Rural",
+     "link": "https://globorural.globo.com/negocios/noticia/2026/12/assembleia-da-jbs-vota-nomeacao-de-wesley-filho-como-ceo.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "App deixa mais preciso exame para controle de verminose em cabras",
+   "trecho": "Uma tecnologia desenvolvida pela Embrapa Caprinos e Ovinos, em Sobral (CE), promete auxiliar produtores na detecção de uma das principais doenças da atividade: as verminoses, que podem causar mortandade de 30% em rebanhos infectados. Em parceria com a Universidade Federal do…",
+   "fonte_texto": "Globo Rural",
+   "cat": "agro",
+   "hora": "2026-12-15T05:06-03:00",
+   "fontes": [
+    {
+     "nome": "Globo Rural",
+     "link": "https://globorural.globo.com/tecnologia-e-inovacao/noticia/2026/12/app-deixa-mais-preciso-exame-para-controle-de-verminose-em-cabras.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Crédito rural a juros livres cai mais de 50%",
+   "trecho": "A concessão de crédito rural a juros livres para médios e grandes produtores caiu mais de 50% nos cinco primeiros meses da safra 2026/27 na comparação com o período no ciclo anterior. De julho a novembro deste ano foram contratados R$ 27,6 bilhões. Um ano antes, foram R$ 56,5…",
+   "fonte_texto": "Globo Rural",
+   "cat": "agro",
+   "hora": "2026-12-15T05:02-03:00",
+   "fontes": [
+    {
+     "nome": "Globo Rural",
+     "link": "https://globorural.globo.com/credito-e-investimento/noticia/2026/12/credito-rural-a-juros-livres-cai-mais-de-50percent.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Policial usa arma de choque 3 vezes contra idosa nos EUA; caso gera revolta em cidade de Oklahoma",
+   "trecho": "Policial usa spray de pimenta e arma de choque contra idosa de 70 anos A truculência de um policial causou revolta em uma pequena cidade do estado de Oklahoma, nos Estados Unidos. O agente usou spray de pimenta e uma arma de choque três vezes contra uma idosa durante uma…",
+   "fonte_texto": "G1",
+   "cat": "mundo",
+   "hora": "2026-12-15T05:00-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/mundo/noticia/2026/12/15/cidade-dos-eua-fica-sem-policiais-apos-agente-atacar-idosa-de-70-anos-com-spray-de-pimenta-e-arma-de-choque.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Margens do agro podem melhorar em 2027, mas juro alto dificulta expansão",
+   "trecho": "Após um ano de aperto nas margens de boa parte dos produtores rurais, 2027 começará com muitas incertezas, mas uma perspectiva de alívio para alguns segmentos. A alta dos preços de commodities, como soja, milho, açúcar e algodão, e a desvalorização cambial favorecem uma receita…",
+   "fonte_texto": "Globo Rural",
+   "cat": "agro",
+   "hora": "2026-12-15T05:00-03:00",
+   "fontes": [
+    {
+     "nome": "Globo Rural",
+     "link": "https://globorural.globo.com/economia/noticia/2026/12/margens-do-agro-podem-melhorar-em-2027-mas-juro-alto-dificulta-expansao.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Previsão do tempo hoje para Varzedo (BA): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+   "trecho": "Previsão do tempo hoje em Varzedo g1 A previsão do tempo para esta terça-feira (15) para Varzedo (BA) é de sol com muitas nuvens durante o dia e períodos de céu nublado. Noite com muitas nuvens. As máximas são de 33°C e as mínimas de 22°C. Clique aqui para ver a previsão em todo…",
+   "fonte_texto": "G1 Bahia",
+   "cat": "bahia",
+   "hora": "2026-12-15T04:13-03:00",
+   "fontes": [
+    {
+     "nome": "G1 Bahia",
+     "link": "https://g1.globo.com/ba/bahia/previsao-do-tempo/noticia/2026/12/15/previsao-do-tempo-hoje-para-uaua-ba-sol-com-algumas-nuvens-nao-chove.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Cidade de 'O Poderoso Chefão' quer acabar com turismo macabro e selfies em túmulos de mafiosos",
+   "trecho": "Cena de 'O Poderoso Chefão', de Francis Ford Coppola. Paramount Pictures/Divulgação Corleone, cidade italiana que dá sobrenome ao protagonista de \"O Poderoso Chefão\", quer pôr fim a uma prática que o prefeito classificou como \"turismo macabro\": posar para fotos nos túmulos de…",
+   "fonte_texto": "G1",
+   "cat": "mundo",
+   "hora": "2026-12-15T04:00-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/mundo/noticia/2026/12/15/cidade-de-o-poderoso-chefao-quer-acabar-com-turismo-macabro-e-selfies-em-tumulos-de-mafiosos.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "PSOL não terá candidato à presidência da Câmara de SP pelo segundo ano",
+   "trecho": "O PSOL não lançará candidato à presidência da Câmara Municipal de São Paulo pelo segundo ano consecutivo e deve se abster na eleição da Mesa Diretora, marcada para esta terça-feira (15) . Leia mais (12/15/2026 - 04h00)",
+   "fonte_texto": "Folha",
+   "cat": "politica",
+   "hora": "2026-12-15T04:00-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/psol-nao-tera-candidato-a-presidencia-da-camara-de-sp-pelo-segundo-ano.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Cost-sharing doméstico: reembolsos intragrupo se sujeitarão a IBS/CBS?",
+   "trecho": "Os acordos de rateio de custos e despesas (cost-sharing) são utilizados por grupos econômicos para centralizar estruturas administrativas e repartir seus custos entre as empresas participantes. Leia mais (12/15/2026 - 04h00)",
+   "fonte_texto": "Folha",
+   "cat": "economia",
+   "hora": "2026-12-15T04:00-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/blogs/que-imposto-e-esse/2026/12/cost-sharing-domestico-reembolsos-intragrupo-se-sujeitarao-a-ibscbs.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Servidores relatam surpresa e avaliam ir ao STF contra trava de gastos com pessoal aprovada em PEC",
+   "trecho": "As entidades que representam os servidores públicos foram pegas de surpresa a regra que limita o crescimento dos gastos com pessoal , aprovada na PEC (Proposta de Emenda à Constituição) do ajuste fiscal. O trecho foi incluído em uma emenda do senador Rogério Marinho ( PL -RN)…",
+   "fonte_texto": "Folha",
+   "cat": "economia",
+   "hora": "2026-12-15T04:00-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/servidores-relatam-surpresa-e-avaliam-ir-ao-stf-contra-trava-de-gastos-com-pessoal-aprovada-em-pec.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Warren Buffett deixa mais de US$ 180 milhões em presentes de despedida para amigos e familiares",
+   "trecho": "Warren Buffett deixou mais de US$ 180 milhões (R$ 1 bi) para alguns familiares, amigos e funcionários, reservando uma pequena parcela de sua vasta fortuna para pessoas próximas e de confiança, embora tenha doado quase todo o seu patrimônio à caridade. Leia mais (12/15/2026…",
+   "fonte_texto": "Folha",
+   "cat": "economia",
+   "hora": "2026-12-15T04:00-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/warren-buffett-deixa-mais-de-us-180-milhoes-em-presentes-de-despedida-para-amigos-e-familiares.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Acordo de US$ 11 bi expõe batalha do Japão pela consolidação da cadeia de fornecimento de chips",
+   "trecho": "Um acordo de US$ 11 bilhões (R$ 63,4 bi) no setor de materiais para semicondutores expôs os desafios de consolidar uma das indústrias mais estratégicas do Japão , em meio à crescente pressão da China e de outros concorrentes. Leia mais (12/15/2026 - 04h00)",
+   "fonte_texto": "Folha",
+   "cat": "economia",
+   "hora": "2026-12-15T04:00-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/acordo-de-us-11-bi-expoe-batalha-do-japao-pela-consolidacao-da-cadeia-de-fornecimento-de-chips.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Reino Unido flexibiliza regras para combustível sustentável de aviação após pressão de aéreas",
+   "trecho": "Ministros do Reino Unido flexibilizaram as regras para combustíveis sustentáveis de aviação após companhias aéreas alertarem que os planos de transição lhes custariam bilhões de libras . Leia mais (12/15/2026 - 04h00)",
+   "fonte_texto": "Folha",
+   "cat": "economia",
+   "hora": "2026-12-15T04:00-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/economia-sustentavel/2026/12/reino-unido-flexibiliza-regras-para-combustivel-sustentavel-de-aviacao-apos-pressao-de-aereas.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Joel Jota, dono do podcast mais escutado do ano, vai de Mano Brown a André Valadão",
+   "trecho": "Quando Joel Moraes Santos Junior, 45 , era pequeno e queria acompanhar o pai na pescaria dos finais de semana, escutava que, então, era bom que aprendesse a nadar. \"Foi assim que eu comecei, para não me afogar.\" Leia mais (12/15/2026 - 04h00)",
+   "fonte_texto": "Folha",
+   "cat": "economia",
+   "hora": "2026-12-15T04:00-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/joel-jota-dono-do-podcast-mais-escutado-do-ano-vai-de-mano-brown-a-andre-valadao.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Bancos de Wall Street estão otimistas com a Anthropic após fim do período de silêncio",
+   "trecho": "Os bancos de Wall Street iniciaram, quase por unanimidade, a cobertura da Anthropic com fortes recomendações de \"compra\", após dividirem mais de meio bilhão de dólares em comissões por seu trabalho no IPO (oferta pública inicial) do laboratório de inteligência artificial . Leia…",
+   "fonte_texto": "Folha",
+   "cat": "economia",
+   "hora": "2026-12-15T04:00-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/financas/2026/12/bancos-de-wall-street-estao-otimistas-com-a-anthropic-apos-fim-do-periodo-de-silencio.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "UE pede investigação por terrorismo em explosão de fábrica de armas na Sérvia",
+   "trecho": "O comissário de defesa da União Europeia afirmou que a Sérvia deveria investigar se as enormes explosões ocorridas no sábado em uma fábrica de armamentos foram resultado de \" terrorismo \" patrocinado por um Estado, enquanto o país busca identificar as causas da tragédia que…",
+   "fonte_texto": "Folha",
+   "cat": "mundo",
+   "hora": "2026-12-15T04:00-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/ue-pede-investigacao-por-terrorismo-em-explosao-de-fabrica-de-armas-na-servia.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Festa da firma: sou obrigado a participar? Veja como recusar o convite sem prejudicar a carreira",
+   "trecho": "A confraternização da empresa é um evento social para integrar e motivar colaboradores fora do ambiente de trabalho. Reprodução/Unsplash Dezembro chegou e, com ele, as tradicionais confraternizações de fim de ano. Além dos happy hours e amigos secretos, muitas empresas organizam…",
+   "fonte_texto": "G1",
+   "cat": "economia",
+   "hora": "2026-12-15T03:00-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/15/festa-da-firma-sou-obrigado-a-participar.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "VÍDEO: você usa pouco o carro? Veja quanto paga por cada saída da garagem",
+   "trecho": "Você usa pouco o carro? Veja quanto paga por cada saída da garagem Deixar o carro na garagem economiza combustível, mas não reduz despesas como IPVA e seguro. Ter um carro \"só para passear\" envolve custos que podem passar despercebidos e assustar na hora de fazer as contas. Para…",
+   "fonte_texto": "G1",
+   "cat": "economia",
+   "hora": "2026-12-15T02:00-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/carros/noticia/2026/12/15/video-voce-usa-pouco-o-carro-veja-quanto-paga-por-cada-saida-da-garagem.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Pesquisa indica medidas para proteger florestas plantadas dos efeitos do El Niño",
+   "trecho": "Diferentemente das lavouras anuais, cujos ciclos permitem a renovação a cada safra, os cultivos florestais mantêm investimentos no campo por anos ou décadas até a colheita, aumentando o tempo de exposição a variações climáticas. Sob a influência do El Niño, a variabilidade impõe…",
+   "fonte_texto": "Globo Rural",
+   "cat": "agro",
+   "hora": "2026-12-15T01:00-03:00",
+   "fontes": [
+    {
+     "nome": "Globo Rural",
+     "link": "https://globorural.globo.com/clima/noticia/2026/12/pesquisa-indica-medidas-para-proteger-florestas-plantadas-dos-efeitos-do-el-nino.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Atuação de Viviane Barci para Master dependia de aval de Moraes, indica diálogo",
+   "trecho": "Mensagens extraídas pela Polícia Federal do celular de Daniel Vorcaro indicam que parte da atuação da advogada Viviane Barci de Moraes em favor do Banco Master passava por autorização prévia do ministro do STF (Supremo Tribunal Federal) Alexandre de Moraes , com quem ela é…",
+   "fonte_texto": "Folha",
+   "cat": "politica",
+   "hora": "2026-12-15T00:01-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/atuacao-de-viviane-barci-para-master-dependia-de-aval-de-moraes-indica-dialogo.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "CBF muda regulamento de transferências de jogadores para o próximo Brasileiro",
+   "trecho": "A CBF (Confederação Brasileira de Futebol ) divulgou nesta segunda-feira (14) o regulamento para a edição de 2027 do Campeonato Brasileiro com as mudanças aprovadas em conselho com os clubes em novembro. A principal delas diz respeito a inscrição e transferência de jogadores…",
+   "fonte_texto": "Folha",
+   "cat": "esportes",
+   "hora": "2026-12-15T00:01-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/esporte/rss091/*https://www1.folha.uol.com.br/esporte/2026/12/cbf-muda-regulamento-de-transferencias-de-jogadores-para-o-proximo-brasileiro.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "STF conclui julgamento sobre a implementação da escala 5x2; transição para a nova jornada de trabalho começa nesta quarta",
+   "trecho": "STF forma maioria para manter início da escala 5x2 nesta quarta-feira (16) O Supremo Tribunal Federal (STF) concluiu o julgamento de quatro ações que questionavam a regra de transição para o início da nova jornada de trabalho na escala 5x2. O relator Flávio Dino e os ministros…",
+   "fonte_texto": "G1",
+   "cat": "politica",
+   "hora": "2026-12-15T00:00-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/politica/noticia/2026/12/15/julgamento-no-stf-sobre-prazo-para-implementacao-da-escala-5x2-termina-nesta-terca-feira-placar-e-de-3x0-por-inicio-na-quarta.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Mais da metade dos brasileiros fecha o mês sem dinheiro ou no vermelho, diz pesquisa",
+   "trecho": "55% dos brasileiros fecham o mês sem dinheiro Mais da metade dos brasileiros (55%) chega ao fim do mês sem dinheiro sobrando ou sem conseguir pagar todas as contas. O dado é de uma pesquisa da MindMiners, divulgada com exclusividade pelo g1. A pesquisa ouviu 1.600 pessoas com 18…",
+   "fonte_texto": "G1",
+   "cat": "economia",
+   "hora": "2026-12-15T00:00-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/economia/noticia/2026/12/15/mais-da-metade-dos-brasileiros-fecha-o-mes-sem-dinheiro-ou-no-vermelho-diz-pesquisa.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Último sorteio da Mega-Sena antes da Mega da Virada pode pagar R$ 16 milhões nesta terça; g1 transmite ao vivo",
+   "trecho": "Como funciona a Mega-Sena? O concurso 3.098 da Mega-Sena pode pagar um prêmio de R$ 16 milhões para os apostadores que acertarem as seis dezenas. O sorteio ocorre a partir das 21h desta terça-feira (15), em São Paulo. No concurso do último domingo (13), ninguém levou a faixa…",
+   "fonte_texto": "G1",
+   "cat": "economia",
+   "hora": "2026-12-15T00:00-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/loterias/noticia/2026/12/15/ultimo-sorteio-da-mega-sena-antes-da-mega-da-virada-pode-pagar-r-16-milhoes-nesta-terca-g1-transmite-ao-vivo.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "De estátua gigante a garrafas d'água: Trump espalha imagem e marca pessoal pelo G20",
+   "trecho": "Nome e imagem de Trump estão por todo lado no G20 Uma estátua dourada de 4,6 metros de altura, garrafas de água mineral com o próprio nome e até guardanapos com o brasão da família. O presidente dos Estados Unidos, Donald Trump, fez questão de deixar a marca pessoal por todos os…",
+   "fonte_texto": "G1",
+   "cat": "mundo",
+   "hora": "2026-12-15T00:00-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/mundo/noticia/2026/12/15/de-estatua-gigante-a-garrafas-dagua-trump-espalha-imagem-e-marca-pessoal-pelo-g20.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Pressão fiscal e economia fraca afastam Brasil do grau de investimento, dizem agências",
+   "trecho": "O pacote fiscal anunciado pelo governo e aprovado pelo Congresso nesta sexta-feira (11) é insuficiente para estabilizar a dívida pública, e o Brasil, por enquanto, está na direção contrária do caminho necessário para recuperar o grau de investimento perdido durante a crise de…",
+   "fonte_texto": "Folha",
+   "cat": "economia",
+   "hora": "2026-12-14T23:00-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/pressao-fiscal-e-economia-fraca-afastam-brasil-do-grau-de-investimento-dizem-agencias.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Volkswagen Caminhões e Ônibus mira licitações públicas com van Tempest",
+   "trecho": "A Volkswagen Caminhões e Ônibus (VWCO) vai concorrer em licitações promovidas por órgãos públicos com o utilitário Tempest , que é importado da China e vendido no mercado doméstico há pouco mais de um mês nas versões furgão, van de passageiros e chassi-cabine. Os governos estão…",
+   "fonte_texto": "Folha",
+   "cat": "economia",
+   "hora": "2026-12-14T23:00-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/volkswagen-caminhoes-e-onibus-mira-licitacoes-publicas-com-van-tempest.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Montadoras tradicionais compram peças chinesas para enfrentar importação de carros da própria China",
+   "trecho": "Diante da pressão das importações de veículos chineses , montadoras tradicionais instaladas no Brasil têm recorrido à compra de peças da própria China para encarar a concorrência dos carros semimontados que desembarcam no país. Adotada para preservar as vendas, a prática tem…",
+   "fonte_texto": "Folha",
+   "cat": "economia",
+   "hora": "2026-12-14T23:00-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/montadoras-tradicionais-compram-pecas-chinesas-para-enfrentar-importacao-de-carros-da-propria-china.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "PEC permite a governo adiar pagamentos de precatórios, e críticos falam em 'fura-fila' para concessionárias",
+   "trecho": "A PEC do ajuste fiscal criou mecanismos que permitem ao governo suspender pagamentos de precatórios , negociar descontos com credores e adiar a quitação de dívidas judiciais após uma avaliação de conformidade. Leia mais (12/14/2026 - 23h00)",
+   "fonte_texto": "Folha",
+   "cat": "economia",
+   "hora": "2026-12-14T23:00-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/pec-permite-a-governo-adiar-pagamentos-de-precatorios-e-criticos-falam-em-fura-fila-para-concessionarias.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Argo X abre nova fase da Fiat no Brasil, que renovará Pulse, Fastback e Strada",
+   "trecho": "Com a chegada do novo hatch compacto Argo X , a Fiat inicia uma nova família de modelos no Brasil. Os próximos lançamentos devem ocorrer entre 2027 e 2028. Leia mais (12/14/2026 - 23h00)",
+   "fonte_texto": "Folha",
+   "cat": "economia",
+   "hora": "2026-12-14T23:00-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/argo-x-abre-nova-fase-da-fiat-no-brasil-que-renovara-pulse-fastback-e-strada.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Brasil não estabelece critérios para destinar recursos da Cide Digital ao jornalismo, ao contrário de outros países",
+   "trecho": "O Brasil segue uma tendência mundial ao aprovar uma taxa sobre as big techs destinada a financiar jornalismo . No entanto, ao contrário de países como Austrália, Canadá e Áustria, não definiu critérios objetivos para a destinação dos recursos. Leia mais (12/14/2026 - 23h00)",
+   "fonte_texto": "Folha",
+   "cat": "economia",
+   "hora": "2026-12-14T23:00-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/brasil-nao-estabelece-criterios-para-destinar-recursos-da-cide-digital-ao-jornalismo-ao-contrario-de-outros-paises.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Livro retrata Londres como uma capital onde se inventa até a riqueza",
+   "trecho": "Às 2h23 de 29 de novembro de 2019, uma câmera de segurança do prédio do MI6 , o serviço secreto britânico, registrou um jovem na varanda de um edifício de luxo, do outro lado do rio Tâmisa. Ele caminhou de uma extremidade à outra e saltou. Tinha 19 anos e se chamava Zac…",
+   "fonte_texto": "Folha",
+   "cat": "mundo",
+   "hora": "2026-12-14T23:00-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/livro-retrata-londres-como-uma-capital-onde-se-inventa-ate-a-riqueza.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Prefeito de Cannes dispara nas pesquisas e ameaça duelo entre Le Pen e Mélenchon na França",
+   "trecho": "Até setembro, David Lisnard era um nome de rodapé na disputa pela sucessão de Emmanuel Macron na França , com 2% a 3,5% das intenções de voto. Na última terça-feira (8), uma pesquisa do instituto Odoxa mostrou o prefeito de Cannes, 57, derrotando a ultradireitista Marine Le Pen…",
+   "fonte_texto": "Folha",
+   "cat": "mundo",
+   "hora": "2026-12-14T23:00-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/prefeito-de-cannes-dispara-nas-pesquisas-e-ameaca-duelo-entre-le-pen-e-melenchon-na-franca.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Morte de chinês no metrô de NY leva EUA a rediscutirem maioridade penal",
+   "trecho": "A morte do imigrante chinês Jacky Liang , 42, espancado por três adolescentes no metrô na cidade de Nova York , gerou novo debate sobre a maioridade penal no estado e no país. O presidente Donald Trump tem politizado o tema. Leia mais (12/14/2026 - 23h00)",
+   "fonte_texto": "Folha",
+   "cat": "mundo",
+   "hora": "2026-12-14T23:00-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/morte-de-chines-no-metro-de-ny-leva-eua-a-rediscutirem-maioridade-penal.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Coreia do Norte diz que vai ampliar arsenal nuclear e coloca Japão na lista de alvos",
+   "trecho": "A Coreia do Norte planeja revisar suas metas de expansão nuclear em resposta às crescentes ameaças militares dos Estados Unidos , da Coreia do Sul e do Japão , informou nesta segunda (14) a agência estatal KCNA, citando um dirigente do Partido dos Trabalhadores da Coreia, que…",
+   "fonte_texto": "Folha",
+   "cat": "mundo",
+   "hora": "2026-12-14T22:01-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/coreia-do-norte-diz-que-vai-ampliar-arsenal-nuclear-e-coloca-japao-na-lista-de-alvos.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Orçamento 2027: Governo propõe reduzir verbas de Pé-de-Meia, Farmácia Popular e custeio após PEC",
+   "trecho": "",
+   "fonte_texto": "Estadão",
+   "cat": "economia",
+   "hora": "2026-12-14T21:15-03:00",
+   "fontes": [
+    {
+     "nome": "Estadão",
+     "link": "https://www.estadao.com.br/economia/orcamento-2027-governo-propoe-reduzir-verbas-de-pe-de-meia-farmacia-popular-e-custeio-apos-pec/",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "AGU pede a Fachin que afastamento de Andrei da PF seja julgado pelo plenário do STF",
+   "trecho": "A AGU (Advocacia-Geral da União) pediu nesta segunda-feira (14) ao presidente do STF (Supremo Tribunal Federal), Edson Fachin , que o afastamento do diretor-geral da Polícia Federal , Andrei Rodrigues , e do diretor de Inteligência, Leandro Almada, seja julgado pelo plenário da…",
+   "fonte_texto": "Folha",
+   "cat": "politica",
+   "hora": "2026-12-14T20:53-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/agu-pede-a-fachin-que-afastamento-de-andrei-da-pf-seja-julgado-pelo-plenario-do-stf.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Governo Lula cria grupo para propor 'cultura de paz' nos estádios de futebol com torcidas organizadas",
+   "trecho": "Torcidas durante a partida entre Palmeiras e Grêmio, pela final da Copa do Brasil de 2026, em Brasília Rafael Ribeiro/CBF O governo federal oficializou nesta segunda-feira (14) a criação de um grupo de trabalho com torcidas organizadas de clubes de futebol. A missão, segundo o…",
+   "fonte_texto": "G1",
+   "cat": "politica",
+   "hora": "2026-12-14T20:42-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/politica/noticia/2026/12/14/governo-federal-debate-torcidas-organizadas-futebol.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Copa do Mundo feminina 2027 tem 1 milhão de ingressos vendidos",
+   "trecho": "A Copa do Mundo feminina de 2027 atingiu a marca de 1 milhão de ingressos vendidos. Segundo a Fifa, o número foi alcançado após nove horas de vendas nesta segunda-feira (14), quando a comercialização foi retomada. O total inclui as entradas negociadas na primeira fase, realizada…",
+   "fonte_texto": "Folha",
+   "cat": "esportes",
+   "hora": "2026-12-14T20:39-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/esporte/rss091/*https://www1.folha.uol.com.br/esporte/2026/12/copa-do-mundo-feminina-2027-tem-1-milhao-de-ingressos-vendidos.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Acionistas do grupo de mídia de Trump aprovam união com empresa de fusão nuclear",
+   "trecho": "A proposta do grupo de mídia da família Trump de se fundir com uma empresa deficitária de fusão nuclear foi aprovada pelos acionistas, marcando a mais recente guinada da companhia por trás da rede social Truth Social. Leia mais (12/14/2026 - 20h20)",
+   "fonte_texto": "Folha",
+   "cat": "economia",
+   "hora": "2026-12-14T20:20-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/acionistas-do-grupo-de-midia-de-trump-aprovam-uniao-com-empresa-de-fusao-nuclear.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Após morte de Raoni, imprensa mundial destaca legado de sua luta",
+   "trecho": "Veículos estrangeiros exaltam trajetória do cacique Kayapó e seu combate de décadas em defesa dos povos indígenas e pela Amazônia.",
+   "fonte_texto": "DW Brasil",
+   "cat": "mundo",
+   "hora": "2026-12-14T20:18-03:00",
+   "fontes": [
+    {
+     "nome": "DW Brasil",
+     "link": "https://www.dw.com/pt-br/após-morte-de-raoni-imprensa-mundial-destaca-legado-de-sua-luta/a-80225149?maca=bra-rss-br-all-1030-rdf",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Israel busca reaproximação diplomática com Brasil e outros países após saída de Netanyahu",
+   "trecho": "O novo governo de Israel deu início a uma mobilização diplomática para reconstruir as relações do país com parceiros históricos que dele se distanciaram durante a gestão de Binyamin Netanyahu . O movimento, encabeçado pelo novo chanceler, Yair Lapid, teve nesta segunda-feira…",
+   "fonte_texto": "Folha",
+   "cat": "mundo",
+   "hora": "2026-12-14T20:08-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/israel-busca-reaproximacao-diplomatica-com-brasil-e-outros-paises-apos-saida-de-netanyahu.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Calderano encerra 2026 com título inédito para o país no WTT Finals",
+   "trecho": "Após iniciar a temporada como vice-líder do ranking mundial, o mesatenista brasileiro fechou 2026 com o título inédito para o Brasil na disputa de simples masculina do WTT Finals, torneio que reúne os 16 melhores da temporada. Na final disputada no último domingo (14), em Hong…",
+   "fonte_texto": "Agência Brasil",
+   "cat": "esportes",
+   "hora": "2026-12-14T20:01-03:00",
+   "fontes": [
+    {
+     "nome": "Agência Brasil",
+     "link": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/calderano-encerra-2026-com-titulo-inedito-para-o-pais-no-wtt-finals",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Ministra Luciana Santos anuncia criação do Instituto Nacional de Inteligência Artificial no Recife",
+   "trecho": "Ministra Luciana Santos anuncia Instituto Nacional de Inteligência Artificial no Recife A ministra da Ciência, Tecnologia e Inovação, Luciana Santos, esteve no Recife nesta segunda-feira (14) para anunciar a implantação do Instituto Nacional de Inteligência Artificial (Inia)…",
+   "fonte_texto": "G1",
+   "cat": "tecnologia",
+   "hora": "2026-12-14T19:57-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/pe/pernambuco/noticia/2026/12/14/ministra-luciana-santos-anuncia-criacao-do-instituto-nacional-de-inteligencia-artificial-no-recife.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Santander prevê desaceleração da economia em 2027 e mantém renda fixa como principal aposta",
+   "trecho": "O Santander prevê desaceleração da economia brasileira em 2027 , com possibilidade de recessão técnica no início do ano, inflação ainda pressionada e juros elevados por mais tempo. Leia mais (12/14/2026 - 19h54)",
+   "fonte_texto": "Folha",
+   "cat": "economia",
+   "hora": "2026-12-14T19:54-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/santander-preve-desaceleracao-da-economia-em-2027-e-mantem-renda-fixa-como-principal-aposta.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Produtores de MT vendem 99,5% da colheita de soja do ciclo 2025/26",
+   "trecho": "Produtores de soja de Mato Grosso venderam 99,54% da safra 2025/26. É o que informa, nesta segunda-feira (14/12), o Instituto de Economia Agropecuária do Estado (Imea). Os números mostram um avanço de 0,81 ponto percentual em comparação com um mês atrás e um ritmo 1,08 ponto…",
+   "fonte_texto": "Globo Rural",
+   "cat": "agro",
+   "hora": "2026-12-14T19:50-03:00",
+   "fontes": [
+    {
+     "nome": "Globo Rural",
+     "link": "https://globorural.globo.com/agricultura/soja/noticia/2026/12/produtores-de-mt-vendem-995percent-da-colheita-de-soja-do-ciclo-202526.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Mercado Livre aumenta preço de assinaturas em até 40%; veja quanto vai custar cada plano",
+   "trecho": "Operação logística do Mercado Livre Mercado Livre O Mercado Livre está aumentando em até 40% os preços dos planos de assinatura do Meli+ no Brasil. Os novos valores começaram a valer em 3 de dezembro para novos clientes e serão aplicados aos assinantes atuais a partir de 2027…",
+   "fonte_texto": "G1",
+   "cat": "economia",
+   "hora": "2026-12-14T19:49-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/economia/noticia/2026/12/14/mercado-livre-plano.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Moraes nega suspender denúncia contra Flávio por calúnia a Lula; senador negocia acordo com PGR",
+   "trecho": "Presidente Lula e senador Flávio Bolsonaro (PL-RJ) Paulo Pinto e Joédson Alves/Agencia Brasil O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), negou o pedido da defesa do senador Flávio Bolsonaro (PL-RJ) para suspender denúncia apresentada pela…",
+   "fonte_texto": "G1",
+   "cat": "politica",
+   "hora": "2026-12-14T19:47-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/politica/noticia/2026/12/14/moraes-nega-suspender-denuncia-contra-flavio-por-calunia-a-lula-senador-negocia-acordo-com-pgr.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Influenciador é morto a tiros durante transmissão ao vivo no México",
+   "trecho": "O influenciador Carlos Aguilar foi morto durante transmissão ao vivo em que divulgava promoção de bonés. Reprodução/TikTok/La Gorreria Irapuato Um influenciador e empresário mexicano foi baleado e morto enquanto fazia uma transmissão ao vivo de uma promoção em sua loja, no…",
+   "fonte_texto": "G1",
+   "cat": "mundo",
+   "hora": "2026-12-14T19:32-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/mundo/noticia/2026/12/14/influenciador-e-morto-a-tiros-durante-transmissao-ao-vivo-enquanto-anunciava-promocao-de-bones.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Alckmin se reúne com Motta e Alcolumbre para discutir projeto contra supersalários",
+   "trecho": "O presidente em exercício Geraldo Alckmin (PSB) se reuniu nesta segunda-feira (14) com o presidente do Senado, Davi Alcolumbre (União-AP), e com o presidente da Câmara, Hugo Motta (Republicanos-PB), para discutir o projeto contra os chamados supersalários – remunerações de…",
+   "fonte_texto": "G1",
+   "cat": "politica",
+   "hora": "2026-12-14T19:26-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/politica/noticia/2026/12/14/alckmin-se-reune-com-motta-e-alcolumbre-para-discutir-projeto-contra-supersalarios.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Após pedido de cúpula do Congresso, STF retira processo contra Van Hattem da pauta",
+   "trecho": "A Primeira Turma do STF (Supremo Tribunal Federal) retirou de pauta o processo contra o deputado Marcel van Hattem (Novo-RS). O adiamento ocorre após um pedido feito pela cúpula do Congresso. Leia mais (12/14/2026 - 19h15)",
+   "fonte_texto": "Folha",
+   "cat": "politica",
+   "hora": "2026-12-14T19:15-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/apos-pedido-de-cupula-do-congresso-stf-retira-processo-contra-van-hattem-da-pauta.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "STF tem maioria para extinguir ação que pede segundo turno ao governo do RJ",
+   "trecho": "",
+   "fonte_texto": "Estadão",
+   "cat": "politica",
+   "hora": "2026-12-14T19:05-03:00",
+   "fontes": [
+    {
+     "nome": "Estadão",
+     "link": "https://www.estadao.com.br/politica/stf-placar-extinguir-acao-segundo-turno-governo-rj-nprp/",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Melhor mouse Bluetooth da Logitech: 10 modelos para comprar em 2026",
+   "trecho": "Guia reúne os melhores mouses Bluetooth da Logitech disponíveis no Brasil para produtividade, mobilidade e ergonomia, com análise de recursos, preços e indicações de uso Melhor mouse Bluetooth da Logitech: 10 modelos para comprar em 2026",
+   "fonte_texto": "Tecnoblog",
+   "cat": "tecnologia",
+   "hora": "2026-12-14T19:04-03:00",
+   "fontes": [
+    {
+     "nome": "Tecnoblog",
+     "link": "https://tecnoblog.net/guias/melhor-mouse-redragon/",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Navio com diesel russo que seguia para os EUA muda rota e deve descarregar no Brasil",
+   "trecho": "O navio-tanque Agioi Fanendes, que transporta diesel russo, está programado para descarregar no Sul do Brasil na próxima semana, segundo dados portuários, cerca de duas semanas após ter deixado a costa dos Estados Unidos . Leia mais (12/14/2026 - 19h00)",
+   "fonte_texto": "Folha",
+   "cat": "economia",
+   "hora": "2026-12-14T19:00-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/navio-com-diesel-russo-que-seguia-para-os-eua-muda-rota-e-deve-descarregar-no-brasil.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Samsung registra nome “Z Flex” e reacende expectativa por celular de tela enrolável",
+   "trecho": "Pedidos feitos em quatro mercados incluem smartphones entre os produtos protegidos. Samsung registra nome “Z Flex” e reacende expectativa por celular de tela enrolável",
+   "fonte_texto": "Tecnoblog",
+   "cat": "tecnologia",
+   "hora": "2026-12-14T19:00-03:00",
+   "fontes": [
+    {
+     "nome": "Tecnoblog",
+     "link": "https://tecnoblog.net/noticias/samsung-registra-nome-z-flex-e-reacende-expectativa-por-celular-de-tela-enrolavel/",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Alexandre Silveira terá conversa com Lula antes de saída de Minas e Energia",
+   "trecho": "O ministro de Minas e Energia, Alexandre Silveira (PSD), ainda deve ter uma conversa com Lula (PT) nesta semana antes de o presidente anunciar se o petista Rui Costa comandará a pasta no ano que vem. Leia mais (12/14/2026 - 18h56)",
+   "fonte_texto": "Folha",
+   "cat": "politica",
+   "hora": "2026-12-14T18:56-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/alexandre-silveira-tera-conversa-com-lula-antes-de-saida-de-minas-e-energia.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Adolescente de 17 anos acusado de matar chinês no metrô de Nova York será julgado como adulto",
+   "trecho": "Pessoas prestam homenagem a Liang Jiecai durante uma vigília em sua memória na estação de metrô Fort Hamilton Parkway, em Nova York, no sábado (12 de dezembro de 2026), onde ele foi espancado. Andres Kudacki / AP O adolescente de 17 anos acusado de homicídio pela morte de um…",
+   "fonte_texto": "G1",
+   "cat": "mundo",
+   "hora": "2026-12-14T18:55-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/mundo/noticia/2026/12/14/adolescente-de-17-anos-acusado-de-matar-chines-no-metro-de-nova-york-sera-julgado-como-adulto.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Safra 2026/2027: desperdício de energia pode comprometer margens do produtor rural",
+   "trecho": "Com a aproximação da colheita da safra de verão, o controle dos custos operacionais ganha ainda mais relevância para o agronegócio brasileiro. Segundo o segundo levantamento da Companhia Nacional de Abastecimento (Conab), divulgado em novembro, o país deverá produzir 366,1…",
+   "fonte_texto": "Globo Rural",
+   "cat": "agro",
+   "hora": "2026-12-14T18:39-03:00",
+   "fontes": [
+    {
+     "nome": "Globo Rural",
+     "link": "https://globorural.globo.com/conteudo-de-marca/pressworks/noticia/2026/12/safra-20262027-desperdicio-de-energia-pode-comprometer-margens-do-produtor-rural-1.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Palmeiras fecha ano como o time que mais entrou em campo nas principais ligas",
+   "trecho": "Eliminado pelo sul-africano Mamelodi Sundowns na semifinal da Copa Intercontinental , o Palmeiras pagou um preço alto por ter avançado às fases finais de todos os torneios que disputou na temporada, com uma maratona de jogos que causou um importante desgaste físico aos atletas…",
+   "fonte_texto": "Folha",
+   "cat": "esportes",
+   "hora": "2026-12-14T18:30-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/esporte/rss091/*https://www1.folha.uol.com.br/esporte/2026/12/palmeiras-fecha-ano-como-o-time-que-mais-entrou-em-campo-nas-principais-ligas.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "'A gente está disposto a cooperar', diz Tarcísio ao elogiar novo Ministério da Segurança Pública de Lula",
+   "trecho": "O governador de São Paulo, Tarcísio de Freitas (Republicanos), durante lançamento da 'Operação Verão', nesta sexta-feira, 11 de dezembro de 2026. Pablo Jacob/GESP O governador de São Paulo, Tarcísio de Freitas (Republicanos), afirmou nesta segunda-feira (14) que está disposto a…",
+   "fonte_texto": "G1",
+   "cat": "politica",
+   "hora": "2026-12-14T18:28-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/14/a-gente-esta-disposto-a-cooperar-diz-tarcisio-ao-elogiar-novo-ministerio-da-seguranca-publica-de-lula.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "De olho em união com MDB, tucanos tentam adiar saída do Cidadania de federação",
+   "trecho": "Embora a federação formada por PSDB e Cidadania caminhe para extinção, porque ambos os partidos já negociam alianças com outras siglas partidárias, membros do PSDB procuraram a direção do Cidadania para tentar manter as duas legendas unidas ao menos por mais alguns meses. Leia…",
+   "fonte_texto": "Folha",
+   "cat": "politica",
+   "hora": "2026-12-14T18:25-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/de-olho-em-uniao-com-mdb-tucanos-tentam-adiar-saida-do-cidadania-de-federacao.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Lula convida presidente do partido de Tarcísio de Freitas para ministério",
+   "trecho": "O presidente Lula ( PT ) convidou o deputado federal e presidente do Republicanos , Marcos Pereira (SP), para ser ministro de Portos e Aeroportos de seu governo. Ele ainda não deu uma resposta definitiva ao convite, segundo relataram à Folha pessoas a par da discussão. Leia mais…",
+   "fonte_texto": "Folha",
+   "cat": "politica",
+   "hora": "2026-12-14T18:13-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-convida-presidente-do-partido-de-tarcisio-de-freitas-para-ministerio.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Marco Aurélio, do Prerrogativas, vira favorito para Ministério da Justiça, dizem aliados de Lula",
+   "trecho": "Aliados do presidente Lula (PT) apontam o advogado Marco Aurélio de Carvalho como favorito para assumir o Ministério da Justiça. Segundo interlocutores, Lula avalia o nome do coordenador do grupo Prerrogativas para assumir a pasta após seu desmembramento para a criação do…",
+   "fonte_texto": "Folha",
+   "cat": "politica",
+   "hora": "2026-12-14T18:10-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/marco-aurelio-do-prerrogativas-vira-favorito-para-ministerio-da-justica-dizem-aliados-de-lula.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "SP amplia programa Muralha Paulista e mantém exigência de marca chinesa",
+   "trecho": "A Secretaria da Segurança Pública de São Paulo recebe nesta terça-feira (15) propostas para ampliar o sistema de reconhecimento facial do Muralha Paulista , vitrine do governo na área de segurança pública. Leia mais (12/14/2026 - 18h05)",
+   "fonte_texto": "Folha",
+   "cat": "politica",
+   "hora": "2026-12-14T18:05-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/sp-amplia-programa-muralha-paulista-e-mantem-exigencia-de-marca-chinesa.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Não tenha(o) medo da morte",
+   "trecho": "A morte encerra a existência. Por sua vez, morrer é diferente. Morrer pode ser entendido como um processo que atravessa boa parte da existência e no qual podemos perder gradualmente a vitalidade sem que nosso organismo deixe de funcionar. Acredito que uma das grandes tragédias…",
+   "fonte_texto": "Folha",
+   "cat": "economia",
+   "hora": "2026-12-14T18:00-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/michael-franca/2026/12/nao-tenhao-medo-da-morte.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Por que você precisa de um planejamento financeiro, mesmo que já invista bem?",
+   "trecho": "Imagine que você pretenda construir uma casa. Mesmo que já possua vários imóveis, tenha experiência com construções e saiba identificar os melhores materiais, dificilmente iniciaria uma obra sem um projeto. Afinal, é preciso definir o que deseja construir, quanto pretende gastar…",
+   "fonte_texto": "Folha",
+   "cat": "economia",
+   "hora": "2026-12-14T18:00-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/blogs/de-grao-em-grao/2026/12/por-que-voce-precisa-de-um-planejamento-financeiro-mesmo-que-ja-invista-bem.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Espanha conquista o título da Copa do Mundo de vela no Rio de Janeiro",
+   "trecho": "A Espanha levantou a taça da segunda edição Copa do Mundo de Vela (SSL Gold Cup 2026) no Rio de Janeiro. No último domingo (13), a equipe ibérica venceu a regata final na Baía de Guanabara, que reuniu as quatro melhores seleções entre 40 nações participantes. Os franceses…",
+   "fonte_texto": "Agência Brasil",
+   "cat": "esportes",
+   "hora": "2026-12-14T18:00-03:00",
+   "fontes": [
+    {
+     "nome": "Agência Brasil",
+     "link": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/espanha-conquista-titulo-da-copa-do-mundo-de-vela-no-rio-de-janeiro",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Frente fria provoca temporais em três regiões do país nesta terça-feira; veja a previsão",
+   "trecho": "A frente fria associada a um sistema de baixa pressão entre o Uruguai e o Rio Grande do Sul avança pelo Sul nesta terça-feira (15/12), provocando chuva forte e risco de temporais, segundo o Instituto Nacional de Meteorologia (Inmet). As instabilidades atingem principalmente o…",
+   "fonte_texto": "Globo Rural",
+   "cat": "agro",
+   "hora": "2026-12-14T17:43-03:00",
+   "fontes": [
+    {
+     "nome": "Globo Rural",
+     "link": "https://globorural.globo.com/previsao-do-tempo/noticia/2026/12/frente-fria-provoca-temporais-em-tres-regioes-do-pais-nesta-terca-feira-veja-a-previsao.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Crise do BRB: governadora do DF se reúne com Durigan e Trabuco e fala em 'convergência' por 'solução definitiva'",
+   "trecho": "Crise do BRB: Celina Leão fala após reunião com Durigan e Trabuco A governadora reeleita do Distrito Federal, Celina Leão (PP), se reuniu nesta segunda-feira (14) com o ministro da Fazenda, Dario Durigan, e com o futuro ministro Luiz Carlos Trabuco para tratar das possíveis…",
+   "fonte_texto": "G1",
+   "cat": "economia",
+   "hora": "2026-12-14T17:31-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/14/crise-do-brb-governadora-do-df-se-reune-com-durigan-e-trabuco-e-fala-em-convergencia-e-solucao-definitiva.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Fundos de hedge entram na mira de reguladores por riscos ao mercado de títulos públicos",
+   "trecho": "Reguladores globais devem intensificar a fiscalização das operações de fundos de hedge nos mercados de títulos da dívida pública. Para isso, pretendem coletar mais dados sobre seis aspectos considerados entre os maiores riscos para o sistema financeiro. Leia mais (12/14/2026…",
+   "fonte_texto": "Folha",
+   "cat": "economia",
+   "hora": "2026-12-14T17:18-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/financas/2026/12/fundos-de-hedge-entram-na-mira-de-reguladores-por-riscos-ao-mercado-de-titulos-publicos.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Preços de soja e trigo caem na bolsa de Chicago",
+   "trecho": "Os preços da soja e do trigo iniciaram a semana em queda na bolsa de Chicago. Em tendência contrária, o milho fechou com leves altas nos contratos mais negociados. A sessão desta segunda-feira (14/12) teve a liquidação dos contratos dos cereais para dezembro de 2026. O primeiro…",
+   "fonte_texto": "Globo Rural",
+   "cat": "agro",
+   "hora": "2026-12-14T17:08-03:00",
+   "fontes": [
+    {
+     "nome": "Globo Rural",
+     "link": "https://globorural.globo.com/cotacoes/noticia/2026/12/precos-de-soja-e-trigo-caem-na-bolsa-de-chicago.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "'Perco um amigo', diz presidente francês Emmanuel Macron ao homenagear cacique Raoni",
+   "trecho": "A morte nesta segunda-feira (14) do cacique Raoni Metuktire, um dos maiores símbolos da defesa da Amazônia, provocou homenagens dentro e fora do Brasil. O legado do chefe indígena foi celebrado, e sua atuação foi apontada como um exemplo de perseverança.",
+   "fonte_texto": "RFI Brasil",
+   "cat": "mundo",
+   "hora": "2026-12-14T17:07-03:00",
+   "fontes": [
+    {
+     "nome": "RFI Brasil",
+     "link": "https://www.rfi.fr/br/fran%C3%A7a/20261214-perco-um-amigo-diz-presidente-franc%C3%AAs-emmanuel-macron-ao-homenagear-cacique-raoni",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Cacau e açúcar sobem na bolsa de Nova York",
+   "trecho": "A segunda-feira (14/12) foi de baixa para a maior parte das commodities agrícolas negociadas na bolsa de Nova York. Os destaques de alta foram o açúcar e o cacau. As demais encerraram a sessão no terreno negativo. O preço do açúcar para março do ano que vem fechou em alta de…",
+   "fonte_texto": "Globo Rural",
+   "cat": "agro",
+   "hora": "2026-12-14T17:02-03:00",
+   "fontes": [
+    {
+     "nome": "Globo Rural",
+     "link": "https://globorural.globo.com/cotacoes/noticia/2026/12/cacau-e-acucar-sobem-na-bolsa-de-nova-york.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Ex-dono da Reag diz à PF ter emprestado US$ 100 mil para filha de Jaques Wagner",
+   "trecho": "O fundador e ex-dono da Reag , João Carlos Mansur, afirmou em depoimento à Polícia Federal que bancou um empréstimo de US$ 100 mil (R$ 576 mil, na cotação atual) para a filha do senador Jaques Wagner ( PT -BA) a pedido do então sócio do Banco Master , Augusto Lima. Leia mais…",
+   "fonte_texto": "Folha",
+   "cat": "economia",
+   "hora": "2026-12-14T17:00-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/financas/2026/12/ex-dono-da-reag-diz-a-pf-ter-emprestado-us-100-mil-para-filha-de-jaques-wagner.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Exportação do agronegócio atinge US$ 1,35 trilhão em uma década",
+   "trecho": "Dependendo do comportamento deste mês, a balança comercial do agronegócio deverá terminar 2026 com exportações entre US$ 175 bilhões e US$ 177 bilhões, um montante recorde. Até novembro , os dados do Ministério da Agricultura indicam US$ 165 bilhões. A média dos meses de…",
+   "fonte_texto": "Folha",
+   "cat": "economia",
+   "hora": "2026-12-14T17:00-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/vaivem/2026/12/exportacao-do-agronegocio-atinge-us-135-trilhao-em-uma-decada.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Gemini repete ChatGPT e integra agente de IA para trabalhar sozinho",
+   "trecho": "Novo agente de IA do Google reúne conversas e tarefas no mesmo chat. Integração permite que IA aja de forma autônoma em segundo plano. Gemini repete ChatGPT e integra agente de IA para trabalhar sozinho",
+   "fonte_texto": "Tecnoblog",
+   "cat": "tecnologia",
+   "hora": "2026-12-14T16:58-03:00",
+   "fontes": [
+    {
+     "nome": "Tecnoblog",
+     "link": "https://tecnoblog.net/noticias/gemini-repete-chatgpt-e-integra-agente-de-ia-para-trabalhar-sozinho/",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Tarcísio remaneja R$ 1 bilhão para cobrir Previdência e pagar 13º de aposentados em SP",
+   "trecho": "O governador Tarcísio de Freitas (Republicanos) determinou a transferência de R$ 1 bilhão à SPPrev ( São Paulo Previdência) para cobrir o pagamento do 13º salário de aposentados e pensionistas do estado. Leia mais (12/14/2026 - 16h57)",
+   "fonte_texto": "Folha",
+   "cat": "politica",
+   "hora": "2026-12-14T16:57-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/com-deficit-tarcisio-remaneja-r-1-bilhao-para-previdencia-pagar-13o-de-aposentados-em-sp.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Fim da 6x1 e tributária fazem operadora do Porto de Santos reajustar em 15,6% seus serviços",
+   "trecho": "A Bandeirantes Deicmar, empresa fruto da fusão entre a Bandeirantes Logística Integrada e a Deicmar, duas operadoras tradicionais do Porto de Santos , anunciou por meio de comunicado a seus clientes o reajuste anual de 15,65% no preço cobrado por todos os seus serviços, válido a…",
+   "fonte_texto": "Folha",
+   "cat": "economia",
+   "hora": "2026-12-14T16:56-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/painelsa/2026/12/fim-da-6x1-e-tributaria-fazem-operadora-do-portos-de-santos-reajustar-em-156-seus-servicos.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Como células de outros seres humanos vivem dentro de você — e moldam a sua saúde",
+   "trecho": "As chamadas células quiméricas podem oferecer novas pistas sobre nossa herança genética e o funcionamento do corpo humano",
+   "fonte_texto": "BBC News Brasil",
+   "cat": "mundo",
+   "hora": "2026-12-14T16:45-03:00",
+   "fontes": [
+    {
+     "nome": "BBC News Brasil",
+     "link": "https://www.bbc.com/portuguese/articles/c6742kwl7gwpo?at_medium=RSS&at_campaign=rss",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Raoni 'ancestralizou' e caminhará na 'memória': lideranças políticas e imprensa internacional repercutem morte de líder indígena",
+   "trecho": "Cacique Raoni morreu as 94 anos REUTERS/Ueslei Marcelino Uma das lideranças indígenas mais importantes do Brasil, o cacique Raoni Metuktire foi lembrado pela imprensa internacional, lideranças políticas e familiares nesta segunda-feira (14/12), logo após a notícia de sua morte…",
+   "fonte_texto": "G1",
+   "cat": "mundo",
+   "hora": "2026-12-14T16:43-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/meio-ambiente/noticia/2026/12/14/raoni-ancestralizou-e-caminhara-na-memoria-liderancas-politicas-e-imprensa-internacional-repercutem-morte-de-lider-indigena.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "'Lacuna difícil de preencher' e 'legado de coragem': Motta e Alcolumbre lamentam morte de Raoni",
+   "trecho": "Morre Cacique Raoni aos 94 anos O presidente da Câmara dos Deputados, Hugo Motta (Republicanos-PB), lamentou em suas redes sociais na tarde desta segunda-feira (14) a morte do cacique Raoni Metuktire, liderança indígena do povo Kayapó mundialmente conhecida. \"Hoje é um dia…",
+   "fonte_texto": "G1",
+   "cat": "politica",
+   "hora": "2026-12-14T16:36-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/politica/noticia/2026/12/14/repercussao-morte-raoni-presidentes-poderes.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "PT lança núcleo de influenciadores com missão de formar base política e mobilização nas redes",
+   "trecho": "O PT lança nesta segunda-feira (14) o núcleo de influenciadores do partido. Em minuta que será divulgada, a legenda afirma que a proposta do grupo é \"aproximar militantes, fortalecer vínculos com diretórios e movimentos e fazer a militância participar da construção de decisões\"…",
+   "fonte_texto": "Folha",
+   "cat": "politica",
+   "hora": "2026-12-14T16:31-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/pt-lanca-nucleo-de-influenciadores-com-missao-de-formar-base-politica-e-mobilizacao-nas-redes.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Brasil propõe estudos de integração ferroviária a presidentes de Bolívia e Uruguai",
+   "trecho": "O ministro dos Transportes, George Santoro , participou nesta segunda-feira (14), em Tarija, na Bolívia, da cúpula do Urupabol, grupo formado por Uruguai, Paraguai e Bolívia. Ele se reuniu com os presidentes boliviano, Rodrigo Paz, e uruguaio, Yamandú Orsi, e com o…",
+   "fonte_texto": "Folha",
+   "cat": "politica",
+   "hora": "2026-12-14T16:29-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/brasil-propoe-estudos-de-integracao-ferroviaria-a-presidentes-de-bolivia-e-uruguai.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Empresa de 'house flipping' vê interesse por operação saltar 255% em um ano",
+   "trecho": "A Trade Imobiliário, empresa de \"house flipping\" -que é uma estratégia de adquirir imóveis abaixo do preço do mercado para reformar e revender no curto prazo-, diz que esse tipo de operação ganhou tração entre investidores individuais e grupos de sócios neste ano. Somente no…",
+   "fonte_texto": "Folha",
+   "cat": "economia",
+   "hora": "2026-12-14T16:13-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/painelsa/2026/12/empresa-de-house-flipping-ve-interesse-por-operacao-saltar-255-em-um-ano.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Circle, dona da criptomoeda USDC, pede licença ao Banco Central para atuar no Brasil",
+   "trecho": "Brasília, 10/07/2024 - Prédio do Banco Central do Brasil. Raphael Ribeiro/BCB A fintech norte-americana Circle Internet Group solicitou ao Banco Central uma licença para atuar como prestadora de serviços de ativos virtuais no Brasil. A empresa também planeja abrir um escritório…",
+   "fonte_texto": "G1",
+   "cat": "economia",
+   "hora": "2026-12-14T16:05-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/economia/noticia/2026/12/14/dona-de-uma-das-maiores-stablecoins-do-mundo-circle-pede-licenca-ao-bc-e-prepara-escritorio-no-brasil.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Morre o cacique Raoni, voz global da luta indígena e da natureza",
+   "trecho": "Líder do povo Kayapó foi por décadas a principal voz da Amazônia no mundo e costumava ser recebido como chefe de Estado no exterior.",
+   "fonte_texto": "DW Brasil",
+   "cat": "mundo",
+   "hora": "2026-12-14T16:03-03:00",
+   "fontes": [
+    {
+     "nome": "DW Brasil",
+     "link": "https://www.dw.com/pt-br/morre-o-cacique-raoni-voz-global-da-luta-indígena-e-da-natureza/a-54264770?maca=bra-rss-br-all-1030-rdf",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Frente de Consumidores cobra de Lula redução da tarifa de Itaipu, que influencia a conta de luz",
+   "trecho": "Especialistas em energia voltam a cobrar do governo brasileiro que a tarifa da usina binacional de Itaipu seja fixada de acordo com os critérios estabelecidos no Tratado Binacional , firmado entre Brasil e Paraguai, e deixe de bancar obras públicas e projetos socioambientais…",
+   "fonte_texto": "Folha",
+   "cat": "economia",
+   "hora": "2026-12-14T16:02-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/frente-de-consumidores-cobra-de-lula-reducao-da-tarifa-de-itaipu-que-influencia-a-conta-de-luz.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Lula convida Cristina Kirchner e deve chamar todos os ex-presidentes da Argentina para posse, mas ignora Milei",
+   "trecho": "O presidente Lula convidou a ex-presidente da Argentina Cristina Kirchner para a posse presidencial, que ocorrerá em 5 de janeiro. Leia mais (12/14/2026 - 15h59)",
+   "fonte_texto": "Folha",
+   "cat": "mundo",
+   "hora": "2026-12-14T15:59-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/colunas/monicabergamo/2026/12/lula-convida-cristina-kirchner-e-deve-chamar-todos-os-ex-presidentes-da-argentina-para-posse.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Raoni levou Amazônia ao centro do debate global e transformou Paris em tribuna da causa indígena",
+   "trecho": "Poucas lideranças indígenas alcançaram projeção internacional tão ampla quanto o brasileiro Raoni Metuktire, cacique do povo Kayapó, conhecido por sua atuação em defesa da Amazônia e dos direitos indígenas. Com seu botoque labial característico, Raoni se tornou uma das…",
+   "fonte_texto": "RFI Brasil",
+   "cat": "mundo",
+   "hora": "2026-12-14T15:56-03:00",
+   "fontes": [
+    {
+     "nome": "RFI Brasil",
+     "link": "https://www.rfi.fr/br/podcasts/reportagem/20261214-raoni-levou-amaz%C3%B4nia-ao-centro-do-debate-global-e-transformou-paris-em-tribuna-da-causa-ind%C3%ADgena",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Macron lamenta morte de Raoni: 'O mundo perde um grande defensor da Amazônia'",
+   "trecho": "'Raoni era um ícone do indigenismo, um símbolo na luta dos povos indígenas', diz Merval O presidente da França, Emmanuel Macron, foi às redes sociais lamentar a morte do cacique Raoni Metuktire nesta segunda-feira (14). Segundo ele, o mundo perdeu \"um grande defensor da…",
+   "fonte_texto": "G1",
+   "cat": "mundo",
+   "hora": "2026-12-14T15:53-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/mundo/noticia/2026/12/14/macron-lamenta-morte-de-cacique-raoni.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Motorola Razr 27 está a caminho do Brasil",
+   "trecho": "Smartphone dobrável flip foi homologado pela Anatel e pode estrear em janeiro. Modelo deve ter especificações semelhantes às do antecessor Razr 70. Motorola Razr 27 está a caminho do Brasil",
+   "fonte_texto": "Tecnoblog",
+   "cat": "tecnologia",
+   "hora": "2026-12-14T15:47-03:00",
+   "fontes": [
+    {
+     "nome": "Tecnoblog",
+     "link": "https://tecnoblog.net/noticias/motorola-razr-27-esta-a-caminho-do-brasil/",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Como cacique Raoni fez com que o resto do mundo passasse a se importar com a Amazônia",
+   "trecho": "Cacique do povo Kayapó se tornou uma das principais lideranças indígenas do mundo e símbolo da luta pela preservação da Amazônia e pelos direitos dos povos originários.",
+   "fonte_texto": "BBC News Brasil",
+   "cat": "mundo",
+   "hora": "2026-12-14T15:44-03:00",
+   "fontes": [
+    {
+     "nome": "BBC News Brasil",
+     "link": "https://www.bbc.com/portuguese/articles/c6pw0zxxkn7o?at_medium=RSS&at_campaign=rss",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Nova versão do Zabbix traz mais recursos e soluções para monitoramento de mercado",
+   "trecho": "Software traz APM com OpenTelemetry, processamento complexo de eventos e servidor MCP para agentes de IA para reforçar o controle das empresas sobre seus dados, custos e decisões. Nova versão do Zabbix traz mais recursos e soluções para monitoramento de mercado",
+   "fonte_texto": "Tecnoblog",
+   "cat": "tecnologia",
+   "hora": "2026-12-14T15:41-03:00",
+   "fontes": [
+    {
+     "nome": "Tecnoblog",
+     "link": "https://tecnoblog.net/publieditoriais/nova-versao-do-zabbix-traz-mais-recursos-e-solucoes-para-monitoramento-de-mercado/",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Lula no G20: \"Apostar na desregulamentação é receita para catástrofe\"",
+   "trecho": "O presidente Luiz Inácio Lula da Silva criticou a defesa da desregulamentação das grandes economias mundiais para acelerar o desenvolvimento global, defendida pelo atual presidente do G20, o presidente dos Estados Unidos (EUA), Donald Trump. \"Apostar na desregulamentação é…",
+   "fonte_texto": "Agência Brasil",
+   "cat": "mundo",
+   "hora": "2026-12-14T15:34-03:00",
+   "fontes": [
+    {
+     "nome": "Agência Brasil",
+     "link": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-no-g20-apostar-na-desregulamentacao-e-receita-para-catastrofe",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "'Lista da vergonha', reuniões em mandarim e mais: empresa chinesa é alvo de ação de R$ 3 milhões por assédio moral",
+   "trecho": "Sede da LongPing High-Tech, em Cravinhos, SP Assessoria/Divulgação A multinacional chinesa LongPing High-Tech Biotecnologia é alvo de uma ação judicial de R$ 3 milhões, apresentada pelo Ministério Público do Trabalho (MPT) após cinco anos de investigação. A empresa foi proibida…",
+   "fonte_texto": "G1",
+   "cat": "economia",
+   "hora": "2026-12-14T15:25-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/14/lista-da-vergonha-multinacional-alvo-acao-assedio.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "'Defensor emblemático da Amazônia': imprensa internacional repercute morte do cacique Raoni",
+   "trecho": "Morre Cacique Raoni aos 94 anos A imprensa internacional repercutiu nesta segunda-feira (14) a morte do cacique Raoni Metuktire, liderança indígena do povo Kayapó mundialmente conhecida. Aos 94 anos, Raoni foi diagnosticado com câncer no sistema digestório e estava recebendo…",
+   "fonte_texto": "G1",
+   "cat": "mundo",
+   "hora": "2026-12-14T15:24-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/mundo/noticia/2026/12/14/morte-do-cacique-raoni-repercute-na-imprensa-internacional.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Relatório do Orçamento inclui R$ 15 bi em receitas extras após pacote; governo previa R$ 22 bi",
+   "trecho": "O novo relatório de receitas para o PLOA (Projeto de Lei Orçamentária Anual) para 2027 calcula que o pacote aprovado pelo governo de Luiz Inácio Lula da Silva (PT) na semana passada aumenta em R$ 15 bilhões a projeção de arrecadação para o ano que vem. Leia mais (12/14/2026…",
+   "fonte_texto": "Folha",
+   "cat": "economia",
+   "hora": "2026-12-14T15:21-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/relatorio-do-orcamento-inclui-r-15-bi-em-receitas-extras-apos-pacote-governo-previa-r-22-bi.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Meta planejou destruir milhões de livros para treinar IA",
+   "trecho": "Documentos revelam projeto que previa cortar lombadas e digitalizar até 20 milhões de obras. Meta planejou destruir milhões de livros para treinar IA",
+   "fonte_texto": "Tecnoblog",
+   "cat": "tecnologia",
+   "hora": "2026-12-14T15:20-03:00",
+   "fontes": [
+    {
+     "nome": "Tecnoblog",
+     "link": "https://tecnoblog.net/noticias/meta-planejou-destruir-milhoes-de-livros-para-treinar-ia/",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Neoenergia é alvo de questionamentos por atrasos após vencer lotes em leilão de transmissão",
+   "trecho": "O deputado federal Max Lemos (União-RJ) enviou requerimento à Comissão de Minas e Energia (CME) da Câmara em que questiona a Aneel (Agência Nacional de Energia Elétrica) sobre a capacidade da Neoenergia de cumprir contratos, após a companhia vencer dois lotes de leilão de…",
+   "fonte_texto": "Folha",
+   "cat": "economia",
+   "hora": "2026-12-14T15:16-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/painelsa/2026/12/neoenergia-e-alvo-de-questionamentos-por-atrasos-apos-vencer-lotes-em-leilao-de-transmissao.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Governo investe R$ 120,6 milhões em centro de pesquisa em IA no Recife",
+   "trecho": "O MCTI (Ministério da Ciência, Tecnologia e Inovação) e o Porto Digital lançam nesta segunda-feira (14), no Recife , o Instituto Nacional de Inteligência Artificial (INIA), com investimento inicial de R$ 120,65 milhões do FNDCT (Fundo Nacional de Desenvolvimento Científico e…",
+   "fonte_texto": "Folha",
+   "cat": "economia",
+   "hora": "2026-12-14T15:15-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/governo-investe-r-1206-milhoes-em-centro-de-pesquisa-em-ia-no-recife.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "JBL fala do sucesso dos “paredões” e anuncia linha Cove no Brasil",
+   "trecho": "Executivo da JBL conta ao Tecnoblog que o Brasil representa cerca de dois terços das vendas de Boombox no mundo. JBL fala do sucesso dos “paredões” e anuncia linha Cove no Brasil",
+   "fonte_texto": "Tecnoblog",
+   "cat": "tecnologia",
+   "hora": "2026-12-14T15:15-03:00",
+   "fontes": [
+    {
+     "nome": "Tecnoblog",
+     "link": "https://tecnoblog.net/noticias/jbl-se-surpreende-com-sucesso-dos-paredoes-no-brasil/",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "As maratonas majors possíveis",
+   "trecho": "Deixar o Brasil para correr uma maratona é, para muitos, uma decisão óbvia, como se não houvesse provas de 42,2km no Triste Trópico. Leia mais (12/14/2026 - 15h14)",
+   "fonte_texto": "Folha",
+   "cat": "esportes",
+   "hora": "2026-12-14T15:14-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/esporte/rss091/*https://www1.folha.uol.com.br/colunas/no-corre/2026/12/as-maratonas-majors-possiveis.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "'Globalização neoliberal fracassou': Lula critica tarifas como instrumento de pressão na abertura do G20",
+   "trecho": "Os líderes do G20 iniciaram nesta segunda-feira (14) a cúpula anual do grupo, na Flórida. O evento é realizado no Trump National Doral Miami, complexo de golfe do presidente norte-americano Donald Trump, em Doral, nos arredores de Miami. Na abertura do encontro, o presidente…",
+   "fonte_texto": "RFI Brasil",
+   "cat": "mundo",
+   "hora": "2026-12-14T15:14-03:00",
+   "fontes": [
+    {
+     "nome": "RFI Brasil",
+     "link": "https://www.rfi.fr/br/mundo/20261214-globaliza%C3%A7%C3%A3o-neoliberal-fracassou-lula-critica-tarifas-como-instrumento-de-press%C3%A3o-na-abertura-do-g20",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Com oposição de Brasil e Rússia, adesão plena da Polônia ao G20 é 'improvável', diz especialista",
+   "trecho": "A Polônia foi convidada pela primeira vez para a cúpula do G20, realizada nestas segunda (14) e terça-feira (15) em Miami, nos Estados Unidos. Varsóvia pretende usar sua influência diplomática para defender sua candidatura a uma vaga permanente no grupo. Apesar do apoio de…",
+   "fonte_texto": "RFI Brasil",
+   "cat": "mundo",
+   "hora": "2026-12-14T15:10-03:00",
+   "fontes": [
+    {
+     "nome": "RFI Brasil",
+     "link": "https://www.rfi.fr/br/europa/20261214-com-oposi%C3%A7%C3%A3o-de-brasil-e-r%C3%BAssia-ades%C3%A3o-plena-da-pol%C3%B4nia-ao-g20-%C3%A9-improv%C3%A1vel-diz-especialista",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Galaxy S26 FE filma em 8K e sai 46% mais barato para o Natal",
+   "trecho": "Galaxy S26 FE de 128 GB com tela de 120 Hz e suporte ao Galaxy AI fica próximo da metade do preço com cupom e pagamento via Pix no Magalu Galaxy S26 FE filma em 8K e sai 46% mais barato para o Natal",
+   "fonte_texto": "Tecnoblog",
+   "cat": "tecnologia",
+   "hora": "2026-12-14T14:59-03:00",
+   "fontes": [
+    {
+     "nome": "Tecnoblog",
+     "link": "https://tecnoblog.net/achados/galaxy-s26-fe-filma-em-8k-e-sai-46-mais-barato-para-o-natal/",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "O testamento de Warren Buffett: da secretária à parceira de cartas, veja quem dividirá a fortuna",
+   "trecho": "Warren Buffett deixa 0,5% da fortuna para herdeiros, mas quantia é bilionária O testamento de Warren Buffett prevê que sua esposa receberá US$ 100 milhões e cada um de seus três filhos herdará US$ 20 milhões. O bilionário também deixou dinheiro para todos os funcionários mais…",
+   "fonte_texto": "G1",
+   "cat": "economia",
+   "hora": "2026-12-14T14:56-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/tecnologia/noticia/2026/12/14/o-testamento-de-warren-buffett.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Onda de ataques com IA atinge Nasa e outros órgãos dos EUA",
+   "trecho": "Ataque hacker Markus Spiske Uma nova onda de ataques digitais com uso de inteligência artificial atingiu a Nasa, o Departamento de Energia e o Escritório de Patentes dos Estados Unidos, além de quase 80 outros órgãos governamentais federais, estaduais e locais. 🗒️Tem alguma…",
+   "fonte_texto": "G1",
+   "cat": "tecnologia",
+   "hora": "2026-12-14T14:51-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/tecnologia/noticia/2026/12/14/onda-de-ataques-com-ia-atinge-nasa-e-outros-orgaos-dos-eua.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Graças à extrema direita, governo francês sobrevive a mais quatro moções de censura",
+   "trecho": "O primeiro-ministro francês, Sébastien Lecornu, superou nesta segunda-feira (14), graças à extrema direita, mais quatro moções de censura contra o projeto de orçamento para 2027. A proposta, que prevê um forte ajuste fiscal, é a última da presidência de Emmanuel Macron.",
+   "fonte_texto": "RFI Brasil",
+   "cat": "mundo",
+   "hora": "2026-12-14T14:51-03:00",
+   "fontes": [
+    {
+     "nome": "RFI Brasil",
+     "link": "https://www.rfi.fr/br/fran%C3%A7a/20261214-gra%C3%A7as-%C3%A0-extrema-direita-governo-franc%C3%AAs-sobrevive-a-mais-quatro-mo%C3%A7%C3%B5es-de-censura",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "'Preciso me mudar para um lugar mais barato': os professores afetados pelos cortes de Milei",
+   "trecho": "Na Argentina, professores e alunos reivindicam mais recursos para as universidades, que estão entre as mais prestigiadas da América Latina.",
+   "fonte_texto": "BBC News Brasil",
+   "cat": "mundo",
+   "hora": "2026-12-14T14:47-03:00",
+   "fontes": [
+    {
+     "nome": "BBC News Brasil",
+     "link": "https://www.bbc.com/portuguese/articles/ckedq47n3998o?at_medium=RSS&at_campaign=rss",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Nubank libera ChatGPT, Claude e outros agentes de IA direto na conta",
+   "trecho": "Novidade chega primeiro a parte dos clientes Croma e Ultravioleta. Compras preparadas por agentes de IA dependem de aprovação no app do banco. Nubank libera ChatGPT, Claude e outros agentes de IA direto na conta",
+   "fonte_texto": "Tecnoblog",
+   "cat": "tecnologia",
+   "hora": "2026-12-14T14:43-03:00",
+   "fontes": [
+    {
+     "nome": "Tecnoblog",
+     "link": "https://tecnoblog.net/noticias/nubank-libera-chatgpt-claude-e-outros-agentes-de-ia-direto-na-conta/",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Quando a inteligência artificial começará a se aprimorar sozinha?",
+   "trecho": "O aprendizado de máquina transformou o mundo, e grandes avanços nesse campo foram frequentemente anunciados na NeurIPS (Conferência Anual sobre Sistemas de Processamento de Informação Neural). A edição mais recente do encontro terminou em Sydney, na Austrália, no sábado (12), e…",
+   "fonte_texto": "Folha",
+   "cat": "economia",
+   "hora": "2026-12-14T14:38-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/quando-a-inteligencia-artificial-comecara-a-se-aprimorar-sozinha.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Ajuste fiscal não admite exceções",
+   "trecho": "A PEC do ajuste fiscal torna marginalmente mais rigorosos os critérios para a evolução das despesas a partir do ano que vem. Entre as medidas, está o acionamento de gatilhos de contenção que alcançam as despesas de custeio administrativo, com corte de até 30%. Apesar de o…",
+   "fonte_texto": "Folha",
+   "cat": "economia",
+   "hora": "2026-12-14T14:30-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/cecilia-machado/2026/12/ajuste-fiscal-nao-admite-excecoes.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Circle vê oportunidade no Brasil com regulamentação de criptos, mas teme eventual tributação",
+   "trecho": "A Circle, emissora da stablecoin USDC, vê espaço para ampliar sua atuação no Brasil com a regulamentação do mercado de criptoativos , mas avalia que a eventual tributação das operações com moedas digitais pode prejudicar a competitividade das empresas brasileiras. Leia mais…",
+   "fonte_texto": "Folha",
+   "cat": "economia",
+   "hora": "2026-12-14T14:10-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/financas/2026/12/circle-ve-oportunidade-no-brasil-com-regulamentacao-de-criptos-mas-teme-impacto-de-nova-tributacao.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Como saber o CEP da minha localização? Descubra o código exato de qualquer endereço",
+   "trecho": "Aprenda a identificar o código postal exato pelo Google Maps ou Busca CEP dos Correios Como saber o CEP da minha localização? Descubra o código exato de qualquer endereço",
+   "fonte_texto": "Tecnoblog",
+   "cat": "tecnologia",
+   "hora": "2026-12-14T14:09-03:00",
+   "fontes": [
+    {
+     "nome": "Tecnoblog",
+     "link": "https://tecnoblog.net/responde/como-saber-o-meu-cep/",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Trump abre G20 reivindicando papel de pacificador em meio à guerra com o Irã",
+   "trecho": "O presidente dos EUA, Donald Trump , ao abrir a cúpula do G20 na manhã desta segunda-feira (14), voltou a afirmar que teve um papel de pacificador internacional, apesar de seu país seguir em guerra com o Irã e de ameaçar constantemente Cuba . Leia mais (12/14/2026 - 14h02)",
+   "fonte_texto": "Folha",
+   "cat": "mundo",
+   "hora": "2026-12-14T14:02-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/trump-abre-g20-reivindicando-papel-de-pacificador-em-meio-a-guerra-com-o-ira.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Ex-braço direito de Berlusconi é eleito o terceiro presidente do futebol italiano em 6 meses",
+   "trecho": "Adriano Galliani, braço direito de Silvio Berlusconi na era de ouro do Milan nos anos 1990, foi eleito nesta segunda-feira (14) presidente da FIGC (Federação Italiana de Futebol ), o terceiro em apenas seis meses. Leia mais (12/14/2026 - 14h02)",
+   "fonte_texto": "Folha",
+   "cat": "esportes",
+   "hora": "2026-12-14T14:02-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/esporte/rss091/*https://www1.folha.uol.com.br/esporte/2026/12/ex-braco-direito-de-berlusconi-e-eleito-o-terceiro-presidente-do-futebol-italiano-em-6-meses.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "No G20, Lula diz que aceitar 'discriminação tarifária' entre países equivale a usar 'comércio como arma'",
+   "trecho": "'Aceitar tarifaço é aceitar comércio como arma', diz lula no g20 O presidente Luiz Inácio Lula da Silva (PT) afirmou nesta segunda-feira (14), durante discurso na cúpula do G20, em Miami, nos Estados Unidos, que aceitar a \"discriminação tarifária\" entre países equivale a \"usar o…",
+   "fonte_texto": "G1",
+   "cat": "politica",
+   "hora": "2026-12-14T13:57-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/politica/noticia/2026/12/14/lula-g20.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Em discurso por vídeo no G20, Putin nega ter invadido a Ucrânia e critica sanções contra a Rússia",
+   "trecho": "Putin discursa no G20 por videoconferência Reuters O presidente da Rússia, Vladmir Putin, negou nesta segunda-feira (14) ter invadido a Ucrânia e questionou a legitimidade do governo ucraniano para um acordo de paz no conflito. Ele fez um discurso por videoconferência na Cúpula…",
+   "fonte_texto": "G1",
+   "cat": "mundo",
+   "hora": "2026-12-14T13:48-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/mundo/noticia/2026/12/14/putin-discursa-no-g20-por-videoconferencia.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Hackers invadem servidores da NASA após correção da Microsoft",
+   "trecho": "Ataques atingiram cerca de 80 órgãos públicos dos Estados Unidos. Invasões ocorreram após a Microsoft corrigir a falha CVE-2026-142748. Hackers invadem servidores da NASA após correção da Microsoft",
+   "fonte_texto": "Tecnoblog",
+   "cat": "tecnologia",
+   "hora": "2026-12-14T13:41-03:00",
+   "fontes": [
+    {
+     "nome": "Tecnoblog",
+     "link": "https://tecnoblog.net/noticias/hackers-invadem-servidores-da-nasa-apos-correcao-da-microsoft/",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Coreia do Sul lançará nesta terça sua versão de chatbot de IA para não depender de estrangeiros",
+   "trecho": "A Coreia do Sul divulgou detalhes de um serviço gratuito de inteligência artificial apoiado pelo governo, que estará disponível a partir de terça-feira (15), apresentando-o como uma alternativa nacional a serviços estrangeiros de IA, como o ChatGPT, da OpenAI. Leia mais…",
+   "fonte_texto": "Folha",
+   "cat": "economia",
+   "hora": "2026-12-14T13:35-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/coreia-do-sul-lancara-nesta-terca-sua-versao-de-chatbot-de-ia-para-nao-depender-de-estrangeiros.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Conheça o azeite gaúcho eleito o melhor do mundo por publicação italiana",
+   "trecho": "O azeite Signature, da Estância das Oliveiras, conquistou 95 pontos e o reconhecimento de melhor azeite de oliva extravirgem na categoria Blend – Frutado Intenso do Flos Olei 2027, publicação internacional especializada no setor. Produzido em Viamão, na Região Metropolitana de…",
+   "fonte_texto": "Globo Rural",
+   "cat": "agro",
+   "hora": "2026-12-14T13:30-03:00",
+   "fontes": [
+    {
+     "nome": "Globo Rural",
+     "link": "https://globorural.globo.com/agricultura/noticia/2026/12/conheca-o-azeite-gaucho-eleito-o-melhor-do-mundo-por-publicacao-italiana.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "No G20, cada um negocia por si e todos de olho em Trump",
+   "trecho": "A cúpula do G20 começa nesta segunda-feira (14) no campo de golfe de Donald Trump em Doral, na região de Miami, com três sessões plenárias, um jantar em Mar-a-Lago, o clube do presidente em Palm Beach, e uma declaração final que ainda não tem texto fechado. Esse é o programa…",
+   "fonte_texto": "RFI Brasil",
+   "cat": "mundo",
+   "hora": "2026-12-14T13:28-03:00",
+   "fontes": [
+    {
+     "nome": "RFI Brasil",
+     "link": "https://www.rfi.fr/br/podcasts/o-mundo-agora/20261214-no-g20-cada-um-negocia-por-si-e-todos-de-olho-em-trump",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Tomate subiu quase 300% em Florianópolis; saiba como foi o aumento nas capitais no ano",
+   "trecho": "O tomate ficou muito mais caro em 2026, mas nem todos os brasileiros sentiram o impacto da mesma forma no bolso. Enquanto a alta nacional chegou a 172,04%, segundo o Índice Nacional de Preços ao Consumidor Amplo (IPCA), algumas capitais registraram aumentos próximos de 300% no…",
+   "fonte_texto": "Globo Rural",
+   "cat": "agro",
+   "hora": "2026-12-14T13:28-03:00",
+   "fontes": [
+    {
+     "nome": "Globo Rural",
+     "link": "https://globorural.globo.com/economia/noticia/2026/12/tomate-subiu-quase-300percent-em-florianopolis-saiba-como-foi-o-aumento-nas-capitais-no-ano.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Copasa mantém serviços de saneamento em Andradas (MG) mesmo após leilão para renovar concessão",
+   "trecho": "A Copasa (Companhia de Saneamento de Minas Gerais), que foi privatizada em junho , segue prestando serviços de tratamento de água e esgoto em Andradas (MG) três meses após celebração de contrato que foi resultado de um leilão para renovar a concessão de saneamento da cidade…",
+   "fonte_texto": "Folha",
+   "cat": "economia",
+   "hora": "2026-12-14T13:18-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/painelsa/2026/12/copasa-mantem-servicos-de-saneamento-em-andradas-mg-mesmo-apos-leilao-para-renovar-concessao.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Às vésperas de julgamento no STF, Van Hattem diz que povo sem parlamento livre 'é povo escravo'",
+   "trecho": "Às vésperas do julgamento no STF (Supremo Tribunal Federal) que pode torná-lo réu, o deputado federal e senador eleito Marcel Van Hattem (Novo-RS) disse que a população precisa de um parlamento livre para expressar suas opiniões e criticou a postura de ministros do Supremo. Leia…",
+   "fonte_texto": "Folha",
+   "cat": "politica",
+   "hora": "2026-12-14T13:10-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/as-vesperas-de-julgamento-no-stf-van-hatten-diz-que-povo-sem-parlamento-livre-e-povo-escravo.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Exportação de carne bovina caiu 7,65% no ano até novembro, diz Abrafrigo",
+   "trecho": "As exportações brasileiras de carne bovina in natura somaram 2,566 milhões de toneladas no acumulado do ano até novembro, queda de 7,65% comparada ao mesmo período de 2025, conforme dados da Associação Brasileira de Frigoríficos (Abrafrigo) divulgados nesta segunda-feira…",
+   "fonte_texto": "Globo Rural",
+   "cat": "agro",
+   "hora": "2026-12-14T13:02-03:00",
+   "fontes": [
+    {
+     "nome": "Globo Rural",
+     "link": "https://globorural.globo.com/pecuaria/boi/noticia/2026/12/exportacao-de-carne-bovina-caiu-765percent-no-ano-ate-novembro-diz-abrafrigo.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Cúpula do G20: Lula posa de óculos escuros, e Trump fica ao lado de Xi Jinping em 'foto de família'",
+   "trecho": "Líderes mundiais se reúnem para foto oficial da Cúpula do G20 Líderes mundiais posaram para a tradicional \"foto de família\" antes da cúpula do G20 nesta segunda-feira (14), no clube de golfe Trump National Doral Miami, na Flórida, nos Estados Unidos. ✅ Siga o canal de notícias…",
+   "fonte_texto": "G1",
+   "cat": "mundo",
+   "hora": "2026-12-14T12:59-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/mundo/noticia/2026/12/14/cupula-do-g20-trump-posa-ao-lado-de-xi-jinping-e-chanceler-da-russia.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Sarna humana: o que explica a disseminação da doença no Brasil",
+   "trecho": "Casos de escabiose se multiplicam em Minas Gerais, Mato Grosso do Sul e São Paulo. Especialistas apontam a confusão com alergias e o diagnóstico tardio como fatores que ajudam a doença a circular.",
+   "fonte_texto": "DW Brasil",
+   "cat": "mundo",
+   "hora": "2026-12-14T12:58-03:00",
+   "fontes": [
+    {
+     "nome": "DW Brasil",
+     "link": "https://www.dw.com/pt-br/sarna-humana-o-que-explica-a-disseminação-da-doença-no-brasil/a-80221651?maca=bra-rss-br-all-1030-rdf",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "SoftBank vê aposta bilionária em IA ameaçada por queda das ações",
+   "trecho": "O fundador da SoftBank, Masayoshi Son, está sendo forçado a adotar uma postura defensiva diante da queda das ações, da reversão de alguns de seus planos mais ambiciosos e de sinais de alerta no mercado de crédito para investidores. Leia mais (12/14/2026 - 12h49)",
+   "fonte_texto": "Folha",
+   "cat": "economia",
+   "hora": "2026-12-14T12:49-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/softbank-ve-aposta-bilionaria-em-ia-ameacada-por-queda-das-acoes.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Trump cogita nomear Ivanka como embaixadora dos EUA na ONU, mas ela recusa",
+   "trecho": "O presidente dos Estados Unidos , Donald Trump , afirmou querer indicar a filha, Ivanka Trump, como embaixadora do país junto às Nações Unidas, mas ela recusou rapidamente a proposta em uma publicação nas redes sociais no domingo (13). Leia mais (12/14/2026 - 12h45)",
+   "fonte_texto": "Folha",
+   "cat": "mundo",
+   "hora": "2026-12-14T12:45-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/trump-cogita-nomear-ivanka-como-embaixadora-dos-eua-na-onu-mas-ela-recusa.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Ações da Raízen sobem mais de 20% após plano para renegociar dívida de R$ 61,4 bilhões",
+   "trecho": "Raizen e Grupo Pão de Açúcar entram em recuperação extrajudicial As ações da Raízen subiam mais de 20% por volta das 11h desta segunda-feira (14), após a companhia divulgar as condições dos novos títulos de dívida previstos em seu plano de recuperação extrajudicial, que envolve…",
+   "fonte_texto": "G1",
+   "cat": "economia",
+   "hora": "2026-12-14T12:44-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/economia/post/2026/12/14/raizen-divida-20.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Como tirar o passaporte? Veja o passo a passo com as novas regras da Polícia Federal",
+   "trecho": "Passaporte brasileiro Jeferson Gonçalves/Rede Amazônica A Polícia Federal (PF) passa a exigir, a partir desta segunda-feira (14), uma conta individual no gov.br para solicitar a emissão de passaporte. A mudança vale para pessoas de todas as idades, inclusive crianças e…",
+   "fonte_texto": "G1",
+   "cat": "economia",
+   "hora": "2026-12-14T12:39-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/economia/noticia/2026/12/14/como-tirar-o-passaporte-veja-o-passo-a-passo-e-o-que-muda-com-as-novas-regras-da-policia-federal.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Soja abre sessão em queda em Chicago com chuvas benéficas para safra na Argentina",
+   "trecho": "O preço da soja opera em leve queda na bolsa de Chicago nesta segunda-feira (14/12). Os contratos com entrega para janeiro de 2027 caem 0,16%, cotados a US$ 12,6175 o bushel. Segundo a Granar, as boas condições de clima, com chuvas na Argentina, têm pressionado as cotações neste…",
+   "fonte_texto": "Globo Rural",
+   "cat": "agro",
+   "hora": "2026-12-14T12:30-03:00",
+   "fontes": [
+    {
+     "nome": "Globo Rural",
+     "link": "https://globorural.globo.com/cotacoes/noticia/2026/12/soja-abre-sessao-em-queda-em-chicago-com-chuvas-beneficas-para-safra-na-argentina.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Fundação Mundial do Cacau anuncia ex-diretora da ONU como nova presidente",
+   "trecho": "A Fundação Mundial do Cacau (WCF, na sigla em inglês), organização internacional que representa mais de 80% do setor cacaueiro global, anunciou Nadine Gbossa como a próxima presidente. A partir do dia 4 de janeiro de 2027, a líder vai substituir Chris Vincent, que comanda a…",
+   "fonte_texto": "Globo Rural",
+   "cat": "agro",
+   "hora": "2026-12-14T12:25-03:00",
+   "fontes": [
+    {
+     "nome": "Globo Rural",
+     "link": "https://globorural.globo.com/agricultura/cacau/noticia/2026/12/fundacao-mundial-do-cacau-anuncia-ex-diretora-da-onu-como-nova-presidente.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Como 'Trumpolândia' que recebe o G20 virou saia-justa para delegações",
+   "trecho": "Trump National Doral tem estátuas douradas do presidente dos EUA e relógios que levam o seu nome. Getty Images via BBC Militares norte-americanos em uniformes de gala caminhavam para se posicionar à espera da chegada dos líderes do G20, na manhã desta segunda-feira (14/12), e…",
+   "fonte_texto": "G1",
+   "cat": "mundo",
+   "hora": "2026-12-14T12:21-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/mundo/noticia/2026/12/14/como-trumpolandia-que-recebe-o-g20-virou-saia-justa-para-delegacoes.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Regresso ao passado na Alemanha",
+   "trecho": "A extrema-direita governa um estado alemão pela primeira vez desde o nazismo . E isto devia preocupar-nos a todos. Leia mais (12/14/2026 - 12h20)",
+   "fonte_texto": "Folha",
+   "cat": "politica",
+   "hora": "2026-12-14T12:20-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/mafalda-anjos/2026/12/regresso-ao-passado-na-alemanha.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Justiça do Trabalho proíbe 'lista da vergonha' em empresa chinesa de biotecnologia agrícola",
+   "trecho": "Uma decisão liminar da Vara do Trabalho de Cravinhos (SP) determinou que a empresa chinesa LongPing High-Tech Biotecnologia Ltda, do segmento de biotecnologia agrícola, interrompa práticas de assédio moral. Entre os indícios apontados na ação está a divulgação de uma \"lista da…",
+   "fonte_texto": "Globo Rural",
+   "cat": "agro",
+   "hora": "2026-12-14T12:15-03:00",
+   "fontes": [
+    {
+     "nome": "Globo Rural",
+     "link": "https://globorural.globo.com/insumos/noticia/2026/12/justia-do-trabalho-probe-empresa-chinesa-de-divulgar-lista-da-vergonha.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Setor de tecnologia diz que marco da IA seria regulação mais cara do mundo e pede adiamento de votação",
+   "trecho": "Diante da perspectiva de votação nesta terça-feira (15) do Marco Legal da Inteligência Artificial , as principais entidades do setor de tecnologia pediram mais tempo para discutir o texto, protocolado em maio de 2023 e baseado em um relatório de juristas divulgado em dezembro de…",
+   "fonte_texto": "Folha",
+   "cat": "economia",
+   "hora": "2026-12-14T12:11-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/setor-de-tecnologia-diz-que-marco-da-ia-seria-regulacao-mais-cara-do-mundo-e-pede-adiamento-de-votacao.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Lula tem dificuldade para abrigar aliados no governo e antevê desgaste com anúncio de ministros",
+   "trecho": "O presidente Lula ( PT ) enfrenta dificuldades para abrigar alguns aliados no primeiro escalão do governo , relatam pessoas próximas ao petista. A avaliação de integrantes do grupo político do chefe do Executivo e do próprio mandatário é que a escalação dos ministros será motivo…",
+   "fonte_texto": "Folha",
+   "cat": "politica",
+   "hora": "2026-12-14T12:00-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-tem-dificuldade-para-abrigar-aliados-no-governo-e-anteve-desgaste-com-anuncio-de-ministros.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Ministérios divergem sobre consulta prévia a indígenas para dragagem de hidrovias",
+   "trecho": "A retirada de sedimentos dos leitos de rios amazônicos para manutenção das hidrovias , procedimento chamado de dragagem, divide o governo federal. Leia mais (12/14/2026 - 12h00)",
+   "fonte_texto": "Folha",
+   "cat": "politica",
+   "hora": "2026-12-14T12:00-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://c-level.folha.uol.com.br/infraestrutura/2026/12/ministerios-divergem-sobre-consulta-previa-a-indigenas-para-dragagem-de-hidrovias.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Meta deixa de cobrar concorrentes de IA na Europa, mas mantém tarifa no Brasil, diz Cade",
+   "trecho": "A Meta deixou de cobrar pelo acesso de empresas concorrentes de inteligência artificial ao WhatsApp na Europa, mas manteve a tarifa irregular no Brasil, segundo a Superintendência-Geral do Cade (Conselho Administrativo de Defesa Econômica). Para a área técnica do órgão, a…",
+   "fonte_texto": "Folha",
+   "cat": "economia",
+   "hora": "2026-12-14T11:50-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/meta-deixa-de-cobrar-concorrentes-de-ia-na-europa-mas-mantem-tarifa-no-brasil-diz-cade.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Boulos discute com torcidas proteção de dados nos estádios e punição individual durante brigas",
+   "trecho": "O ministro Guilherme Boulos (Secretaria-Geral da Presidência) oficializou nesta segunda-feira (14), em portaria publicada no Diário Oficial da União, a criação de um grupo de trabalho com as torcidas organizadas de futebol para discutir mudanças nas regras das arquibancadas…",
+   "fonte_texto": "Folha",
+   "cat": "politica",
+   "hora": "2026-12-14T11:49-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/boulos-discute-com-torcidas-protecao-de-dados-nos-estadios-e-punicao-individual-durante-brigas.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "UE adota sanções contra Irã após ataques contra sistemas de refrigeração de supermercados",
+   "trecho": "A União Europeia adotou nesta segunda-feira (14) novas sanções contra o Irã, acusado de realizar ciberataques contra os sistemas de refrigeração de centenas de supermercados na Europa, especialmente na França.",
+   "fonte_texto": "RFI Brasil",
+   "cat": "mundo",
+   "hora": "2026-12-14T11:49-03:00",
+   "fontes": [
+    {
+     "nome": "RFI Brasil",
+     "link": "https://www.rfi.fr/br/europa/20261214-ue-adota-san%C3%A7%C3%B5es-contra-ir%C3%A3-ap%C3%B3s-ataques-contra-sistemas-de-refrigera%C3%A7%C3%A3o-de-supermercados",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "PGR deixa para ano que vem entrega de parecer sobre relatórios envolvendo ministros do STF",
+   "trecho": "A PGR (Procuradoria-Geral da República) pretende concluir a análise dos relatórios da Polícia Federal que apontam indícios de crimes pelos ministros do STF (Supremo Tribunal Federal) Alexandre de Moraes , Dias Toffoli e Kassio Nunes Marques após fevereiro, quando acaba o recesso…",
+   "fonte_texto": "Folha",
+   "cat": "politica",
+   "hora": "2026-12-14T11:47-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/pgr-deve-entregar-relatorios-sobre-indicios-de-crimes-de-ministros-do-stf-apos-fevereiro.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Governador eleito do ES, Lorenzo Pazolini recebe ameaça de morte no X e polícia cumpre mandado em Vila Velha",
+   "trecho": "Lorenzo Pazolini (Republicanos), governador eleito do Espírito Santo Carlos Alberto Silva/Rede Gazeta A Polícia Civil do Espírito Santo investiga em regime de urgência uma ameaça de morte recebida na quarta-feira (9) pelo governador eleito do Espírito Santo, Lorenzo Pazolini…",
+   "fonte_texto": "G1",
+   "cat": "politica",
+   "hora": "2026-12-14T11:44-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/14/governador-eleito-do-es-lorenzo-pazolini-recebe-ameaca-de-morte-no-x-e-policia-cumpre-mandado-em-vila-velha.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Amazon deve lançar aparelhos de IA no próximo ano, diz executivo",
+   "trecho": "Panos Panay afirmou que a Alexa+ deve chegar a novos formatos a partir de 2027. Movimento pode rivalizar com o Muse Charm, da Meta. Amazon deve lançar aparelhos de IA no próximo ano, diz executivo",
+   "fonte_texto": "Tecnoblog",
+   "cat": "tecnologia",
+   "hora": "2026-12-14T11:39-03:00",
+   "fontes": [
+    {
+     "nome": "Tecnoblog",
+     "link": "https://tecnoblog.net/noticias/amazon-deve-lancar-aparelhos-de-ia-no-proximo-ano-diz-executivo/",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Wall Street prevê alta de 20% para ações dos EUA em 2027",
+   "trecho": "Wall Street espera que as ações americanas registrem ganhos de dois dígitos em 2027, apesar dos alertas de que juros mais altos e uma possível desaceleração dos investimentos em inteligência artificial podem interromper o mercado de alta que impulsiona as ações de tecnologia…",
+   "fonte_texto": "Folha",
+   "cat": "economia",
+   "hora": "2026-12-14T11:38-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/wall-street-preve-alta-de-20-para-acoes-dos-eua-em-2027.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Israel fala em 'novo capítulo da relação' com o Brasil após saída de Netanyahu do poder",
+   "trecho": "Israel mostra interesse em retomar diálogo com o Brasil em publicação do Ministério de Relações Exteriores Reprodução/X O novo governo israelense manifestou nesta segunda-feira (14) interesse em restabelecer o diálogo com o Brasil, após a saída de Benjamin Netanyahu do comando…",
+   "fonte_texto": "G1",
+   "cat": "mundo",
+   "hora": "2026-12-14T11:37-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/mundo/noticia/2026/12/14/israel-fala-em-novo-capitulo-da-relacao-com-o-brasil-apos-saida-de-netanyahu-do-poder.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Resposta da PGR para relatórios da PF sobre ministros do STF deve ficar para fevereiro, após o recesso",
+   "trecho": "PF encaminha ao STF relatórios com citações a 4 ministros no Caso Master A análise da Procuradoria-Geral da República (PGR) sobre os quatro relatórios da Polícia Federal que apontaram relações dos ministros do Supremo Tribunal Federal com o ex-banqueiro Daniel Vorcaro só deve…",
+   "fonte_texto": "G1",
+   "cat": "politica",
+   "hora": "2026-12-14T11:31-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/politica/noticia/2026/12/14/resposta-da-pgr-sobre-relaorios-da-pf-sobre-ministros-do-stf-deve-ficar-para-fevereiro-apos-o-recesso.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "G20: Trump fala em acordo para refinar petróleo na China; Xi defende ampliar cooperação, e não restringir comércio",
+   "trecho": "'Momento de transformação para o mundo', diz Trump na Cúpula do G20 O presidente dos Estados Unidos, Donald Trump, afirmou nesta segunda-feira (14) que pretende fechar um acordo com Xi Jinping para enviar petróleo bruto à China para ser refinado. A declaração ocorreu no discurso…",
+   "fonte_texto": "G1",
+   "cat": "economia",
+   "hora": "2026-12-14T11:25-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/mundo/noticia/2026/12/14/cupula-do-g20-trump-lula-e-outros-lideres-se-reunem-em-miami.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "G20 no resort de Trump tem água com nome do americano e boné Maga no quarto da delegação",
+   "trecho": "O nome do presidente dos Estados Unidos , Donald Trump , está por todos os lados na cúpula do G20 . No Trump National Doral Miami , resort do republicano na Flórida, até a água vendida por US$ 3 (cerca R$ 15) aos jornalistas leva o sobrenome do anfitrião do encontro, estampado…",
+   "fonte_texto": "Folha",
+   "cat": "mundo",
+   "hora": "2026-12-14T11:24-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/g20-no-resort-de-trump-tem-agua-com-nome-do-americano-e-bone-maga-no-quarto-da-delegacao.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Israel vai investigar falhas que permitiram ataque do Hamas; Netanyahu poderá depor",
+   "trecho": "O novo governo de Israel, liderado pelo primeiro-ministro Gadi Eisenkot, aprovou por unanimidade, nesta segunda-feira (14), a criação de uma comissão independente para investigar as falhas de segurança que antecederam o ataque do Hamas em 7 de outubro de 2023. O…",
+   "fonte_texto": "RFI Brasil",
+   "cat": "mundo",
+   "hora": "2026-12-14T11:20-03:00",
+   "fontes": [
+    {
+     "nome": "RFI Brasil",
+     "link": "https://www.rfi.fr/br/mundo/20261214-comiss%C3%A3o-independente-vai-investigar-ataque-de-7-de-outubro-do-hamisrael-vai-investigar-falhas-que-permitiram-ataque-do-hamas-netanyahu-poder%C3%A1-deporas-contra-israel",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Rússia anuncia cessar-fogo de Natal e de Ano Novo na guerra da Ucrânia",
+   "trecho": "Putin e Zelensky Sputnik/Mikhail Metzel/Pool via Reuters; Reuters/Alina Smutko A Rússia anunciou nesta segunda-feira (14) que respeitará um cessar-fogo com a Ucrânia em três datas entre o final deste ano e o início de 2027, incluindo o Natal ocidental, o Ano Novo e o Natal…",
+   "fonte_texto": "G1",
+   "cat": "mundo",
+   "hora": "2026-12-14T11:15-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/mundo/ucrania-russia/noticia/2026/12/14/russia-anuncia-cessar-fogo-natal-ano-novo-guerra-ucrania.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Mistério do \"tesouro alemão\" na Polônia começa a ser desvendado",
+   "trecho": "Após 77 anos, encanadores encontraram na Polônia um cômodo secreto com objetos e cartas de antigos habitantes alemães. Agora, uma antiga moradora da casa e a filha de uma destinatária de correspondência foram localizadas",
+   "fonte_texto": "DW Brasil",
+   "cat": "mundo",
+   "hora": "2026-12-14T11:09-03:00",
+   "fontes": [
+    {
+     "nome": "DW Brasil",
+     "link": "https://www.dw.com/pt-br/mistério-do-tesouro-alemão-na-polônia-começa-a-ser-desvendado/a-80219142?maca=bra-rss-br-all-1030-rdf",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Rio Tinto planeja investir US$ 4 bilhões em cobre após levantar US$ 12 bilhões em capital",
+   "trecho": "A Rio Tinto informou nesta segunda-feira (14) que planeja investir mais US$ 4 bilhões (R$ 23 bilhões) para acelerar a produção de cobre e devolver US$ 2 bilhões (R$ 11 bilhões) aos acionistas, após anunciar vendas de ativos e outras transações no valor de cerca de US$ 12 bilhões…",
+   "fonte_texto": "Folha",
+   "cat": "economia",
+   "hora": "2026-12-14T11:08-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/rio-tinto-planeja-investir-us-4-bilhoes-em-cobre-apos-levantar-us-12-bilhoes-em-capital.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Vorcaro marcou encontro com Moraes e chamou Alcolumbre e Pacheco 1 mês antes de ser preso, diz portal",
+   "trecho": "O ex-banqueiro Daniel Vorcaro , dono do Banco Master , tinha um encontro marcado com o ministro do STF (Supremo Tribunal Federal) Alexandre de Moraes em 22 de outubro de 2025, 26 dias antes de ser preso . Leia mais (12/14/2026 - 11h06)",
+   "fonte_texto": "Folha",
+   "cat": "politica",
+   "hora": "2026-12-14T11:06-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/vorcaro-marcou-encontro-com-moraes-e-chamou-alcolumbre-e-pacheco-1-mes-antes-de-ser-preso-diz-portal.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Qual era a real aparência de Jesus, segundo historiadores",
+   "trecho": "Dificuldade para saber como era aparência de Jesus vem da própria base do cristianismo: Bíblia não faz menções que indiquem como ele era fisicamente.",
+   "fonte_texto": "BBC News Brasil",
+   "cat": "mundo",
+   "hora": "2026-12-14T10:55-03:00",
+   "fontes": [
+    {
+     "nome": "BBC News Brasil",
+     "link": "https://www.bbc.com/portuguese/articles/cv2jxgkyykro?at_medium=RSS&at_campaign=rss",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Austrália homenageia vítimas um ano após ataque contra celebração judaica",
+   "trecho": "A Austrália fez nesta segunda-feira (14) uma série de homenagens às vítimas do ataque a tiros em um festival judaico na praia de Bondi, em Sydney , que completou um ano. O atentado, que matou 16 pessoas e feriu outras dezenas, continua provocando indignação no país e reacendeu o…",
+   "fonte_texto": "Folha",
+   "cat": "mundo",
+   "hora": "2026-12-14T10:50-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/australia-homenageia-vitimas-um-ano-apos-ataque-contra-celebracao-judaica.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Cade abre processo contra Meta por barrar IAs rivais no WhatsApp",
+   "trecho": "Órgão federal investiga se a Meta favoreceu sua própria IA ao restringir acesso de assistentes concorrentes ao WhatsApp Business. Cade abre processo contra Meta por barrar IAs rivais no WhatsApp",
+   "fonte_texto": "Tecnoblog",
+   "cat": "tecnologia",
+   "hora": "2026-12-14T10:49-03:00",
+   "fontes": [
+    {
+     "nome": "Tecnoblog",
+     "link": "https://tecnoblog.net/noticias/cade-abre-processo-contra-meta-por-barrar-ias-rivais-no-whatsapp/",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Brasil tem 9,4 milhões de condutores com mais de 70 anos registrados, 57% a mais que há cinco anos",
+   "trecho": "Motorista dirigindo em São Paulo (SP) Rovena Rosa/Agência Brasil O Brasil tem 9,4 milhões de condutores com mais de 70 anos registrados, segundo levantamento do g1 com base em dados da Secretaria Nacional de Trânsito (Senatran), vinculada ao Ministério dos Transportes. Siga o…",
+   "fonte_texto": "G1",
+   "cat": "politica",
+   "hora": "2026-12-14T10:45-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/politica/noticia/2026/12/14/condutores-idosos-brasil.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Governo Lula tem avaliação negativa maior que positiva em 8 de 9 áreas, aponta Ipsos-Ipec",
+   "trecho": "Presidente Luiz Inácio Lula da Silva REUTERS/Martin Varela Umpierrez O governo do presidente Luiz Inácio Lula da Silva (PT) tem avaliação negativa em oito das nove áreas analisadas por pesquisa Ipsos-Ipec divulgada nesta segunda-feira (14). A educação é a única área em que a…",
+   "fonte_texto": "G1",
+   "cat": "politica",
+   "hora": "2026-12-14T10:43-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/politica/noticia/2026/12/14/avaliacao-governo-lula-areas-ipsos-ipec.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Samsung TV OLED 55” de 120 Hz sai com 32% OFF no Magalu",
+   "trecho": "Vision AI OLED S85H de 55\" tem tela 4K de 120 Hz e experiência gamer; smart TV da Samsung fica 32% abaixo do preço original no Pix Samsung TV OLED 55” de 120 Hz sai com 32% OFF no Magalu",
+   "fonte_texto": "Tecnoblog",
+   "cat": "tecnologia",
+   "hora": "2026-12-14T10:43-03:00",
+   "fontes": [
+    {
+     "nome": "Tecnoblog",
+     "link": "https://tecnoblog.net/achados/samsung-tv-oled-55-de-120-hz-sai-com-32-off-no-mercado-livre/",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "China abre novas portas às carnes do Brasil; ouça o comentário",
+   "trecho": "Cassiano Ribeiro destaca que a China habilitou sete novas plantas frigoríficas brasileiras para exportação de carnes ao país. São três unidades de carne bovina, três de frango e uma de carne suína, distribuída por cinco estados brasileiros. Com essa decisão, sobe para 11 o…",
+   "fonte_texto": "Globo Rural",
+   "cat": "agro",
+   "hora": "2026-12-14T10:40-03:00",
+   "fontes": [
+    {
+     "nome": "Globo Rural",
+     "link": "https://globorural.globo.com/podcasts/cbn-agro/noticia/2026/12/china-abre-novas-portas-as-carnes-do-brasil-ouca-o-comentario.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "'Estou apagando as 250 tatuagens feitas durante relacionamento abusivo com meu ex'",
+   "trecho": "Uma mulher holandesa disse que as cerca de 250 tatuagens faziam com que ela se sentisse 'uma espécie de propriedade' e 'suja'.",
+   "fonte_texto": "BBC News Brasil",
+   "cat": "mundo",
+   "hora": "2026-12-14T10:36-03:00",
+   "fontes": [
+    {
+     "nome": "BBC News Brasil",
+     "link": "https://www.bbc.com/portuguese/articles/c68x02nnn0j0o?at_medium=RSS&at_campaign=rss",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Conselheiro João Antonio volta a presidir o Tribunal de Contas do Município de SP",
+   "trecho": "O conselheiro do TCM-SP (Tribunal de Contas do Município de São Paulo ) João Antonio foi eleito nesta segunda-feira (14), pela sexta vez, presidente do órgão encarregado de fiscalizar contratos e a execução orçamentária da prefeitura. Leia mais (12/14/2026 - 10h30)",
+   "fonte_texto": "Folha",
+   "cat": "politica",
+   "hora": "2026-12-14T10:30-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/conselheiro-joao-antonio-volta-a-presidir-o-tribunal-de-contas-do-municipio-de-sp.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "VÍDEO mostra explosão em centro de detenção do Iêmen durante ataque saudita",
+   "trecho": "Mídia dos Houthis mostra ataque saudita a centro de detenção no Iêmen A Al Masirah TV, mídia controlada pelos Houthis, grupo extremista do Iêmen, exibiu imagens de um ataque aéreo realizada na sexta-feira (11) contra um centro de detenção na cidade de Saada, no norte do país…",
+   "fonte_texto": "G1",
+   "cat": "mundo",
+   "hora": "2026-12-14T10:25-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/mundo/noticia/2026/12/14/video-mostra-explosao-em-centro-de-detencao-do-iemen-apos-ataque-saudita.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Redução da chuva no Matopiba acende alerta na reta final do plantio de soja",
+   "trecho": "A área estimada para o cultivo de soja na safra 2026/27 do Brasil chegou a 96% de plantio até quinta-feira (10/12), segundo levantamento da AgRural. Na semana anterior, o índice era de 94%, enquanto, no mesmo período do ano passado, alcançava 97%. As condições climáticas…",
+   "fonte_texto": "Globo Rural",
+   "cat": "agro",
+   "hora": "2026-12-14T10:24-03:00",
+   "fontes": [
+    {
+     "nome": "Globo Rural",
+     "link": "https://globorural.globo.com/agricultura/soja/noticia/2026/12/reducao-da-chuva-no-matopiba-acende-alerta-na-reta-final-do-plantio-de-soja.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Hezbollah ameaça ampliar protestos e bloqueia vias centrais de Beirute",
+   "trecho": "O Hezbollah ameaçou nesta segunda-feira (14) ampliar os protestos contra o governo do Líbano , após manifestantes bloquearem as principais vias de Beirute. Os atos, que chegam ao 14º dia consecutivo , começaram depois que o governo decidiu encaminhar à Justiça uma investigação…",
+   "fonte_texto": "Folha",
+   "cat": "mundo",
+   "hora": "2026-12-14T10:22-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/hezbollah-ameaca-ampliar-protestos-e-bloqueia-vias-centrais-de-beirute.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Edge Rot é o novo pesadelo para donos de TVs OLED da LG",
+   "trecho": "Falha provoca pixels mortos e manchas escuras nas bordas das telas. Problema foi identificado em testes que duraram quase três anos. Edge Rot é o novo pesadelo para donos de TVs OLED da LG",
+   "fonte_texto": "Tecnoblog",
+   "cat": "tecnologia",
+   "hora": "2026-12-14T10:16-03:00",
+   "fontes": [
+    {
+     "nome": "Tecnoblog",
+     "link": "https://tecnoblog.net/noticias/edge-rot-e-o-novo-pesadelo-para-donos-de-tvs-oled/",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Fifa abre segunda janela de vendas de ingressos para Copa feminina",
+   "trecho": "Após o sorteio da fase de grupos , a Fifa (Federação Internacional de Futebol ) abriu nesta segunda-feira (14) a segunda janela de venda de ingressos para a Copa do Mundo feminina de 2027, no Brasil. Leia mais (12/14/2026 - 10h14)",
+   "fonte_texto": "Folha",
+   "cat": "esportes",
+   "hora": "2026-12-14T10:14-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/esporte/rss091/*https://www1.folha.uol.com.br/esporte/2026/12/fifa-abre-segunda-janela-de-vendas-de-ingressos-para-copa-feminina.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Governo deve encaminhar projeto para combater supersalários ao Congresso nesta segunda, diz ministro",
+   "trecho": "O ministro da Fazenda, Dario Durigan, afirmou que o governo pretende enviar, ainda nesta segunda-feira (14), um projeto para combater os chamados supersalários, remunerações de servidores públicos que ultrapassam o teto constitucional. \"A gente tem trabalhado no texto já há um…",
+   "fonte_texto": "G1",
+   "cat": "politica",
+   "hora": "2026-12-14T10:12-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/politica/noticia/2026/12/14/durigan-diz-que-governo-deve-encaminhar-projeto-para-combater-supersalarios-ao-congresso-nesta-segunda.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Chuvas prejudicam colheita e transporte de mandioca e antecipam recesso das indústrias",
+   "trecho": "O excesso de chuvas continuou limitando os trabalhos nas lavouras de mandioca, especialmente a colheita, na maioria das regiões produtoras, informa o Centro de Estudos Avançados em Economia Aplicada (Cepea). As precipitações também danificaram estradas rurais, dificultando o…",
+   "fonte_texto": "Globo Rural",
+   "cat": "agro",
+   "hora": "2026-12-14T10:11-03:00",
+   "fontes": [
+    {
+     "nome": "Globo Rural",
+     "link": "https://globorural.globo.com/agricultura/noticia/2026/12/chuvas-prejudicam-colheita-e-transporte-de-mandioca-e-antecipam-recesso-das-industrias.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Multas por dirigir com CNH vencida somam R$ 60 milhões em 2026; veja prazo para renovação",
+   "trecho": "Viajar com CNH e licenciamento do carro vencidos dá multa; saiba renovar Autoesporte As multas aplicadas a motoristas que dirigiram com a Carteira Nacional de Habilitação (CNH) vencida há mais de 30 dias somaram R$ 60,2 milhões entre janeiro e outubro de 2026, segundo…",
+   "fonte_texto": "G1",
+   "cat": "politica",
+   "hora": "2026-12-14T10:05-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/politica/noticia/2026/12/14/multas-cnh-vencida-prazo-renovacao.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Fábrica da BYD onde chineses protestaram em telhado é a maior da América Latina na produção de elétricos",
+   "trecho": "Funcionários chineses sobem em telhado da fábrica da BYD na Bahia para cobrar salários Trabalhadores chineses que atuam nas obras da fábrica da BYD em Camaçari, na Região Metropolitana de Salvador, subiram no telhado de uma estrutura do complexo para protestar, na sexta-feira…",
+   "fonte_texto": "G1",
+   "cat": "economia",
+   "hora": "2026-12-14T10:00-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/carros/noticia/2026/12/14/perfil-byd.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Antes do G20, UE anuncia novas sanções contra a Rússia e condena 'atividades híbridas' na Europa",
+   "trecho": "Começa encontro do G20 Os países da União Europeia chegaram nesta segunda-feira (14) a um acordo político sobre um novo pacote de sanções contra a Rússia, o 22º desde o início da guerra da Ucrânia, anunciaram diplomatas da UE. ✅ Siga o canal de notícias internacionais do g1 no…",
+   "fonte_texto": "G1",
+   "cat": "mundo",
+   "hora": "2026-12-14T09:57-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/mundo/noticia/2026/12/14/ue-novas-sancoes-russia-g20.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Lula adiou anúncio de nova equipe por indefinições de última hora, como nos ministros do Republicanos",
+   "trecho": "Centrão mira ministérios de obras e pode assumir a articulação de Lula com o Congresso O presidente Luiz Inácio Lula da Silva (PT) decidiu adiar o anúncio de nomes da sua equipe do quarto mandato por indefinições de última hora. Entre os aliados da Frente Ampla e Centrão, por…",
+   "fonte_texto": "G1",
+   "cat": "politica",
+   "hora": "2026-12-14T09:40-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/14/lula-adiou-anuncio-de-nova-equipe-por-indefinicoes-de-ultima-hora-como-nos-ministros-do-republicanos.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Terremoto na China mata pelo menos 61 pessoas e danifica casas",
+   "trecho": "Um terremoto de magnitude 5,8 matou pelo menos 61 pessoas, feriu mais de 100 e danificou milhares de casas no noroeste da China nesta segunda-feira (14), informou a mídia estatal. O terremoto atingiu uma área rural e montanhosa na província de Gansu às 5h13 de hoje, perto da…",
+   "fonte_texto": "Agência Brasil",
+   "cat": "mundo",
+   "hora": "2026-12-14T09:39-03:00",
+   "fontes": [
+    {
+     "nome": "Agência Brasil",
+     "link": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/terremoto-na-china-mata-pelo-menos-61-pessoas-e-danifica-casas",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Inflamar Israel, o último recurso de Netanyahu para retornar ao poder",
+   "trecho": "Novo governo de Israel aprova investigação do atentado de 7 de Outubro Fora do governo, o ex-premiê Benjamin Netanyahu demonstra que está muito longe de escrever seu obituário político. No perfil no X, ele agora se apresenta como “próximo primeiro-ministro de Israel” e comanda…",
+   "fonte_texto": "G1",
+   "cat": "mundo",
+   "hora": "2026-12-14T09:32-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/mundo/blog/sandra-cohen/post/2026/12/14/inflamar-israel-o-ultimo-recurso-de-netanyahu-para-retornar-ao-poder.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Preços do milho caem na maior parte do Brasil com demanda mais fraca",
+   "trecho": "As cotações do milho recuaram na maioria das regiões acompanhadas pelo Centro de Estudos Avançados em Economia Aplicada (Cepea), pressionadas sobretudo pela demanda interna desaquecida. Na sexta-feira (11/12), o indicador do Cepea, baseado na região de Campinas (SP), registrou o…",
+   "fonte_texto": "Globo Rural",
+   "cat": "agro",
+   "hora": "2026-12-14T09:25-03:00",
+   "fontes": [
+    {
+     "nome": "Globo Rural",
+     "link": "https://globorural.globo.com/agricultura/milho/noticia/2026/12/precos-do-milho-caem-na-maior-parte-do-brasil-com-demanda-mais-fraca.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Zanin, Gilmar, Moraes e Cármen acompanham Dino para manter prazo de implementação da escala 5x2; placar é 5x0",
+   "trecho": "Moraes acompanha Dino e STF tem 2x0 para manter regras de implementação da escala 5x2 Os ministros Gilmar Mendes e Alexandre de Moraes e a ministra Cármen Lúcia, do Supremo Tribunal Federal (STF), votaram nesta segunda-feira (14) para manter as regras e o prazo aprovados pelo…",
+   "fonte_texto": "G1",
+   "cat": "politica",
+   "hora": "2026-12-14T09:10-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/politica/noticia/2026/12/14/julgamento-5x2-stf.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "13º salário: prazo para pagamento da 2ª parcela termina nesta semana; calculadora mostra o valor a receber",
+   "trecho": "Décimo terceiro: gastar, pagar dívidas ou guardar dinheiro? Termina nesta sexta-feira (18) o prazo para as empresas pagarem a segunda parcela do 13º salário aos trabalhadores com carteira assinada. Neste ano, o pagamento foi antecipado porque o prazo legal, 20 de dezembro, cai…",
+   "fonte_texto": "G1",
+   "cat": "economia",
+   "hora": "2026-12-14T09:08-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/14/13o-salario-prazo-para-pagamento-da-2a-parcela-termina-nesta-semana-calculadora-mostra-o-valor-a-receber.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Analistas elevam projeção de inflação em 2026; estimativa de crescimento do PIB se mantém",
+   "trecho": "Os economistas do mercado financeiro elevaram a estimativa de inflação para 2026. As informações fazem parte do \"Boletim Focus\", divulgado nesta segunda-feira (14) pelo Banco Central (BC), com base em pesquisa realizada na última semana com mais de 100 instituições financeiras…",
+   "fonte_texto": "G1",
+   "cat": "economia",
+   "hora": "2026-12-14T09:07-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/economia/noticia/2026/12/14/analistas-elevam-projecao-de-inflacao-e-reduzem-estimativa-de-crescimento-do-pib-em-2026.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "PF passa a exigir conta gov.br para emissão de passaporte; veja o que muda",
+   "trecho": "Passaporte brasileiro Jeferson Gonçalves/Rede Amazônica A Polícia Federal (PF) passa a exigir, a partir desta segunda-feira (14), uma conta individual no gov.br para solicitar a emissão de passaporte. A mudança vale para pessoas de todas as idades, inclusive crianças e…",
+   "fonte_texto": "G1",
+   "cat": "economia",
+   "hora": "2026-12-14T09:06-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/economia/noticia/2026/12/14/pf-passa-a-exigir-conta-no-govbr-para-emissao-de-passaporte-inclusive-de-criancas-veja-o-que-muda.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "STF tem maioria para vetar delegados da PF em gabinetes em meio a disputa e recados de ministros",
+   "trecho": "O STF (Supremo Tribunal Federal) formou maioria para vetar a nomeação de delegados da Polícia Federal em gabinetes de ministros da corte. Antes, no entanto, o ministro André Mendonça havia pedido vista -mais tempo de análise- e interrompeu o julgamento da proposta. Leia mais…",
+   "fonte_texto": "Folha",
+   "cat": "politica",
+   "hora": "2026-12-14T09:01-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/mendonca-pede-vista-e-interrompe-julgamento-de-veto-a-delegados-da-pf-no-stf.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Fiat Argo X tem visual diferentão, mas esbarra em espaço e consumo; veja os pontos fortes e fracos",
+   "trecho": "Fiat Argo X: híbrido bebe mais que rivais a combustão É fato que o novo Fiat Argo X não passa despercebido nas ruas. Não pela cor verde-pistache, mas pelo desenho que lembra uma versão moderníssima do Uno de 2013. Quem puxou assunto com a reportagem do g1 sobre o novo hatch fez…",
+   "fonte_texto": "G1",
+   "cat": "economia",
+   "hora": "2026-12-14T09:00-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/carros/noticia/2026/12/14/fiat-argo-x-tem-visual-diferentao-mas-esbarra-em-espaco-e-consumo-veja-os-pontos-fortes-e-fracos.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Congresso desvirtua PEC para ficar com a melhor parte",
+   "trecho": "\"Quem parte e reparte e não fica com a melhor parte ou é bobo ou não tem arte.\" É um ditado antigo que bem poderia ser afixado na entrada dos plenários na Câmara dos Deputados e do Senado para definir o mote condutor de um colegiado versado na arte das manhas, ao qual os bobos…",
+   "fonte_texto": "Folha",
+   "cat": "politica",
+   "hora": "2026-12-14T09:00-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/dora-kramer/2026/12/congresso-desvirtua-pec-para-ficar-com-a-melhor-parte.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Sérvia reforça segurança após explosões em complexo industrial; número de mortos sobe para 14",
+   "trecho": "Explosões em fábrica na Sérvia deixam 14 mortos A Sérvia reforçou a segurança em instalações-chave do país relacionadas à indústria e à Defesa após uma série de explosões em uma fábrica de explosivos ter deixado 14 mortos e mais de 1.700 feridos, além de causar graves danos a…",
+   "fonte_texto": "G1",
+   "cat": "mundo",
+   "hora": "2026-12-14T08:53-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/mundo/noticia/2026/12/14/servia-explosao-reforca-seguranca-mortos-sobe-para-14.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Motorola pode lançar fone de ouvido com câmera",
+   "trecho": "Modelo será o sucessor do Moto Buds Loop, com design open-ear, e deve ser anunciado durante a CES 2027. Motorola pode lançar fone de ouvido com câmera",
+   "fonte_texto": "Tecnoblog",
+   "cat": "tecnologia",
+   "hora": "2026-12-14T08:47-03:00",
+   "fontes": [
+    {
+     "nome": "Tecnoblog",
+     "link": "https://tecnoblog.net/noticias/motorola-pode-lancar-fone-de-ouvido-com-camera/",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Novo governo de Israel cria comissão para investigar falhas do 7 de Outubro",
+   "trecho": "O novo governo de Israel aprovou nesta segunda-feira (14) a criação de uma comissão de investigação independente sobre as falhas de segurança que permitiram o ataque do Hamas de 7 de outubro de 2023, o mais letal da história do país. Leia mais (12/14/2026 - 08h09)",
+   "fonte_texto": "Folha",
+   "cat": "mundo",
+   "hora": "2026-12-14T08:09-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/novo-governo-de-israel-cria-comissao-para-investigar-falhas-do-7-de-outubro.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Europeus em situação de rua enfrentam pressão para deixar a Alemanha",
+   "trecho": "Número de pessoas em situação de rua continua a aumentar nas maiores cidades da Alemanha. Muitos são oriundos de outros países da União Europeia. Setores políticos pressionam por deportações e ONGs criticam planos.",
+   "fonte_texto": "DW Brasil",
+   "cat": "mundo",
+   "hora": "2026-12-14T07:45-03:00",
+   "fontes": [
+    {
+     "nome": "DW Brasil",
+     "link": "https://www.dw.com/pt-br/europeus-em-situação-de-rua-enfrentam-pressão-para-deixar-a-alemanha/a-80216941?maca=bra-rss-br-all-1030-rdf",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Estreia de GTA 6 foi marcada por alta de atestados médicos na Alemanha",
+   "trecho": "Análise de operadora de plano de saúde aponta que licenças médicas entre homens de até 26 anos aumentaram 32% em Berlim no dia do lançamento do jogo. Empresa, no entanto, alerta contra conclusões precipitadas.",
+   "fonte_texto": "DW Brasil",
+   "cat": "mundo",
+   "hora": "2026-12-14T07:09-03:00",
+   "fontes": [
+    {
+     "nome": "DW Brasil",
+     "link": "https://www.dw.com/pt-br/estreia-de-gta-6-foi-marcada-por-alta-de-atestados-médicos-na-alemanha/a-80216059?maca=bra-rss-br-all-1030-rdf",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Lula prioriza China, Canadá e México no G20 em meio a divergências comerciais com Trump",
+   "trecho": "O presidente Luiz Inácio Lula da Silva participa, nesta segunda-feira (14), da cúpula de líderes do G20, em Miami, nos Estados Unidos, sem uma reunião bilateral prevista com o presidente americano, Donald Trump. Lula foi convidado, mas não deve participar do jantar oferecido por…",
+   "fonte_texto": "RFI Brasil",
+   "cat": "mundo",
+   "hora": "2026-12-14T07:09-03:00",
+   "fontes": [
+    {
+     "nome": "RFI Brasil",
+     "link": "https://www.rfi.fr/br/podcasts/linha-direta/20261214-lula-prioriza-china-canad%C3%A1-e-m%C3%A9xico-no-g20-em-meio-a-diverg%C3%AAncias-comerciais-com-trump",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Mira horrorosa, abaixo da crítica, tira Palmeiras da Copa Intercontinental",
+   "trecho": "Com a queda diante do Mamelodi Sundowns , da África do Sul, na semifinal da Copa Intercontinental no sábado (12), o Palmeiras continua sem conquistar uma competição de caráter mundial, o grande sonho de seus torcedores. Tristeza desses, alegria dos arquirrivais corintianos e…",
+   "fonte_texto": "Folha",
+   "cat": "esportes",
+   "hora": "2026-12-14T07:01-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/esporte/rss091/*https://www1.folha.uol.com.br/blogs/o-mundo-e-uma-bola/2026/12/mira-horrorosa-abaixo-da-critica-tira-palmeiras-da-copa-intercontinental.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "STF forma maioria para proibir delegados em gabinetes do Supremo; Mendonça suspendeu julgamento",
+   "trecho": "Mendonça pede vista e suspende análise de proposta que veta delegados em gabinetes do STF O Supremo Tribunal Federal (STF) formou maioria nesta segunda-feira (14) para proibir que delegados da Polícia Federal (PF), policiais e militares atuem nos gabinetes dos ministros como…",
+   "fonte_texto": "G1",
+   "cat": "politica",
+   "hora": "2026-12-14T06:41-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/politica/noticia/2026/12/14/fachin-vota-para-proibir-delegados-em-gabinetes-do-stf-mendonca-ve-direcionamento-e-suspende-julgamento.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Premiê de Israel promete destruir Hamas em 1 ano e meio e aprova investigação sobre 7 de outubro",
+   "trecho": "Novo governo de Israel aprova investigação do atentado de 7 de Outubro O novo primeiro-ministro de Israel, Gadi Eisenkot, assumiu o compromisso de destruir ou desarmar o grupo terrorista palestino Hamas no prazo de um ano e meio, nesta segunda-feira (14). ✅ Siga o canal de…",
+   "fonte_texto": "G1",
+   "cat": "mundo",
+   "hora": "2026-12-14T06:29-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/mundo/noticia/2026/12/14/primeiro-ministro-de-israel-promete-destruir-ou-desarmar-o-hamas-em-um-ano-e-meio.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Ciro Nogueira deve ficar pouco tempo como secretário em Teresina e planeja se basear em SP",
+   "trecho": "Presidente do PP , o senador Ciro Nogueira (PI) disse a aliados que sua nomeação como secretário de Articulação Institucional da Prefeitura de Teresina deve ter vida curta. Leia mais (12/14/2026 - 06h00)",
+   "fonte_texto": "Folha",
+   "cat": "politica",
+   "hora": "2026-12-14T06:00-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/ciro-nogueira-deve-ficar-pouco-tempo-como-secretario-em-teresina-e-planeja-se-basear-em-sp.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Pode ser cedo para escrever o obituário político de Binyamin Netanyahu",
+   "trecho": "Binyamin Netanyahu já passou por isso antes. Afastado do cargo de primeiro-ministro em 1999, após três anos no poder, ele voltou triunfante em 2009 e se tornou o premiê com o mandato mais longo da história de Israel . Derrotado novamente em 2021, conseguiu retornar 18 meses…",
+   "fonte_texto": "Folha",
+   "cat": "mundo",
+   "hora": "2026-12-14T06:00-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/ainda-e-cedo-para-escrever-o-obituario-politico-de-binyamin-netanyahu.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Dívidas com chips de IA como garantia superam US$ 200 bilhões",
+   "trecho": "O volume de empréstimos que têm como garantia os chips que sustentam a expansão da inteligência artificial superou US$ 200 bilhões, à medida que empresas de IA e novos provedores de computação em nuvem recorrem ao crédito para financiar a compra de processadores da Nvidia e do…",
+   "fonte_texto": "Folha",
+   "cat": "tecnologia",
+   "hora": "2026-12-14T06:00-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/tec/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/dividas-com-chips-de-ia-como-garantia-superam-us-200-bilhoes.shtml",
+     "paywall": true
+    }
+   ]
+  }
+ ],
+ "fontes_indisponiveis": [],
+ "fontes_consultadas": [
+  "A Tarde",
+  "Agência Brasil",
+  "BBC News Brasil",
+  "CNN Brasil",
+  "Canal Rural",
+  "DW Brasil",
+  "Estadão",
+  "Folha",
+  "G1",
+  "G1 Bahia",
+  "Globo Rural",
+  "Poder360",
+  "RFI Brasil",
+  "Tecnoblog",
+  "Valor Econômico",
+  "ge"
+ ],
+ "total_noticias_lidas": 313
+}
