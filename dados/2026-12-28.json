@@ -1,0 +1,2282 @@
+{
+ "edicao": "2026-12-28",
+ "gerado_em": "2026-12-28T16:58-03:00",
+ "janela": {
+  "inicio": "2026-12-27T06:00-03:00",
+  "fim": "2026-12-28T06:00-03:00"
+ },
+ "tres_do_dia": [
+  {
+   "titulo": "Cuba nega ameaça militar aos EUA e reivindica direito de defesa",
+   "trecho": "Cuba anuncia perdão a 700 presos em meio à grande pressão econômica dos Estados Unidos Jornal Nacional/ Reprodução O chanceler cubano, Bruno Rodríguez, rejeitou, neste domingo (27), a ideia de que seu país represente uma ameaça militar aos Estados Unidos e reivindicou o \"direito…",
+   "fonte_texto": "G1",
+   "cat": "mundo",
+   "hora": "2026-12-28T05:56-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/mundo/noticia/2026/12/28/ataque-militar-dos-eua-contra-cuba-leia-na-integra-o-comunicado-de-trump.ghtml",
+     "paywall": false
+    },
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/democratas-se-posicionam-contra-eventual-ataque-de-trump-a-cuba.shtml",
+     "paywall": true
+    },
+    {
+     "nome": "RFI Brasil",
+     "link": "https://www.rfi.fr/br/am%C3%A9ricas/20261227-eua-deslocam-22-avi%C3%B5es-tanque-para-a-fl%C3%B3rida-em-meio-a-especula%C3%A7%C3%B5es-sobre-a%C3%A7%C3%A3o-militar-contra-cuba",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Israel lança onda de ataques no Líbano após matar comandante do Hezbollah",
+   "trecho": "Israel lança onda de ataques no Líbano neste domingo (27) Israel realizou uma série de ataques aéreos na região do Vale do Bekaa, no leste do Líbano e um conhecido reduto do Hezbollah, neste domingo (27). A ofensiva ocorre um dia após as forças israelenses matarem um comandante…",
+   "fonte_texto": "G1",
+   "cat": "mundo",
+   "hora": "2026-12-27T08:19-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/mundo/noticia/2026/12/27/israel-lanca-onda-de-ataques-no-libano-apos-matar-comandante-do-hezbollah.ghtml",
+     "paywall": false
+    },
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/israel-mata-comandante-do-hezbollah-no-libano-e-intensifica-ofensiva-no-pais.shtml",
+     "paywall": true
+    },
+    {
+     "nome": "RFI Brasil",
+     "link": "https://www.rfi.fr/br/mundo/20261227-israel-intensifica-ataques-no-l%C3%ADbano-ap%C3%B3s-matar-chefe-militar-do-hezbollah",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Invasão da Baía dos Porcos, charutos envenenados e máfia: EUA têm histórico de tentativas de derrubar regime de Cuba",
+   "trecho": "Fidel Castro na ONU na década de 1970 UN Photo/Saw Lwin Durante décadas a fio, Cuba foi uma aliada de primeira hora dos EUA. Isso mudou no dia 1º de janeiro de 1959, quando Fidel Castro e seus combatentes tomaram a capital, Havana, e depuseram o ditador Fulgencio Batista, um…",
+   "fonte_texto": "G1",
+   "cat": "mundo",
+   "hora": "2026-12-28T05:37-03:00",
+   "fontes": [
+    {
+     "nome": "BBC News Brasil",
+     "link": "https://www.bbc.com/portuguese/articles/cr15535wkeq1o?at_medium=RSS&at_campaign=rss",
+     "paywall": false
+    },
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/mundo/noticia/2026/12/28/invasao-da-baia-dos-porcos-charutos-envenenados-e-mafia-eua-tem-historico-de-tentativas-de-derrubar-regime-de-cuba.ghtml",
+     "paywall": false
+    }
+   ]
+  }
+ ],
+ "categorias": {
+  "brasil": [
+   {
+    "titulo": "EUA atacam Cuba, e Trump diz ter destruído programa de drones e mísseis da ilha",
+    "trecho": "Os Estados Unidos atacaram Cuba nesta segunda-feira (28), após meses de tensões e ameaças de Washington contra o país caribenho. A ofensiva foi anunciada pelo presidente Donald Trump , que afirmou que as forças americanas lançaram um ataque de precisão para destruir instalações…",
+    "fonte_texto": "Folha",
+    "cat": "brasil",
+    "hora": "2026-12-28T05:09-03:00",
+    "fontes": [
+     {
+      "nome": "Folha",
+      "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/trump-diz-que-eua-lancaram-ataque-de-precisao-contra-cuba.shtml",
+      "paywall": true
+     }
+    ]
+   },
+   {
+    "titulo": "Podcast discute se sabemos descansar e trata dos benefícios do descanso pleno",
+    "trecho": "Os dias de folga no fim do ano nem sempre significam momentos de descanso. Muita gente relata dificuldade de aproveitar o tempo livre para relaxar e se desligar completamente de obrigações. Os motivos são variados e incluem um sentimento de culpa de não fazer nada, mas também…",
+    "fonte_texto": "Folha",
+    "cat": "brasil",
+    "hora": "2026-12-28T05:00-03:00",
+    "fontes": [
+     {
+      "nome": "Folha",
+      "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/podcasts/2026/12/podcast-discute-se-sabemos-descansar-e-trata-dos-beneficios-do-descanso-pleno.shtml",
+      "paywall": true
+     }
+    ]
+   }
+  ],
+  "politica": [
+   {
+    "titulo": "Jogadora Letícia Villar, libertada após troca de presos com a Rússia, chega ao ES e deixa aeroporto escondida",
+    "trecho": "Letícia Villar, ao centro, com os advogados Lahis Rosa e Rodrigo Sardenbergmdepois de voltar ao Brasil Reprodução A jogadora brasileira de futebol de areia Letícia Villar chegou a Espírito Santo, na tarde deste domingo (27), e reencontrou familiares ao desembarcar no Aeroporto…",
+    "fonte_texto": "G1",
+    "cat": "politica",
+    "hora": "2026-12-27T17:53-03:00",
+    "fontes": [
+     {
+      "nome": "G1",
+      "link": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/27/jogadora-leticia-villar-que-estava-presa-na-russia-chega-ao-es-e-reencontra-familia-apos-acordo-de-troca-de-presos-jogadora-leticia-villar-que-estava-presa-na-russia-chega-ao-es-e-sai-escondida-de-aeroporto-jogadora-leticia-villar-que-estava-presa-na-russia-e-foi-libertada-apos-troca-de-presos-chega-ao-es-e-sai-escondida-de-aeroporto-jogadora-leticia-villar-presa-na-russia-e-libertada-apos-troca-de-presos-chega-ao-es-e-deixa-aeroporto-escondida.ghtml",
+      "paywall": false
+     },
+     {
+      "nome": "Folha",
+      "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/atleta-lele-villar-e-libertada-de-prisao-na-russia-e-esta-em-voo-para-vitoria.shtml",
+      "paywall": true
+     }
+    ]
+   },
+   {
+    "titulo": "Polícia descarta elo de ex-funcionário da Transwolff com furto a escritório de Milton Leite",
+    "trecho": "",
+    "fonte_texto": "Estadão",
+    "cat": "politica",
+    "hora": "2026-12-28T05:30-03:00",
+    "fontes": [
+     {
+      "nome": "Estadão",
+      "link": "https://www.estadao.com.br/politica/policia-descarta-elo-de-ex-funcionario-da-transwolff-com-furto-a-escritorio-de-milton-leite/",
+      "paywall": true
+     }
+    ]
+   }
+  ],
+  "economia": [
+   {
+    "titulo": "Trump diz que Fed é o 'maior' inimigo dos EUA, à frente de China e Rússia",
+    "trecho": "O presidente dos Estados Unidos, Donald Trump, durante entrevista coletiva na cúpula do G20, em 15 de dezembro de 2026 Yves Herman/REUTERS O presidente americano, Donald Trump, afirmou, neste domingo (27), que o Federal Reserve (Fed) era o \"inimigo mais perigoso\" do país, e…",
+    "fonte_texto": "G1",
+    "cat": "economia",
+    "hora": "2026-12-27T21:17-03:00",
+    "fontes": [
+     {
+      "nome": "G1",
+      "link": "https://g1.globo.com/mundo/noticia/2026/12/27/trump-diz-que-fed-e-o-maior-inimigo-dos-eua-a-frente-de-china-e-russia.ghtml",
+      "paywall": false
+     },
+     {
+      "nome": "Folha",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/trump-chama-o-fed-de-maior-inimigo-dos-eua-a-frente-da-china-ou-da-russia.shtml",
+      "paywall": true
+     }
+    ]
+   },
+   {
+    "titulo": "'Me aposentei': profissionais que abandonaram carreiras para produzir conteúdo erótico",
+    "trecho": "Profissionais que abandonaram carreiras para produzir conteúdo erótico Reprodução Naiane Porfírio, de 35 anos, havia realizado o sonho de ter o próprio consultório veterinário em São Paulo (SP). Especializada em cardiologia e pneumologia de cães e gatos, ela se dedicava…",
+    "fonte_texto": "G1",
+    "cat": "economia",
+    "hora": "2026-12-27T07:56-03:00",
+    "fontes": [
+     {
+      "nome": "G1",
+      "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/27/profissionais-carreiras-conteudo-erotico.ghtml",
+      "paywall": false
+     },
+     {
+      "nome": "DW Brasil",
+      "link": "https://www.dw.com/pt-br/profissionais-que-abandonaram-carreiras-para-produzir-conteúdo-erótico/a-80156437?maca=bra-rss-br-all-1030-rdf",
+      "paywall": false
+     }
+    ]
+   }
+  ],
+  "mundo": [
+   {
+    "titulo": "Ataques israelenses deixam quatro mortos em Gaza, incluindo criança",
+    "trecho": "Palestinos inspecionam os destroços de uma casa atingida por um ataque aéreo israelense na Cidade de Gaza. REUTERS/Dawoud Abu Alkas Quatro pessoas, entre elas uma menina de 11 anos, morreram neste domingo (27) em ataques aéreos e disparos israelenses na Faixa de Gaza, segundo os…",
+    "fonte_texto": "G1",
+    "cat": "mundo",
+    "hora": "2026-12-28T01:46-03:00",
+    "fontes": [
+     {
+      "nome": "Folha",
+      "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/forcas-israelenses-matam-quatro-em-gaza-incluindo-menina-de-11-anos-diz-defesa-civil.shtml",
+      "paywall": true
+     },
+     {
+      "nome": "G1",
+      "link": "https://g1.globo.com/mundo/noticia/2026/12/27/ataques-israelenses-deixam-quatro-mortos-em-gaza-incluindo-crianca.ghtml",
+      "paywall": false
+     }
+    ]
+   },
+   {
+    "titulo": "Iranianos relatam escalada de tortura e execuções: 'Regime quer traumatizar uma geração'",
+    "trecho": "Segundo organizações de direitos humanos, o Irã não executava presos políticos com tanta frequência havia décadas EPA/Shutterstock Atenção: esta reportagem contém relatos que podem perturbar alguns leitores. Uma semana depois de milhares de manifestantes iranianos serem mortos a…",
+    "fonte_texto": "G1",
+    "cat": "mundo",
+    "hora": "2026-12-27T17:59-03:00",
+    "fontes": [
+     {
+      "nome": "G1",
+      "link": "https://g1.globo.com/mundo/noticia/2026/12/27/iranianos-relatam-escalada-de-tortura-e-execucoes-regime-quer-traumatizar-uma-geracao.ghtml",
+      "paywall": false
+     },
+     {
+      "nome": "BBC News Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/ck4ggqpzdv9zo?at_medium=RSS&at_campaign=rss",
+      "paywall": false
+     }
+    ]
+   }
+  ],
+  "tecnologia": [
+   {
+    "titulo": "'Bom de cama': saiba como o smartwatch mede o sono no pulso",
+    "trecho": "Como o smartwatch sabe que estou dormindo? Você é \"bom de cama\" mesmo? Calma, não é o que está pensando: a tecnologia ajuda a dar essa resposta, pelo menos em relação às suas noites de sono. Com sensores ópticos e rastreadores de movimento, o smartwatch consegue avaliar como foi…",
+    "fonte_texto": "G1",
+    "cat": "tecnologia",
+    "hora": "2026-12-28T04:00-03:00",
+    "fontes": [
+     {
+      "nome": "G1",
+      "link": "https://g1.globo.com/guia/guia-de-compras/tecnologia/celulares/sono-como-smartwatch-sabe-que-estou-dormindo-1.ghtml",
+      "paywall": false
+     }
+    ]
+   },
+   {
+    "titulo": "Celular caiu na água: saiba o que fazer para salvar o aparelho",
+    "trecho": "Saiba o que fazer se o celular cair na água O celular caiu na água ou, por algum acidente, ficou encharcado. Calma, dá para tentar salvar o smartphone. O Guia de Compras reuniu as imelhores recomendações dos fabricantes para tentar resolver o problema. Nada de colocar o aparelho…",
+    "fonte_texto": "G1",
+    "cat": "tecnologia",
+    "hora": "2026-12-28T02:00-03:00",
+    "fontes": [
+     {
+      "nome": "G1",
+      "link": "https://g1.globo.com/guia/guia-de-compras/tecnologia/celulares/celular-caiu-na-agua-saiba-o-que-fazer-para-salvar-o-aparelho.ghtml",
+      "paywall": false
+     }
+    ]
+   }
+  ],
+  "esportes": [
+   {
+    "titulo": "Psiquiatra condenada pela morte de Maradona classifica decisão como 'totalmente injusta'",
+    "trecho": "Justiça da Argentina condena seis membros da equipe médica de Maradona pela morte do ex-jogador A psiquiatra Agustina Cosachov questionou a sentença que a condenou a nove anos de prisão pela morte de Diego Maradona e alertou para as possíveis consequências para o exercício da…",
+    "fonte_texto": "G1",
+    "cat": "esportes",
+    "hora": "2026-12-27T14:29-03:00",
+    "fontes": [
+     {
+      "nome": "Folha",
+      "link": "https://redir.folha.com.br/redir/online/esporte/rss091/*https://www1.folha.uol.com.br/esporte/2026/12/psiquiatra-condenada-pela-morte-de-maradona-classifica-decisao-como-totalmente-injusta.shtml",
+      "paywall": true
+     },
+     {
+      "nome": "G1",
+      "link": "https://g1.globo.com/mundo/noticia/2026/12/27/psiquiatra-condenada-pela-morte-de-maradona-classifica-decisao-como-totalmente-injusta.ghtml",
+      "paywall": false
+     }
+    ]
+   }
+  ],
+  "bahia": [
+   {
+    "titulo": "Prefeitura baiana planeja comercialização de peixe-leão; especialista alerta para riscos",
+    "trecho": "Peixes-leão capturados em Porto Seguro Prefeitura de Porto Seguro A comercialização do peixe-leão, espécie invasora que ameaça o ecossistema marinho na Bahia, é uma das medidas previstas pela Prefeitura de Porto Seguro para combater a disseminação da espécie na região. 🔎 O…",
+    "fonte_texto": "G1 Bahia",
+    "cat": "bahia",
+    "hora": "2026-12-28T03:00-03:00",
+    "fontes": [
+     {
+      "nome": "G1 Bahia",
+      "link": "https://g1.globo.com/ba/bahia/noticia/2026/12/28/especialista-alerta-para-riscos-de-comercializar-peixe-boi.ghtml",
+      "paywall": false
+     }
+    ]
+   }
+  ]
+ },
+ "acervo": [
+  {
+   "titulo": "Cuba nega ameaça militar aos EUA e reivindica direito de defesa",
+   "trecho": "Cuba anuncia perdão a 700 presos em meio à grande pressão econômica dos Estados Unidos Jornal Nacional/ Reprodução O chanceler cubano, Bruno Rodríguez, rejeitou, neste domingo (27), a ideia de que seu país represente uma ameaça militar aos Estados Unidos e reivindicou o \"direito…",
+   "fonte_texto": "G1",
+   "cat": "mundo",
+   "hora": "2026-12-28T05:56-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/mundo/noticia/2026/12/28/ataque-militar-dos-eua-contra-cuba-leia-na-integra-o-comunicado-de-trump.ghtml",
+     "paywall": false
+    },
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/democratas-se-posicionam-contra-eventual-ataque-de-trump-a-cuba.shtml",
+     "paywall": true
+    },
+    {
+     "nome": "RFI Brasil",
+     "link": "https://www.rfi.fr/br/am%C3%A9ricas/20261227-eua-deslocam-22-avi%C3%B5es-tanque-para-a-fl%C3%B3rida-em-meio-a-especula%C3%A7%C3%B5es-sobre-a%C3%A7%C3%A3o-militar-contra-cuba",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Israel lança onda de ataques no Líbano após matar comandante do Hezbollah",
+   "trecho": "Israel lança onda de ataques no Líbano neste domingo (27) Israel realizou uma série de ataques aéreos na região do Vale do Bekaa, no leste do Líbano e um conhecido reduto do Hezbollah, neste domingo (27). A ofensiva ocorre um dia após as forças israelenses matarem um comandante…",
+   "fonte_texto": "G1",
+   "cat": "mundo",
+   "hora": "2026-12-27T08:19-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/mundo/noticia/2026/12/27/israel-lanca-onda-de-ataques-no-libano-apos-matar-comandante-do-hezbollah.ghtml",
+     "paywall": false
+    },
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/israel-mata-comandante-do-hezbollah-no-libano-e-intensifica-ofensiva-no-pais.shtml",
+     "paywall": true
+    },
+    {
+     "nome": "RFI Brasil",
+     "link": "https://www.rfi.fr/br/mundo/20261227-israel-intensifica-ataques-no-l%C3%ADbano-ap%C3%B3s-matar-chefe-militar-do-hezbollah",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Invasão da Baía dos Porcos, charutos envenenados e máfia: EUA têm histórico de tentativas de derrubar regime de Cuba",
+   "trecho": "Fidel Castro na ONU na década de 1970 UN Photo/Saw Lwin Durante décadas a fio, Cuba foi uma aliada de primeira hora dos EUA. Isso mudou no dia 1º de janeiro de 1959, quando Fidel Castro e seus combatentes tomaram a capital, Havana, e depuseram o ditador Fulgencio Batista, um…",
+   "fonte_texto": "G1",
+   "cat": "mundo",
+   "hora": "2026-12-28T05:37-03:00",
+   "fontes": [
+    {
+     "nome": "BBC News Brasil",
+     "link": "https://www.bbc.com/portuguese/articles/cr15535wkeq1o?at_medium=RSS&at_campaign=rss",
+     "paywall": false
+    },
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/mundo/noticia/2026/12/28/invasao-da-baia-dos-porcos-charutos-envenenados-e-mafia-eua-tem-historico-de-tentativas-de-derrubar-regime-de-cuba.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Ataques israelenses deixam quatro mortos em Gaza, incluindo criança",
+   "trecho": "Palestinos inspecionam os destroços de uma casa atingida por um ataque aéreo israelense na Cidade de Gaza. REUTERS/Dawoud Abu Alkas Quatro pessoas, entre elas uma menina de 11 anos, morreram neste domingo (27) em ataques aéreos e disparos israelenses na Faixa de Gaza, segundo os…",
+   "fonte_texto": "G1",
+   "cat": "mundo",
+   "hora": "2026-12-28T01:46-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/forcas-israelenses-matam-quatro-em-gaza-incluindo-menina-de-11-anos-diz-defesa-civil.shtml",
+     "paywall": true
+    },
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/mundo/noticia/2026/12/27/ataques-israelenses-deixam-quatro-mortos-em-gaza-incluindo-crianca.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Trump diz que Fed é o 'maior' inimigo dos EUA, à frente de China e Rússia",
+   "trecho": "O presidente dos Estados Unidos, Donald Trump, durante entrevista coletiva na cúpula do G20, em 15 de dezembro de 2026 Yves Herman/REUTERS O presidente americano, Donald Trump, afirmou, neste domingo (27), que o Federal Reserve (Fed) era o \"inimigo mais perigoso\" do país, e…",
+   "fonte_texto": "G1",
+   "cat": "economia",
+   "hora": "2026-12-27T21:17-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/mundo/noticia/2026/12/27/trump-diz-que-fed-e-o-maior-inimigo-dos-eua-a-frente-de-china-e-russia.ghtml",
+     "paywall": false
+    },
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/trump-chama-o-fed-de-maior-inimigo-dos-eua-a-frente-da-china-ou-da-russia.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Iranianos relatam escalada de tortura e execuções: 'Regime quer traumatizar uma geração'",
+   "trecho": "Segundo organizações de direitos humanos, o Irã não executava presos políticos com tanta frequência havia décadas EPA/Shutterstock Atenção: esta reportagem contém relatos que podem perturbar alguns leitores. Uma semana depois de milhares de manifestantes iranianos serem mortos a…",
+   "fonte_texto": "G1",
+   "cat": "mundo",
+   "hora": "2026-12-27T17:59-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/mundo/noticia/2026/12/27/iranianos-relatam-escalada-de-tortura-e-execucoes-regime-quer-traumatizar-uma-geracao.ghtml",
+     "paywall": false
+    },
+    {
+     "nome": "BBC News Brasil",
+     "link": "https://www.bbc.com/portuguese/articles/ck4ggqpzdv9zo?at_medium=RSS&at_campaign=rss",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Jogadora Letícia Villar, libertada após troca de presos com a Rússia, chega ao ES e deixa aeroporto escondida",
+   "trecho": "Letícia Villar, ao centro, com os advogados Lahis Rosa e Rodrigo Sardenbergmdepois de voltar ao Brasil Reprodução A jogadora brasileira de futebol de areia Letícia Villar chegou a Espírito Santo, na tarde deste domingo (27), e reencontrou familiares ao desembarcar no Aeroporto…",
+   "fonte_texto": "G1",
+   "cat": "politica",
+   "hora": "2026-12-27T17:53-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/27/jogadora-leticia-villar-que-estava-presa-na-russia-chega-ao-es-e-reencontra-familia-apos-acordo-de-troca-de-presos-jogadora-leticia-villar-que-estava-presa-na-russia-chega-ao-es-e-sai-escondida-de-aeroporto-jogadora-leticia-villar-que-estava-presa-na-russia-e-foi-libertada-apos-troca-de-presos-chega-ao-es-e-sai-escondida-de-aeroporto-jogadora-leticia-villar-presa-na-russia-e-libertada-apos-troca-de-presos-chega-ao-es-e-deixa-aeroporto-escondida.ghtml",
+     "paywall": false
+    },
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/atleta-lele-villar-e-libertada-de-prisao-na-russia-e-esta-em-voo-para-vitoria.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Psiquiatra condenada pela morte de Maradona classifica decisão como 'totalmente injusta'",
+   "trecho": "Justiça da Argentina condena seis membros da equipe médica de Maradona pela morte do ex-jogador A psiquiatra Agustina Cosachov questionou a sentença que a condenou a nove anos de prisão pela morte de Diego Maradona e alertou para as possíveis consequências para o exercício da…",
+   "fonte_texto": "G1",
+   "cat": "esportes",
+   "hora": "2026-12-27T14:29-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/esporte/rss091/*https://www1.folha.uol.com.br/esporte/2026/12/psiquiatra-condenada-pela-morte-de-maradona-classifica-decisao-como-totalmente-injusta.shtml",
+     "paywall": true
+    },
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/mundo/noticia/2026/12/27/psiquiatra-condenada-pela-morte-de-maradona-classifica-decisao-como-totalmente-injusta.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Ucrânia anuncia ataque inédito à Rússia usando apenas mísseis próprios",
+   "trecho": "Rússia atinge a Ucrânia com mísseis balísticos logo depois do fim da trégua As forças ucranianas fizeram um ataque na madrugada deste domingo (27) a uma fábrica russa de armas usando, pela primeira vez, apenas tecnologia doméstica de mísseis, anunciou o presidente Volodimir…",
+   "fonte_texto": "G1",
+   "cat": "mundo",
+   "hora": "2026-12-27T14:15-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/mundo/noticia/2026/12/27/ucrania-anuncia-ataque-inedito-a-russia-usando-apenas-misseis-proprios.ghtml",
+     "paywall": false
+    },
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/ucrania-ataca-russia-usando-apenas-misseis-nacionais-pela-1a-vez-diz-zelenski.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "O gênio africano que, há mais de 2 mil anos, com um graveto, provou que a Terra é redonda",
+   "trecho": "Eratóstenes de Cirene conseguiu estimar, com boa precisão, o tamanho da circunferência do planeta Domínio público Ainda há quem não acredite que a Terra seja redonda, mesmo com todos os avanços científicos — da geografia à astronomia. Mas, para um sábio da antiguidade…",
+   "fonte_texto": "G1",
+   "cat": "mundo",
+   "hora": "2026-12-27T09:27-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/mundo/noticia/2026/12/27/o-genio-africano-que-ha-mais-de-2-mil-anos-com-um-graveto-provou-que-a-terra-e-redonda.ghtml",
+     "paywall": false
+    },
+    {
+     "nome": "BBC News Brasil",
+     "link": "https://www.bbc.com/portuguese/articles/cv988yer4y40o?at_medium=RSS&at_campaign=rss",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "'Me aposentei': profissionais que abandonaram carreiras para produzir conteúdo erótico",
+   "trecho": "Profissionais que abandonaram carreiras para produzir conteúdo erótico Reprodução Naiane Porfírio, de 35 anos, havia realizado o sonho de ter o próprio consultório veterinário em São Paulo (SP). Especializada em cardiologia e pneumologia de cães e gatos, ela se dedicava…",
+   "fonte_texto": "G1",
+   "cat": "economia",
+   "hora": "2026-12-27T07:56-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/27/profissionais-carreiras-conteudo-erotico.ghtml",
+     "paywall": false
+    },
+    {
+     "nome": "DW Brasil",
+     "link": "https://www.dw.com/pt-br/profissionais-que-abandonaram-carreiras-para-produzir-conteúdo-erótico/a-80156437?maca=bra-rss-br-all-1030-rdf",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Raúl Castro, Díaz-Canel, 'Raulito': quem é quem na cúpula do regime cubano",
+   "trecho": "Raúl Castro em 1º de maio de 2025 em Havana, Cuba Norlys Perez / Reuters O regime socialista cubano é marcado por décadas pela figura de Fidel Castro (1926-2016) seu principal líder e ditador que governou o país desde a Revolução de 1959 até 2006. ✅ Clique aqui para seguir o…",
+   "fonte_texto": "G1",
+   "cat": "mundo",
+   "hora": "2026-12-28T05:50-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/mundo/noticia/2026/12/28/raul-castro-diaz-canel-raulito-quem-e-quem-na-cupula-do-regime-cubano.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Cuba x Marco Rubio: por que o secretário de Trump é 'inimigo' do regime de Havana",
+   "trecho": "O secretário de Estado dos EUA, Marco Rubio, observa durante uma cerimônia bilateral de assinatura com o presidente dos EUA, Donald Trump, e o presidente do Azerbaijão, Ilham Aliyev, na Casa Branca, em Washington, DC, EUA, em 1º de dezembro de 2026 REUTERS/Elizabeth Frantz Se o…",
+   "fonte_texto": "G1",
+   "cat": "mundo",
+   "hora": "2026-12-28T05:46-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/mundo/noticia/2026/12/28/cuba-x-marco-rubio-por-que-o-secretario-de-trump-e-inimigo-do-regime-de-havana.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Trump poderia ter atacado Cuba? Entenda o que diz o direito internacional",
+   "trecho": "Trump afirma que 32 bombas foram lançadas em Cuba Os Estados Unidos fizeram um ataque militar contra Cuba na madrugada desta segunda-feira (28). A ação ocorreu após meses de escalada das tensões entre os dois países, em meio a uma campanha de pressão do governo Donald Trump para…",
+   "fonte_texto": "G1",
+   "cat": "mundo",
+   "hora": "2026-12-28T05:44-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/mundo/noticia/2026/12/28/trump-poderia-ter-atacado-cuba-entenda-o-que-diz-o-direito-internacional.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "De ameaças a cerco energético: como Trump aumentou a pressão sobre Cuba antes de operação militar",
+   "trecho": "Os Estados Unidos lançaram uma operação militar contra Cuba na madrugada desta segunda-feira (28), após meses de ameaças do presidente Donald Trump e de medidas para pressionar o governo da ilha. A ofensiva ocorreu após uma escalada de tensões que incluiu sanções econômicas…",
+   "fonte_texto": "G1",
+   "cat": "mundo",
+   "hora": "2026-12-28T05:42-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/mundo/noticia/2026/12/28/de-ameacas-a-cerco-energetico-como-trump-aumentou-a-pressao-sobre-cuba-antes-de-operacao-militar.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Agrofloresta de cacau do Grupo Schmidt terá R$ 198 milhões do BNDES",
+   "trecho": "O Grupo Schmidt Agrícola, que atua no oeste da Bahia com o cultivo de grãos e cacau, recebeu aprovação de um financiamento de R$ 198,4 milhões, com recursos do Fundo Clima concedidos pelo Banco Nacional de Desenvolvimento Econômico e Social (BNDES), para implantar um sistema…",
+   "fonte_texto": "Globo Rural",
+   "cat": "agro",
+   "hora": "2026-12-28T05:36-03:00",
+   "fontes": [
+    {
+     "nome": "Globo Rural",
+     "link": "https://globorural.globo.com/agricultura/cacau/noticia/2026/12/agrofloresta-de-cacau-do-grupo-shcmidt-tera-r-198-milhoes-do-bndes.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Como governo cubano prepara a população diante das ameaças dos EUA",
+   "trecho": "A Defesa Civil de Cuba tem um guia para as famílias em caso de ataque militar. Ele manda preparar uma mochila com água, lanterna, rádio, remédios e comida para três dias, de preferência enlatados, biscoitos e alimentos que não precisem de fogão. Para quem tem filhos pequenos…",
+   "fonte_texto": "RFI Brasil",
+   "cat": "mundo",
+   "hora": "2026-12-28T05:31-03:00",
+   "fontes": [
+    {
+     "nome": "RFI Brasil",
+     "link": "https://www.rfi.fr/br/podcasts/o-mundo-agora/20261228-como-governo-cubano-prepara-a-popula%C3%A7%C3%A3o-diante-das-amea%C3%A7as-dos-eua",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Polícia descarta elo de ex-funcionário da Transwolff com furto a escritório de Milton Leite",
+   "trecho": "",
+   "fonte_texto": "Estadão",
+   "cat": "politica",
+   "hora": "2026-12-28T05:30-03:00",
+   "fontes": [
+    {
+     "nome": "Estadão",
+     "link": "https://www.estadao.com.br/politica/policia-descarta-elo-de-ex-funcionario-da-transwolff-com-furto-a-escritorio-de-milton-leite/",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Processos sobre facções criminosas no Brasil batem recorde em 2026",
+   "trecho": "",
+   "fonte_texto": "Estadão",
+   "cat": "politica",
+   "hora": "2026-12-28T05:30-03:00",
+   "fontes": [
+    {
+     "nome": "Estadão",
+     "link": "https://www.estadao.com.br/politica/coluna-do-estadao/processos-sobre-faccoes-criminosas-no-brasil-batem-recorde-em-2026/",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Fabricantes de aço no Brasil se preparam para novo embate: importação de carros e máquinas da China",
+   "trecho": "",
+   "fonte_texto": "Estadão",
+   "cat": "economia",
+   "hora": "2026-12-28T05:30-03:00",
+   "fontes": [
+    {
+     "nome": "Estadão",
+     "link": "https://www.estadao.com.br/economia/fabricantes-aco-brasil-novo-embate-importacao-carros-maquinas-china/",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Nitro aposta em biológicos para dar novo salto no agro",
+   "trecho": "",
+   "fonte_texto": "Estadão",
+   "cat": "economia",
+   "hora": "2026-12-28T05:30-03:00",
+   "fontes": [
+    {
+     "nome": "Estadão",
+     "link": "https://www.estadao.com.br/economia/coluna-do-broadcast-agro/nitro-aposta-em-biologicos-para-dar-novo-salto-no-agro/",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Acelen acerta operação de R$ 437 milhões com Bradesco via EcoInvest",
+   "trecho": "A Acelen Renováveis, braço de biocombustíveis da Acelen, controlada pelo Mubalada Capital, do fundo soberano de Abu Dhabi, acertou uma operação financeira de R$ 437 milhões junto ao Bradesco dentro do terceiro leilão do EcoInvest. Os recursos devem acelerar os trabalhos de…",
+   "fonte_texto": "Globo Rural",
+   "cat": "agro",
+   "hora": "2026-12-28T05:29-03:00",
+   "fontes": [
+    {
+     "nome": "Globo Rural",
+     "link": "https://globorural.globo.com/biocombustiveis/noticia/2026/12/acelen-acerta-operacao-de-r-437-milhoes-com-bradesco-via-ecoinvest.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "EUA atacam Cuba, e Trump diz ter destruído programa de drones e mísseis da ilha",
+   "trecho": "Os Estados Unidos atacaram Cuba nesta segunda-feira (28), após meses de tensões e ameaças de Washington contra o país caribenho. A ofensiva foi anunciada pelo presidente Donald Trump , que afirmou que as forças americanas lançaram um ataque de precisão para destruir instalações…",
+   "fonte_texto": "Folha",
+   "cat": "brasil",
+   "hora": "2026-12-28T05:09-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/trump-diz-que-eua-lancaram-ataque-de-precisao-contra-cuba.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "'Imposto do pecado': veja quando começa a cobrança e quais produtos serão taxados",
+   "trecho": "'Imposto do Pecado' passa a valer em fevereiro O governo federal sancionou, no dia 16 de dezembro, a Lei nº 15.588/2026, que define as regras de cobrança do Imposto Seletivo, conhecido como \"imposto do pecado\". Criado pela reforma tributária, o imposto busca encarecer produtos e…",
+   "fonte_texto": "G1",
+   "cat": "politica",
+   "hora": "2026-12-28T05:00-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/economia/noticia/2026/12/28/imposto-do-pecado-veja-quando-comeca-a-cobranca-e-quais-produtos-serao-taxados.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Ajustes fiscais robustos ou gastos públicos como solução? Como se divide a nova equipe de Luiz Carlos Trabuco",
+   "trecho": "Trabuco anuncia equipe após reunião com Lula Há cerca de dez dias, o economista Samuel Pessôa — pesquisador do Instituto Brasileiro de Economia da Fundação Getulio Vargas (FGV-Ibre) e que também trabalha para o banco BTG Pactual — abriu um debate público com o Centro de Pesquisa…",
+   "fonte_texto": "G1",
+   "cat": "economia",
+   "hora": "2026-12-28T05:00-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/economia/noticia/2026/12/28/ajustes-fiscais-robustos-ou-gastos-publicos-como-solucao-como-se-divide-a-nova-equipe-de-luiz-carlos-trabuco.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Podcast discute se sabemos descansar e trata dos benefícios do descanso pleno",
+   "trecho": "Os dias de folga no fim do ano nem sempre significam momentos de descanso. Muita gente relata dificuldade de aproveitar o tempo livre para relaxar e se desligar completamente de obrigações. Os motivos são variados e incluem um sentimento de culpa de não fazer nada, mas também…",
+   "fonte_texto": "Folha",
+   "cat": "brasil",
+   "hora": "2026-12-28T05:00-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/podcasts/2026/12/podcast-discute-se-sabemos-descansar-e-trata-dos-beneficios-do-descanso-pleno.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Galos resgatados em rinhas no Brasil têm destino incerto",
+   "trecho": "O galo Espeto nasceu para ser poeta, mas logo nos primeiros meses de vida foi confinado numa gaiola, tratado com hormônios e ensinado a brigar para vencer rinhas. Os homens o queriam forte, musculoso e bravo. Ao lado dele, outros galos também estavam engaiolados para matar ou…",
+   "fonte_texto": "Folha",
+   "cat": "brasil",
+   "hora": "2026-12-28T05:00-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ambiente/2026/12/galos-resgatados-em-rinhas-no-brasil-tem-destino-incerto.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "EUA lançam ataque 'de precisão' contra Cuba e destroem armas ofensivas da ilha, diz Trump",
+   "trecho": "O Exército americano realizou um ataque de precisão contra Cuba, destruindo todas as armas ofensivas da ilha, anunciou o presidente Donald Trump nesta segunda-feira (28). O presidente americano afirmou, em sua rede social Truth Social, que o ataque destruiu uma instalação…",
+   "fonte_texto": "RFI Brasil",
+   "cat": "mundo",
+   "hora": "2026-12-28T04:58-03:00",
+   "fontes": [
+    {
+     "nome": "RFI Brasil",
+     "link": "https://www.rfi.fr/br/am%C3%A9ricas/20261228-eua-lan%C3%A7am-ataque-de-precis%C3%A3o-contra-cuba-e-destroem-armas-ofensivas-da-ilha-diz-trump",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Trump se refere a Taiwan como parte da China em publicação nas redes sociais",
+   "trecho": "O presidente dos Estados Unidos , Donald Trump , voltou a se referir a Taiwan como parte da China em uma publicação nas redes sociais em que criticava um projeto de lei americano que visa evitar que chips avançados de inteligência artificial cheguem ao gigante asiático. Leia…",
+   "fonte_texto": "Folha",
+   "cat": "mundo",
+   "hora": "2026-12-28T04:54-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/trump-se-refere-a-taiwan-como-parte-da-china-em-publicacao-nas-redes-sociais.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "EUA atacam Cuba pela primeira vez desde 1961; Trump diz que regime terá de ‘aceitar suas condições’",
+   "trecho": "",
+   "fonte_texto": "Estadão",
+   "cat": "mundo",
+   "hora": "2026-12-28T04:31-03:00",
+   "fontes": [
+    {
+     "nome": "Estadão",
+     "link": "https://www.estadao.com.br/internacional/trump-ataque-eua-cuba-npr/",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Seis pessoas são hospitalizadas após tiroteio em templo sikh na Califórnia",
+   "trecho": "Seis pessoas foram hospitalizadas após um tiroteio ocorrido no domingo em um templo sikh no condado de San Joaquin, na Califórnia, informaram as autoridades. Leia mais (12/28/2026 - 04h01)",
+   "fonte_texto": "Folha",
+   "cat": "mundo",
+   "hora": "2026-12-28T04:01-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/seis-pessoas-sao-hospitalizadas-apos-tiroteio-em-templo-sikh-na-california.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "GWM Ora 5 entrega mais por menos e acerta onde o Ora 03 falhou; veja o teste",
+   "trecho": "GWM Ora 5 André Fogaça/g1 O GWM Ora 03 chegou ao Brasil com um objetivo claro de enfrentar o BYD Dolphin. O resultado foi um fiasco e, de janeiro de 2023 a novembro de 2026, os números da Associação Brasileira do Veículo Elétrico (ABVE) mostram que, para cada Ora 03 zero km…",
+   "fonte_texto": "G1",
+   "cat": "economia",
+   "hora": "2026-12-28T04:00-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/carros/noticia/2026/12/28/gwm-ora-5-entrega-mais-por-menos-e-acerta-onde-o-ora-03-falhou-veja-o-teste.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "'Bom de cama': saiba como o smartwatch mede o sono no pulso",
+   "trecho": "Como o smartwatch sabe que estou dormindo? Você é \"bom de cama\" mesmo? Calma, não é o que está pensando: a tecnologia ajuda a dar essa resposta, pelo menos em relação às suas noites de sono. Com sensores ópticos e rastreadores de movimento, o smartwatch consegue avaliar como foi…",
+   "fonte_texto": "G1",
+   "cat": "tecnologia",
+   "hora": "2026-12-28T04:00-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/guia/guia-de-compras/tecnologia/celulares/sono-como-smartwatch-sabe-que-estou-dormindo-1.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Governo Trump pode ter algo a esconder sobre fuga de Flávio, diz deputada dos EUA",
+   "trecho": "Há mais de um mês, um grupo de 25 deputados democratas dos Estados Unidos espera que o governo Donald Trump responda se ajudou o senador Flávio Bolsonaro (PL-RJ) a deixar o Brasil e a entrar no país após a derrota para Lula (PT) no segundo turno da eleição presidencial deste…",
+   "fonte_texto": "Folha",
+   "cat": "politica",
+   "hora": "2026-12-28T04:00-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/governo-trump-pode-ter-algo-a-esconder-sobre-fuga-de-flavio-diz-deputada-dos-eua.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Lula chega ao quarto mandato com militância mobilizada e pressão na economia",
+   "trecho": "Lula chega ao final de 2026 pensando em seu próximo e último mandato, ao mesmo tempo em que precisa lidar com questões inerciais trazidas dos últimos anos. No pronunciamento oficial de Natal , o presidente celebrou o fim da escala 6x1 e a proibição das bets, prometeu tarifa zero…",
+   "fonte_texto": "Folha",
+   "cat": "politica",
+   "hora": "2026-12-28T04:00-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/encaminhado-com-frequencia/2026/12/lula-chega-ao-quarto-mandato-com-militancia-mobilizada-e-pressao-na-economia.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Entenda como fica o pagamento das horas extras com a escala 5x2",
+   "trecho": "O fim da escala 6x1 e a implantação da 5x2, com redução da jornada de trabalho de 44 horas para 42 horas semanais , devem trazer reflexos no pagamento das horas extras. O divisor utilizado para chegar ao valor da hora trabalhada mudou por meio de decreto do governo federal…",
+   "fonte_texto": "Folha",
+   "cat": "economia",
+   "hora": "2026-12-28T04:00-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/entenda-como-fica-o-pagamento-das-horas-extras-com-a-escala-5x2.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Crédito vai desacelerar em 2027 em meio a juros e inadimplência elevados, dizem bancos",
+   "trecho": "Em meio a juros altos, arrefecimento da economia e inadimplência elevada, o crédito deve seguir em desaceleração em 2027. Segundo projeções de 18 instituições financeiras ouvidas pela Febraban (Federação Brasileira de Bancos) entre 15 e 18 de dezembro, o estoque de crédito do…",
+   "fonte_texto": "Folha",
+   "cat": "economia",
+   "hora": "2026-12-28T04:00-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/credito-vai-desacelerar-em-2027-em-meio-a-juros-e-inadimplencia-elevados-dizem-bancos.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Veja o horário de funcionamento dos bancos nos próximos dias",
+   "trecho": "Neste fim de ano , as agências bancárias estarão abertas normalmente até o dia 30 de dezembro , último dia de 2026 para atendimento presencial ao público, com expediente para a realização de todas as operações bancárias. Leia mais (12/28/2026 - 04h00)",
+   "fonte_texto": "Folha",
+   "cat": "economia",
+   "hora": "2026-12-28T04:00-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/veja-o-horario-de-funcionamento-dos-bancos-nos-proximos-dias.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Confira o calendário de feriados nacionais de 2027 e quais os direitos dos trabalhadores",
+   "trecho": "O ano de 2027 terá dez feriados nacionais. Sete caem em dias úteis e três, no sábado. Serão dois dias úteis a mais do que em 2026, quando nove dos dez feriados caíram em dias úteis. Leia mais (12/28/2026 - 04h00)",
+   "fonte_texto": "Folha",
+   "cat": "economia",
+   "hora": "2026-12-28T04:00-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/confira-o-calendario-de-feriados-nacionais-de-2027-e-quais-os-direitos-dos-trabalhadores.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "CEO da OpenAI reforça segurança de propriedade enquanto alerta para riscos da IA",
+   "trecho": "A propriedade isolada de 950 acres (aproximadamente 384,45 hectares), no coração da região vinícola do norte da Califórnia , incluía um vinhedo e cinco casas onde um grupo de amigos vivia em comunidade desde o fim da década de 1970. Havia carvalhos centenários e lontras que…",
+   "fonte_texto": "Folha",
+   "cat": "economia",
+   "hora": "2026-12-28T04:00-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/ceo-da-openai-reforca-seguranca-de-propriedade-enquanto-alerta-para-riscos-da-ia.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Rússia comete crimes contra crianças na Ucrânia ocupada, diz relatório da ONU",
+   "trecho": "A Rússia violou o direito internacional ao obrigar centenas de milhares de crianças ucranianas a ingressar em seu sistema educacional na Ucrânia ocupada desde a invasão em larga escala de 2022 , concluiu uma investigação da ONU neste mês. Leia mais (12/28/2026 - 04h00)",
+   "fonte_texto": "Folha",
+   "cat": "mundo",
+   "hora": "2026-12-28T04:00-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/russia-comete-crimes-contra-criancas-na-ucrania-ocupada-diz-relatorio-da-onu.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Condenada à morte, ex-premiê de Bangladesh promete voltar ao país após dois anos de exílio",
+   "trecho": "A ex-primeira-ministra de Bangladesh, Sheikh Hasina, acena ao chegar à fronteira entre a Índia e Bangladesh AFP A ex-primeira-ministra Sheikh Hasina prometeu retornar a Bangladesh, onde enfrenta pena de morte, na segunda-feira (28), o que levou à declaração de estado de alerta…",
+   "fonte_texto": "G1",
+   "cat": "mundo",
+   "hora": "2026-12-28T03:09-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/mundo/noticia/2026/12/28/condenada-a-morte-ex-premie-de-bangladesh-promete-voltar-ao-pais-apos-dois-anos-de-exilio.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Como a menopausa expulsa mulheres de seus empregos no auge da carreira: 'Empresas não estão preparadas'",
+   "trecho": "Calcula-se que cerca de quatro milhões de mulheres chegaram à menopausa em 2027 na América Latina e no Caribe. Getty Images (via BBC) Nora Castro deixou seu cargo em um importante banco mexicano durante a perimenopausa. E Isabel López também se demitiu do emprego como…",
+   "fonte_texto": "G1",
+   "cat": "economia",
+   "hora": "2026-12-28T03:00-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/28/como-a-menopausa-expulsa-mulheres-de-seus-empregos.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Prefeitura baiana planeja comercialização de peixe-leão; especialista alerta para riscos",
+   "trecho": "Peixes-leão capturados em Porto Seguro Prefeitura de Porto Seguro A comercialização do peixe-leão, espécie invasora que ameaça o ecossistema marinho na Bahia, é uma das medidas previstas pela Prefeitura de Porto Seguro para combater a disseminação da espécie na região. 🔎 O…",
+   "fonte_texto": "G1 Bahia",
+   "cat": "bahia",
+   "hora": "2026-12-28T03:00-03:00",
+   "fontes": [
+    {
+     "nome": "G1 Bahia",
+     "link": "https://g1.globo.com/ba/bahia/noticia/2026/12/28/especialista-alerta-para-riscos-de-comercializar-peixe-boi.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Ataque a tiros em templo religioso deixa 6 hospitalizados nos EUA",
+   "trecho": "Um ataque a tiros em um templo sikh no norte da Califórnia deixou seis pessoas hospitalizadas neste domingo (28), segundo as autoridades. O tiroteio foi registrado no templo, localizado em French Camp, pouco depois das 17h, informou o Gabinete do Xerife do Condado de San…",
+   "fonte_texto": "G1",
+   "cat": "mundo",
+   "hora": "2026-12-28T02:26-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/mundo/noticia/2026/12/28/ataque-a-tiros-em-templo-religioso-eua.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Celular caiu na água: saiba o que fazer para salvar o aparelho",
+   "trecho": "Saiba o que fazer se o celular cair na água O celular caiu na água ou, por algum acidente, ficou encharcado. Calma, dá para tentar salvar o smartphone. O Guia de Compras reuniu as imelhores recomendações dos fabricantes para tentar resolver o problema. Nada de colocar o aparelho…",
+   "fonte_texto": "G1",
+   "cat": "tecnologia",
+   "hora": "2026-12-28T02:00-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/guia/guia-de-compras/tecnologia/celulares/celular-caiu-na-agua-saiba-o-que-fazer-para-salvar-o-aparelho.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Previsão do tempo hoje para Vereda (BA): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+   "trecho": "Previsão do tempo hoje em Vereda g1 A previsão do tempo para esta segunda-feira (28) para Vereda (BA) é de sol com muitas nuvens durante o dia e períodos de céu nublado. Noite com muitas nuvens. As máximas são de 35°C e as mínimas de 23°C. Clique aqui para ver a previsão em todo…",
+   "fonte_texto": "G1 Bahia",
+   "cat": "bahia",
+   "hora": "2026-12-28T01:38-03:00",
+   "fontes": [
+    {
+     "nome": "G1 Bahia",
+     "link": "https://g1.globo.com/ba/bahia/previsao-do-tempo/noticia/2026/12/28/previsao-do-tempo-hoje-para-wagner-ba-sol-com-pancadas-de-chuva-de-manha-e-muitas-nuvens-a-tarde-a-noite-tempo-firme.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Singapura acusa Megaspeed de crimes financeiros",
+   "trecho": "Promotores de Singapura apresentaram nesta segunda-feira acusações relacionadas a crimes financeiros contra a Megaspeed International, investigada por alegações de que desviou chips de inteligência artificial da Nvidia para a China , em violação aos controles de exportação dos…",
+   "fonte_texto": "Folha",
+   "cat": "mundo",
+   "hora": "2026-12-28T00:50-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/singapura-acusa-megaspeed-de-crimes-financeiros.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "México apoia soberania de Cuba em meio a crise com Estados Unidos",
+   "trecho": "Os Estados Unidos pressionam Cuba com sanções em busca de uma mudança de regime no país. YAMIL LAGE / AFP O governo do México expressou, neste domingo (27), seu compromisso com a soberania de Cuba e seu direito de decidir seu destino \"livre de ingerências externas\", enquanto os…",
+   "fonte_texto": "G1",
+   "cat": "mundo",
+   "hora": "2026-12-28T00:38-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/mundo/noticia/2026/12/28/mexico-apoia-soberania-de-cuba-em-meio-a-crise-com-estados-unidos.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "A Copa do Mundo em 2027 e o futuro do futebol feminino no Brasil - O Assunto #1873",
+   "trecho": "Pela primeira vez, a América do Sul será a sede da Copa do Mundo de Futebol Feminino. Em 2027, o Brasil recebe a 10ª edição do torneio, que já passou a marca de 1 milhão de ingressos vendidos. A competição acontece em um momento de maior visibilidade internacional do futebol…",
+   "fonte_texto": "G1",
+   "cat": "mundo",
+   "hora": "2026-12-28T00:30-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/podcast/o-assunto/noticia/2026/12/28/a-copa-do-mundo-em-2027-e-o-futuro-do-futebol-feminino-no-brasil-o-assunto-1873.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "ANPD abre inscrições para primeiro concurso público com salários de R$ 17,7 mil; veja como participar",
+   "trecho": "Concurso da ANPD abre 50 vagas com salários de R$ 17,7 mil katemangostar/Freepik As inscrições para o primeiro concurso público da Agência Nacional de Proteção de Dados (ANPD) começam nesta segunda-feira (28), às 10h. São 50 vagas para contratação imediata, além da formação de…",
+   "fonte_texto": "G1",
+   "cat": "economia",
+   "hora": "2026-12-28T00:00-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/trabalho-e-carreira/concursos/noticia/2026/12/28/anpd-abre-inscricoes-veja-como-participar.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Caso Nvidia: Singapura acusa 5 pessoas e 7 empresas por transferência ilegal de chips",
+   "trecho": "Megaspeed Reprodução/TV Globo A polícia de Singapura informou nesta segunda-feira (28) que cinco pessoas e sete empresas, incluindo a Megaspeed, foram formalmente acusadas na Justiça por transferência ilegal de chips de inteligência artificial da Nvidia. Segundo comunicado da…",
+   "fonte_texto": "G1",
+   "cat": "mundo",
+   "hora": "2026-12-27T23:58-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/tecnologia/noticia/2026/12/27/singapura-acusa-empresa-envolvida-em-escandalo-da-nvidia-de-crimes-financeiros.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Japão executa por enforcamento duas pessoas condenadas à morte",
+   "trecho": "O Japão executou por enforcamento na madrugada deste domingo (27), segunda-feira (28) no horário local, duas pessoas condenadas à morte. Uma delas foi sentenciada pelo assassinato de 19 pessoas com deficiência, esfaqueadas em uma instituição de acolhimento em 2016, informou o…",
+   "fonte_texto": "Folha",
+   "cat": "mundo",
+   "hora": "2026-12-27T23:51-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/japao-executa-por-enforcamento-duas-pessoas-condenadas-a-morte.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Filha humaniza Temer em documentário laudatório sobre seu governo dirigido por Bruno Barreto",
+   "trecho": "\"Por incrível que pareça, a ideia foi minha\", conta Bruno Barreto, sobre a gênese de \"963 Dias\", o documentário que dirigiu a respeito do governo Michel Temer , que estreia nesta segunda (28) no UOL Play. O título faz alusão à duração da gestão, de 12 de maio de 2016 a 1º de…",
+   "fonte_texto": "Folha",
+   "cat": "politica",
+   "hora": "2026-12-27T23:00-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/filha-humaniza-temer-em-documentario-laudatorio-sobre-seu-governo-dirigido-por-bruno-barreto.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Pessôa chamou Lula de populista e foi acusado por petistas de ser bolsonarista envergonhado",
+   "trecho": "Futuro secretário de Política Econômica do Ministério da Fazenda, Samuel Pessôa esteve envolvido em um bate-boca com petistas nas páginas da Folha , em 2019. O episódio reforça o fato de o economista liberal ser um \"estranho no ninho\" na nova gestão de Luiz Inácio Lula da Silva…",
+   "fonte_texto": "Folha",
+   "cat": "politica",
+   "hora": "2026-12-27T23:00-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/pessoa-chamou-lula-de-populista-e-foi-acusado-por-petistas-de-ser-bolsonarista-envergonhado.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Fachin chega ao fim de 2026 mais isolado, e crise do Master consolida divisão do STF",
+   "trecho": "O presidente do STF (Supremo Tribunal Federal), Edson Fachin , encerra 2026 sem conseguir consolidar a unidade institucional que pretendia imprimir à sua gestão. Ao contrário, ele chega ao fim do ano sob críticas de integrantes de diferentes alas da corte, mais isolado e diante…",
+   "fonte_texto": "Folha",
+   "cat": "politica",
+   "hora": "2026-12-27T23:00-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/fachin-chega-ao-fim-de-2026-mais-isolado-e-crise-do-master-consolida-divisao-do-stf.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Datafolha: Maioria vê fim da escala 6x1 como ganho para trabalhadores, mas cresce preocupação com empresas",
+   "trecho": "A maioria dos brasileiros vê efeitos positivos do fim da jornada 6x1 para a qualidade de vida dos trabalhadores e para a própria vida. Quando a avaliação se volta para os impactos da mudança sobre as empresas e a economia em geral, cresce a fatia dos que enxergam efeitos…",
+   "fonte_texto": "Folha",
+   "cat": "economia",
+   "hora": "2026-12-27T23:00-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/datafolha-maioria-ve-fim-da-escala-6x1-como-ganho-para-trabalhadores-mas-cresce-preocupacao-com-empresas.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Passada a euforia, hidrogênio verde vive momento de cautela no Brasil",
+   "trecho": "Rotulado há alguns anos como o combustível do futuro , o hidrogênio verde chega a 2027 com o estigma de ter prometido mais do que entregou. A euforia inicial em relação à versão sustentável do gás deu lugar a um mercado mais seletivo e de projeções mais modestas, enquanto o…",
+   "fonte_texto": "Folha",
+   "cat": "economia",
+   "hora": "2026-12-27T23:00-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/economia-sustentavel/2026/12/passada-a-euforia-hidrogenio-verde-vive-momento-de-cautela-no-brasil.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "LCIs e LCAs emitidas ou adquiridas neste ano garantem isenção do Imposto de Renda; entenda",
+   "trecho": "LCIs e LCAs (letras de crédito imobiliário e do agronegócio ) emitidas a partir desta sexta-feira (1º) perdem a isenção do IR (Imposto de Renda) . Isso significa que títulos emitidos e integralizados até esta quarta-feira (30), último dia útil de funcionamento de bancos e da B3…",
+   "fonte_texto": "Folha",
+   "cat": "economia",
+   "hora": "2026-12-27T23:00-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/lcis-e-lcas-emitidas-ou-adquiridas-neste-ano-garantem-isencao-do-imposto-de-renda-entenda.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Quanto risco você realmente pode assumir?",
+   "trecho": "Dois empresários podem estar igualmente dispostos a investir em um novo negócio. Entretanto, suas empresas podem ter condições financeiras muito diferentes para suportar um eventual prejuízo. Nos investimentos, precisamos fazer essa mesma distinção. Para isso, devemos avaliar…",
+   "fonte_texto": "Folha",
+   "cat": "economia",
+   "hora": "2026-12-27T23:00-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/blogs/de-grao-em-grao/2026/12/quanto-risco-voce-realmente-pode-assumir.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Com população em queda, Rússia investe contra aborto",
+   "trecho": "Com população em queda constante e taxa de natalidade no nível mais baixo dos últimos dois séculos , o governo de Vladimir Putin passa a direcionar milhões de rublos para campanhas que desestimulam o aborto . Leia mais (12/27/2026 - 23h00)",
+   "fonte_texto": "Folha",
+   "cat": "mundo",
+   "hora": "2026-12-27T23:00-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/com-populacao-em-queda-russia-investe-contra-aborto.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Mochila para a guerra",
+   "trecho": "Documentos de identificação, rádio, lanterna, fósforos, medicamentos de uso contínuo, água potável, alimentos suficientes para três dias e, para quem tem criança pequena, brinquedos. São os itens que a Defesa Civil de Cuba recomenda guardar em uma mochila de emergência, segundo…",
+   "fonte_texto": "Folha",
+   "cat": "mundo",
+   "hora": "2026-12-27T23:00-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/colunas/bianca-santana/2026/12/mochila-para-a-guerra.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "PSG ultrapassa brasileiros, e Mamelodi salta 70 posições no Ranking Folha Mundial",
+   "trecho": "Bicampeão da Champions League e da Copa Intercontinental, o Paris Saint-Germain consolidou sua nova condição como potência do futebol europeu em 2026 e deu um novo salto significativo no Ranking Folha do Futebol Mundial, série histórica publicada desde 2002. Leia mais…",
+   "fonte_texto": "Folha",
+   "cat": "esportes",
+   "hora": "2026-12-27T23:00-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/esporte/rss091/*https://www1.folha.uol.com.br/esporte/2026/12/psg-ultrapassa-brasileiros-e-mamelodi-salta-70-posicoes-no-ranking-folha-mundial.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Advogados de longa data de Elizabeth Holmes deixarão de representá-la",
+   "trecho": "Os advogados de Elizabeth Holmes, a desacreditada fundadora da empresa de exames de sangue Theranos, deixarão de representá-la em sua tentativa de anular a condenação por fraude . Leia mais (12/27/2026 - 21h06)",
+   "fonte_texto": "Folha",
+   "cat": "economia",
+   "hora": "2026-12-27T21:06-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/advogados-de-longa-data-de-elizabeth-holmes-deixarao-de-representa-la.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Professor Radomir Saicic declara vitória em eleição presidencial na Sérvia",
+   "trecho": "Radomir Saicic celebra com apoiadores após o anúncio dos resultados da eleição presidencial da Sérvia Armend Nimani/AFP O professor de química Radomir Saicic declarou vitória, neste domingo (27), nas eleições presidenciais da Sérvia, consolidando o histórico triunfo em outubro…",
+   "fonte_texto": "G1",
+   "cat": "mundo",
+   "hora": "2026-12-27T21:03-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/mundo/noticia/2026/12/27/professor-radomir-saicic-declara-vitoria-em-eleicao-presidencial-na-servia.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Milei diz que 'apoiar a libertação' de Cuba é uma 'obrigação moral'",
+   "trecho": "Javier Milei YARA NARDI/REUTERS O presidente argentino, Javier Milei, disse, neste domingo (27), que \"apoiar a libertação do povo cubano\" é algo que \"constitui uma obrigação moral\", em um momento em que o deslocamento de recursos militares dos Estados Unidos para a região gera…",
+   "fonte_texto": "G1",
+   "cat": "mundo",
+   "hora": "2026-12-27T20:52-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/mundo/noticia/2026/12/27/milei-diz-que-apoiar-a-libertacao-de-cuba-e-uma-obrigacao-moral.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "De 'A Leste do Éden' a 'DTF St. Louis': as 26 melhores séries de TV de 2026",
+   "trecho": "Entre dramas e comédias, os críticos da BBC Caryn James e Hugh Montgomery indicam as 26 melhores séries de TV de 2026.",
+   "fonte_texto": "BBC News Brasil",
+   "cat": "mundo",
+   "hora": "2026-12-27T20:21-03:00",
+   "fontes": [
+    {
+     "nome": "BBC News Brasil",
+     "link": "https://www.bbc.com/portuguese/articles/cmvggwp4npn9o?at_medium=RSS&at_campaign=rss",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Jogadora de futebol de areia e outros brasileiros voltam ao Brasil em acordo que extraditou suposto espião russo",
+   "trecho": "Autoridades russas vinham vinculando, em reuniões reservadas em Brasília, a liberação dos brasileiros à entrega de Sergey Cherkasov há pelo menos cinco meses.",
+   "fonte_texto": "BBC News Brasil",
+   "cat": "mundo",
+   "hora": "2026-12-27T20:18-03:00",
+   "fontes": [
+    {
+     "nome": "BBC News Brasil",
+     "link": "https://www.bbc.com/portuguese/articles/cr622qg2371xo?at_medium=RSS&at_campaign=rss",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Conseguir asilo ou cidadania na União Europeia está mais difícil",
+   "trecho": "Dez anos depois da crise de refugiados em 2015, maioria dos países da UE aprova menos pedidos de asilo, e ritmo de naturalizações caiu em sete de 18 países.",
+   "fonte_texto": "DW Brasil",
+   "cat": "mundo",
+   "hora": "2026-12-27T19:54-03:00",
+   "fontes": [
+    {
+     "nome": "DW Brasil",
+     "link": "https://www.dw.com/pt-br/conseguir-asilo-ou-cidadania-na-união-europeia-está-mais-difícil/a-80302318?maca=bra-rss-br-all-1030-rdf",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Trump diz que permitirá que projeto de lei sobre controle de exportações se torne lei sem sua assinatura",
+   "trecho": "O presidente dos Estados Unidos , Donald Trump , publicou neste domingo (27) que permitiria que a Lei de Modernização dos Controles de Exportação de 2026 se tornasse lei sem sua assinatura, classificando a medida como desnecessária e prejudicial às relações entre Estados Unidos…",
+   "fonte_texto": "Folha",
+   "cat": "economia",
+   "hora": "2026-12-27T19:29-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/trump-diz-que-permitira-que-projeto-de-lei-sobre-controle-de-exportacoes-se-torne-lei-sem-sua-assinatura.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Trump recua e diz que não assinará lei que restringe chips à China",
+   "trecho": "Donald Trump ao lado de Xi Jinping durante sua chegada para a cúpula da Cooperação Econômica da Ásia e do Pacífico (APEC) em Shenzhen: para especialistas, Brasil está no meio do fogo cruzado da disputa entre as potências Mark Schiefelbein/Pool via Reuters O presidente dos…",
+   "fonte_texto": "G1",
+   "cat": "economia",
+   "hora": "2026-12-27T18:56-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/mundo/noticia/2026/12/27/trump-anuncia-que-nao-assinara-lei-sobre-exportacao-de-chips-china.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Por que influenciadores recomendam viajar para um dos países mais pobres e perigosos da África (e o que eles não contam)",
+   "trecho": "Mena Ohure, conhecido como Menapolee, caminha em direção a um enorme complexo hospitalar e, olhando diretamente para a câmera, diz: \"Você diria que eu estou na Europa agora\". Leia mais (12/27/2026 - 18h47)",
+   "fonte_texto": "Folha",
+   "cat": "mundo",
+   "hora": "2026-12-27T18:47-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/por-que-influenciadores-recomendam-viajar-para-um-dos-paises-mais-pobres-e-perigosos-da-africa-e-o-que-eles-nao-contam.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Houthis reportam 18 mortos em ataque saudita em Taiz; governo nega",
+   "trecho": "Uma van de passageiros, levando uma família e seus pertences, se prepara para partir depois que eles deixaram sua casa em busca de uma área segura, enquanto as autoridades houthis intensificam o cerco a Taiz, no Iêmen. Ahmad Al-Basha / AFP Os houthis afirmam que 18 pessoas…",
+   "fonte_texto": "G1",
+   "cat": "mundo",
+   "hora": "2026-12-27T18:36-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/mundo/noticia/2026/12/27/ataque-taiz.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Presidente do PT critica editorial da Folha sobre política econômica do governo Lula",
+   "trecho": "O presidente nacional do PT , Edinho Silva, criticou o editorial da Folha deste domingo (27), que faz um balanço da política econômica do governo Lula 3 e relaciona as escolhas do presidente ao aumento do endividamento , dos juros e da inflação . Leia mais (12/27/2026 - 18h26)",
+   "fonte_texto": "Folha",
+   "cat": "economia",
+   "hora": "2026-12-27T18:26-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/presidente-do-pt-critica-editorial-da-folha-sobre-politica-economica-do-governo-lula.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Tarcísio poderá acomodar aliado em Brasília com saída de bolsonarista de escritório do governo",
+   "trecho": "O governador de São Paulo , Tarcísio de Freitas (Republicanos), terá mais um cargo para acomodar aliado em 2027. Ex-chefe do escritório de representação estadual em Brasília, o advogado bolsonarista José Vicente Santini não deverá seguir na função. Leia mais (12/27/2026 - 18h00)",
+   "fonte_texto": "Folha",
+   "cat": "politica",
+   "hora": "2026-12-27T18:00-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/tarcisio-podera-acomodar-aliado-em-brasilia-com-saida-de-bolsonarista-de-escritorio-do-governo.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Candidato dos estudantes conquista vitória avassaladora e será presidente da Sérvia",
+   "trecho": "Radomir Saicic, professor de química sem experiência política, foi eleito neste domingo (27) presidente da Sérvia em uma vitória avassaladora. O acadêmico, candidato do movimento estudantil que tomou conta da política do país, alcançava no fim da noite 82,87% dos votos com 56%…",
+   "fonte_texto": "Folha",
+   "cat": "mundo",
+   "hora": "2026-12-27T17:24-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/projecao-indica-vitoria-de-candidato-dos-estudantes-em-eleicao-presidencial-na-servia.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Rússia liberta atleta brasileira que relatou abusos em colônia penal",
+   "trecho": "Após mais de um ano presa na Rússia, Letícia Villar retorna ao Brasil com outros cinco brasileiros. Negociação diplomática teria envolvido a extradição de um suposto espião russo.",
+   "fonte_texto": "DW Brasil",
+   "cat": "mundo",
+   "hora": "2026-12-27T17:02-03:00",
+   "fontes": [
+    {
+     "nome": "DW Brasil",
+     "link": "https://www.dw.com/pt-br/rússia-liberta-atleta-brasileira-que-relatou-abusos-em-colônia-penal/a-80301967?maca=bra-rss-br-all-1030-rdf",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Hezbollah afirma que morte de comandante em ataque israelense no Líbano terá 'consequências graves'",
+   "trecho": "O Hezbollah alertou neste domingo (27) que a morte de seu comandante militar em um ataque israelense no Líbano teria consequências graves para toda a região. O movimento xiita, apoiado pelo Irã, prometeu intensificar sua resistência contra o governo libanês, que busca desarmá-lo.",
+   "fonte_texto": "RFI Brasil",
+   "cat": "mundo",
+   "hora": "2026-12-27T17:02-03:00",
+   "fontes": [
+    {
+     "nome": "RFI Brasil",
+     "link": "https://www.rfi.fr/br/mundo/20261227-hezbollah-afirma-que-morte-de-comandante-em-ataque-israelense-no-l%C3%ADbano-ter%C3%A1-consequ%C3%AAncias-graves",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Feliz ano velho: tudo sugere que continuaremos a fazer piquenique ao lado do vulcão",
+   "trecho": "",
+   "fonte_texto": "Estadão",
+   "cat": "economia",
+   "hora": "2026-12-27T17:00-03:00",
+   "fontes": [
+    {
+     "nome": "Estadão",
+     "link": "https://www.estadao.com.br/economia/luis-eduardo-assis/feliz-ano-velho/",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Seguro é proteção social: como fazer para aumentar a cobertura no Brasil?",
+   "trecho": "",
+   "fonte_texto": "Estadão",
+   "cat": "economia",
+   "hora": "2026-12-27T17:00-03:00",
+   "fontes": [
+    {
+     "nome": "Estadão",
+     "link": "https://www.estadao.com.br/economia/antonio-penteado-mendonca/seguro-e-protecao-social/",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Baleia-jubarte de 12 metros aparece morta em praia da Guatemala; causa é investigada",
+   "trecho": "Baleia jubarte (Megaptera novaeangliae) morta em uma praia em Puerto San José, Escuintla, Guatemala, em 27 de dezembro de 2026 DIVULGAÇÃO / CONAP / AFP Uma baleia-jubarte com cerca de 12 metros de comprimento e um peso estimado em 30 toneladas foi encontrada em uma praia do…",
+   "fonte_texto": "G1",
+   "cat": "mundo",
+   "hora": "2026-12-27T16:53-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/mundo/noticia/2026/12/27/baleia-jubarte-de-12-metros-aparece-morta-em-praia-da-guatemala-causa-e-investigada.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Tatiana Tarasova, lendária treinadora russa de patinação artística, morre aos 79 anos",
+   "trecho": "Tatiana Tarasova ALEXANDER NEMENOV / AFP A russa Tatiana Tarasova, considerada uma das treinadoras mais lendárias da patinação artística, morreu aos 79 anos, anunciou neste domingo (27) a Federação Russa dessa modalidade esportiva. Ao longo de sua longa carreira, Tarasova teve…",
+   "fonte_texto": "G1",
+   "cat": "mundo",
+   "hora": "2026-12-27T16:36-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/mundo/noticia/2026/12/27/tatiana-tarasova-lendaria-treinadora-russa-de-patinacao-artistica-morre-aos-79-anos.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Houthis dizem ter atacado estação de energia em Jeddah, na Arábia Saudita",
+   "trecho": "Os houthis se tornaram uma força poderosa no Iêmen. Reuters via BBC Os houthis, grupo do Iêmen alinhado ao Irã, assumiram neste domingo (27) a autoria de um ataque a uma estação de transmissão de energia em Jidá, cidade da Arábia Saudita às margens do Mar Vermelho. O grupo…",
+   "fonte_texto": "G1",
+   "cat": "mundo",
+   "hora": "2026-12-27T16:31-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/mundo/noticia/2026/12/27/houthis-ataques.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Relatos Selvagens: polarização eleitoral e cinismo cívico",
+   "trecho": "Às patologias agudas da democracia brasileira -a degradação institucional dos três Poderes e o colapso reputacional do STF - soma-se uma crônica: o grande conluio rentista em torno dos despojos do poder. As transições de governo são especialmente reveladoras. A atual…",
+   "fonte_texto": "Folha",
+   "cat": "politica",
+   "hora": "2026-12-27T16:30-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/marcus-melo/2026/12/relatos-selvagens-polarizacao-eleitoral-e-cinismo-civico.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Palestinos em Gaza pagam empréstimos por casas destruídas",
+   "trecho": "Milhares de palestinos na Faixa de Gaza estão sendo obrigados a pagar empréstimos contraídos para comprar moradias e outros bens, mesmo que eles tenham sido destruídos durante a devastadora ofensiva israelense , agravando as já precárias condições econômicas no território. Leia…",
+   "fonte_texto": "Folha",
+   "cat": "mundo",
+   "hora": "2026-12-27T16:19-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/palestinos-em-gaza-pagam-emprestimos-por-casas-destruidas.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "IA: Um cataclismo ao virar da esquina?",
+   "trecho": "Ainda não está com medo? É que a possibilidade de um cataclismo tipo Tchernóbil tecnológico, de ciberataques devastadores ou mesmo de extermínio da Humanidade não são invenções de pessoas desinformadas ? são alertas reais e quase desesperados dos criadores da Inteligência…",
+   "fonte_texto": "Folha",
+   "cat": "politica",
+   "hora": "2026-12-27T16:00-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/mafalda-anjos/2026/12/ia-um-cataclismo-ao-virar-da-esquina.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Israel: protesto convocado por Netanyahu termina com 100 presos e 31 agentes feridos",
+   "trecho": "Manifestantes participam de protesto contra o novo governo liderado pelo primeiro-ministro Gadi Eisenkot, em Tel Aviv REUTERS/Shir Torem A polícia de Israel informou neste domingo (27) que 100 pessoas foram detidas durante os distúrbios em Tel Aviv na noite de sábado, após um…",
+   "fonte_texto": "G1",
+   "cat": "mundo",
+   "hora": "2026-12-27T15:33-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/mundo/noticia/2026/12/27/israel-protesto-convocado-por-netanyahu-termina-com-100-presos-e-31-agentes-feridos.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "A raridade evolutiva do Jacu-cigano, o 'pássaro fedorento' da Amazônia que come como uma vaca",
+   "trecho": "O Jacu-cigano nasce com garras nas asas, sobe em árvores, nada antes de conseguir voar e digere os alimentos como uma vaca. Sua evolução continua sendo um enigma para os cientistas.",
+   "fonte_texto": "BBC News Brasil",
+   "cat": "mundo",
+   "hora": "2026-12-27T15:32-03:00",
+   "fontes": [
+    {
+     "nome": "BBC News Brasil",
+     "link": "https://www.bbc.com/portuguese/articles/cq800v45dekno?at_medium=RSS&at_campaign=rss",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Quem é Letícia Villar, atleta que voltou ao Brasil depois de ser presa na Rússia",
+   "trecho": "Letícia Villar, jogadora brasileira está presa na Rússia Reprodução/Instagram A jogadora brasileira de futebol de areia Letícia Villar retornou ao Brasil na manhã deste domingo (27), após permanecer presa na Rússia desde julho de 2025. A atleta chegou a Brasília acompanhada de…",
+   "fonte_texto": "G1",
+   "cat": "politica",
+   "hora": "2026-12-27T15:27-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/mundo/noticia/2026/12/27/quem-e-leticia-villar.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Prazo para autônomos de alta renda emitirem CNPJ técnico vai até março",
+   "trecho": "O adiamento em dois meses da Reforma Tributária postergou, para 1º de março de 2027, a obrigatoriedade de inscrição no Cadastro Nacional da Pessoa Jurídica (CNPJ) técnico para pessoas físicas que exercem determinadas atividades econômicas. A medida beneficia principalmente…",
+   "fonte_texto": "Agência Brasil",
+   "cat": "economia",
+   "hora": "2026-12-27T15:24-03:00",
+   "fontes": [
+    {
+     "nome": "Agência Brasil",
+     "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/prazo-para-autonomos-de-alta-renda-emitirem-cnpj-tecnico-vai-ate-marco",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Loja centenária de Paris, BHV fecha as portas definitivamente devido a grave crise financeira",
+   "trecho": "O Bazar de l'Hôtel de Ville (BHV), centenária loja de departamentos de Paris, encerrou definitivamente suas atividades neste domingo (27). Após 170 anos de existência, a emblemática loja no bairro turístico do Marais e sua filial no departamento de Yvelines, a oeste da capital…",
+   "fonte_texto": "RFI Brasil",
+   "cat": "mundo",
+   "hora": "2026-12-27T15:19-03:00",
+   "fontes": [
+    {
+     "nome": "RFI Brasil",
+     "link": "https://www.rfi.fr/br/fran%C3%A7a/20261227-loja-centen%C3%A1ria-de-paris-bhv-fecha-as-portas-devido-a-grave-crise-financeira",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Trump anuncia que vai proibir envio de dinheiro dos EUA à Somália",
+   "trecho": "O presidente dos Estados Unidos, Donald Trump, durante entrevista coletiva na cúpula do G20, em 15 de dezembro de 2026 Yves Herman/REUTERS O presidente dos Estados Unidos, Donald Trump, anunciou neste domingo (27) que pretende assinar, em breve, uma ordem executiva para proibir…",
+   "fonte_texto": "G1",
+   "cat": "mundo",
+   "hora": "2026-12-27T15:16-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/mundo/noticia/2026/12/27/trump-anuncia-que-vai-proibir-envio-de-dinheiro-dos-eua-a-somalia.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Mais poder para quem preside a Câmara",
+   "trecho": "No apagar das luzes do ano legislativo, a mesa diretora da Câmara dos Deputados ganhou um presente de Natal antecipado. Na última segunda-feira (21), o plenário aprovou o Projeto de Resolução 63/2026, que altera o regimento e entrega à mesa a tarefa de escrever a versão final…",
+   "fonte_texto": "Folha",
+   "cat": "politica",
+   "hora": "2026-12-27T15:00-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/lara-mesquita/2026/12/mais-poder-para-quem-preside-a-camara.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Fundos ligados à inteligência artificial lideram ganhos em 2026; criptoativos têm maiores perdas",
+   "trecho": "Fundos de investimento que apostaram em ações americanas ligadas à IA (inteligência artificial), em estratégias de compra e venda de ações e em operações macroeconômicas tiveram alguns dos melhores desempenhos de 2026. Na ponta negativa, carteiras expostas a criptomoedas , small…",
+   "fonte_texto": "Folha",
+   "cat": "economia",
+   "hora": "2026-12-27T15:00-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/fundos-ligados-a-inteligencia-artificial-lideram-ganhos-em-2026-criptoativos-tem-maiores-perdas.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Antes de ser um país só, Alemanha já teve mais de 40 fronteiras",
+   "trecho": "A Alemanha como nação só passou a existir em 1871. Antes disso, reis e nobres brigavam entre si por cada pedacinho de terra. Fragmentação deixou marcas que persistem até hoje.",
+   "fonte_texto": "DW Brasil",
+   "cat": "mundo",
+   "hora": "2026-12-27T14:58-03:00",
+   "fontes": [
+    {
+     "nome": "DW Brasil",
+     "link": "https://www.dw.com/pt-br/antes-de-ser-um-país-só-alemanha-já-teve-mais-de-40-fronteiras/a-80301723?maca=bra-rss-br-all-1030-rdf",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Ala anti-Lula no PSD diz apoiar ida de Kassab para o governo",
+   "trecho": "A ida do presidente nacional do PSD , Gilberto Kassab , para o Ministério das Cidades não deve enfrentar resistência da ala da legenda que faz oposição ao governo Luiz Inácio Lula da Silva. Leia mais (12/27/2026 - 14h50)",
+   "fonte_texto": "Folha",
+   "cat": "politica",
+   "hora": "2026-12-27T14:50-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/ala-anti-lula-no-psd-diz-apoiar-ida-de-kassab-para-o-governo.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Atleta brasileira presa na Rússia retorna ao Brasil após acordo que extraditou cidadão russo",
+   "trecho": "Jogadora Lelê Villar chega ao Brasil após deixar a Rússia; veja foto A jogadora brasileira de futebol de areia Letícia Villar retornou ao Brasil na manhã deste domingo (27), após permanecer presa na Rússia desde julho de 2025. A atleta chegou a Brasília acompanhada de outros…",
+   "fonte_texto": "G1",
+   "cat": "politica",
+   "hora": "2026-12-27T14:48-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/politica/noticia/2026/12/27/atleta-brasileira-presa-na-russia-retorna-ao-brasil-apos-acordo-com-autoridades-russas.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Ataque cibernético atinge operações digitais da Vodafone no Reino Unido",
+   "trecho": "",
+   "fonte_texto": "Estadão",
+   "cat": "economia",
+   "hora": "2026-12-27T14:16-03:00",
+   "fontes": [
+    {
+     "nome": "Estadão",
+     "link": "https://www.estadao.com.br/economia/ataque-cibernetico-atinge-operacoes-vodafone-reino-unido/",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Sobe para 21 o nº de pessoas que morreram esmagadas antes de show em Camarões",
+   "trecho": "Espectadores procuram seus pertences pessoais na entrada do estádio militar de Yaoundé, onde aconteceu uma correria generalizada antes do início de um show neste sábado (26). NOUMBISSI MOYO KEVIN AUDRAN / AFP Subiu para 21 o número de pessoas que morreram esmagadas em uma…",
+   "fonte_texto": "G1",
+   "cat": "mundo",
+   "hora": "2026-12-27T14:01-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/mundo/noticia/2026/12/27/mortos-antes-de-show-em-camaroes.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "2027 será o ano da superinteligência?",
+   "trecho": "A evolução das ferramentas de inteligência artificial do início de 2026 para o final do ano é chocante. Tem muita gente séria apostando que, se o ritmo continuar, 2027 será o ano da chegada da \"superinteligência\" . O que isso significa? O momento em que a IA passa a atuar com…",
+   "fonte_texto": "Folha",
+   "cat": "economia",
+   "hora": "2026-12-27T14:00-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/ronaldolemos/2026/12/2027-sera-o-ano-da-superinteligencia.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "O que impede o Brasil de elevar a taxa de investimento a 20% do PIB como deseja o presidente Lula?",
+   "trecho": "",
+   "fonte_texto": "Estadão",
+   "cat": "economia",
+   "hora": "2026-12-27T14:00-03:00",
+   "fontes": [
+    {
+     "nome": "Estadão",
+     "link": "https://www.estadao.com.br/economia/taxa-investimento-pib-presidente-lula/",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Presidente do Banco Central de Israel renuncia após oito anos no cargo",
+   "trecho": "Presidente do Banco Central de Israel, Amir Yaron, durante entrevista em Jerusalém, em 2020. REUTERS/Ronen Zvulun O presidente do Banco Central de Israel, Amir Yaron, anunciou neste domingo (27) que deixará o cargo em março, quase dois anos antes do fim de seu segundo mandato…",
+   "fonte_texto": "G1",
+   "cat": "economia",
+   "hora": "2026-12-27T13:55-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/economia/noticia/2026/12/27/presidente-do-banco-central-de-israel-renuncia-apos-oito-anos-no-cargo.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Aliança regional do Caribe oferece mediação diplomática para 'prevenir confronto' entre EUA e Cuba",
+   "trecho": "A aliança regional Comunidade do Caribe (Caricom) ofereceu, neste domingo (27), fazer a mediação \"diplomática\" na crise entre os Estados Unidos e Cuba para \"prevenir um confronto militar\", em um momento em que Washington intensifica a pressão sobre a ilha. A organização reúne 15…",
+   "fonte_texto": "RFI Brasil",
+   "cat": "mundo",
+   "hora": "2026-12-27T13:49-03:00",
+   "fontes": [
+    {
+     "nome": "RFI Brasil",
+     "link": "https://www.rfi.fr/br/am%C3%A9ricas/20261227-alian%C3%A7a-regional-do-caribe-oferece-media%C3%A7%C3%A3o-diplom%C3%A1tica-na-crise-entre-estados-unidos-e-cuba",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Naufrágio deixa 6 mortos e 3 desaparecidos no Equador; país sofre com chuvas extremas",
+   "trecho": "Pessoas caminham por rua alagada após fortes chuvas em Manta, no Equador Foto por ARIEL OCHOA / AFP Seis pessoas morreram e três estão desaparecidas após o naufrágio de uma embarcação de passageiros na costa do Equador. O país enfrenta temporais e fortes chuvas nos últimos dias…",
+   "fonte_texto": "G1",
+   "cat": "mundo",
+   "hora": "2026-12-27T13:38-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/mundo/noticia/2026/12/27/naufragio-deixa-6-mortos-e-3-desaparecidos-no-equador-pais-sofre-com-chuvas-extremas.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Temporais atingem Sul e Mato Grosso do Sul nesta segunda; calor segue intenso no Brasil",
+   "trecho": "A segunda-feira (28/12) começa com muitas nuvens na Região Sul, em Mato Grosso do Sul e em parte de São Paulo, segundo o Instituto Nacional de Meteorologia (Inmet). A atuação de um cavado em baixos níveis da atmosfera favorece a formação de áreas de instabilidade no Rio Grande…",
+   "fonte_texto": "Globo Rural",
+   "cat": "agro",
+   "hora": "2026-12-27T13:34-03:00",
+   "fontes": [
+    {
+     "nome": "Globo Rural",
+     "link": "https://globorural.globo.com/previsao-do-tempo/noticia/2026/12/temporais-atingem-sul-e-mato-grosso-do-sul-nesta-segunda-calor-segue-intenso-no-brasil.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Banco do Brasil oferece crédito rural e prorroga financiamentos após enchentes em MS",
+   "trecho": "O Banco do Brasil anunciou neste domingo (27/12) medidas emergenciais de apoio a produtores rurais atingidos pelas fortes chuvas e enchentes registradas em Mato Grosso do Sul durante os últimos dias. O pacote prevê a destinação de recursos de crédito rural para operações de…",
+   "fonte_texto": "Globo Rural",
+   "cat": "agro",
+   "hora": "2026-12-27T13:22-03:00",
+   "fontes": [
+    {
+     "nome": "Globo Rural",
+     "link": "https://globorural.globo.com/agricultura/noticia/2026/12/banco-do-brasil-oferece-credito-rural-e-prorroga-financiamentos-apos-enchentes-em-ms.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Ancelotti em home office, bem longe do Brasil",
+   "trecho": "\"Imagem é tudo.\" Tinha uma marca de refrigerante que usava esse slogan. Lembrei-me dele ao saber que Carlo Ancelotti , o treinador da seleção brasileira , viajou, novamente, ao Canadá . Leia mais (12/27/2026 - 13h01)",
+   "fonte_texto": "Folha",
+   "cat": "esportes",
+   "hora": "2026-12-27T13:01-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/esporte/rss091/*https://www1.folha.uol.com.br/blogs/o-mundo-e-uma-bola/2026/12/ancelotti-em-home-office-bem-longe-do-brasil.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Tumulto antes de show de rapper francês em Camarões termina com dezenas de mortos e feridos",
+   "trecho": "O show do rapper francês Tiakola, em Yaoundé, capital de Camarões, realizado na noite de sábado (26), teve um desfecho trágico. Um tumulto ocorrido antes da apresentação deixou pelo menos 21 mortos e 31 feridos, segundo o gabinete do primeiro-ministro Joseph Dion Ngute.",
+   "fonte_texto": "RFI Brasil",
+   "cat": "mundo",
+   "hora": "2026-12-27T12:54-03:00",
+   "fontes": [
+    {
+     "nome": "RFI Brasil",
+     "link": "https://www.rfi.fr/br/%C3%A1frica/20261227-tumulto-antes-de-show-de-rapper-franc%C3%AAs-em-camar%C3%B5es-termina-com-dezenas-de-mortos-e-feridos",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "O legado contemporâneo de Marlene Dietrich",
+   "trecho": "Dietrich completaria 125 anos neste 27 de dezembro. Ícone do estilo, atriz alemã que conquistou Hollywood também se destacou por sua oposição ao nazismo. Cosmopolita e independente, sua vida ainda serve de modelo.",
+   "fonte_texto": "DW Brasil",
+   "cat": "mundo",
+   "hora": "2026-12-27T12:48-03:00",
+   "fontes": [
+    {
+     "nome": "DW Brasil",
+     "link": "https://www.dw.com/pt-br/o-legado-contemporâneo-de-marlene-dietrich/a-60267649?maca=bra-rss-br-all-1030-rdf",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Por que jogadores brasileiros estão abandonando a arte dos apelidos no futebol",
+   "trecho": "Cafu ficou conhecido na Itália como \"Il Pendolino\", ou Trem Expresso, em referência às arrancadas rápidas e implacáveis que marcaram sua carreira. Leia mais (12/27/2026 - 12h37)",
+   "fonte_texto": "Folha",
+   "cat": "esportes",
+   "hora": "2026-12-27T12:37-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/esporte/rss091/*https://www1.folha.uol.com.br/esporte/2026/12/por-que-jogadores-brasileiros-estao-abandonando-a-arte-dos-apelidos-no-futebol.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Quando morte aos terroristas se transforma em morte aos árabes",
+   "trecho": "Desde a posse de Gadi Eisenkot , milhares de pessoas têm saído às ruas de Tel Aviv em manifestações convocadas pela oposição. O cenário escolhido simbolicamente é a mesma rua Kaplan, palco dos grandes protestos contra a reforma judicial durante o governo de Binyamin Netanyahu…",
+   "fonte_texto": "Folha",
+   "cat": "mundo",
+   "hora": "2026-12-27T12:34-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/quando-morte-aos-terroristas-se-transforma-em-morte-aos-arabes.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Calor pode potencializar efeitos colaterais de remédios",
+   "trecho": "Diante de ondas de calor cada vez mais intensas, especialistas alertam para riscos associados ao uso de medicamentos e defendem maior atenção de médicos e pacientes para ajuste de doses e até mudanças regulatórias.",
+   "fonte_texto": "DW Brasil",
+   "cat": "mundo",
+   "hora": "2026-12-27T12:14-03:00",
+   "fontes": [
+    {
+     "nome": "DW Brasil",
+     "link": "https://www.dw.com/pt-br/calor-pode-potencializar-efeitos-colaterais-de-remédios/a-75305377?maca=bra-rss-br-all-1030-rdf",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Um ano após reestruturação, Correios enfrentam desafio com pessoal e agências",
+   "trecho": "Um ano após o pontapé inicial em seu plano de recuperação , os Correios conseguiram um fôlego de curto prazo para reequilibrar o caixa, mas a empresa enfrenta o desafio de avançar em ajustes estruturais para se provar financeiramente viável. Leia mais (12/27/2026 - 12h12)",
+   "fonte_texto": "Folha",
+   "cat": "economia",
+   "hora": "2026-12-27T12:12-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/um-ano-apos-reestruturacao-correios-enfrentam-desafio-com-pessoal-e-agencias.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Campanha de Marinho diz que recesso reduz poder de pressão de Alcolumbre",
+   "trecho": "Coordenador da campanha de Rogério Marinho ( PL -RN) à presidência do Senado , Efraim Filho (PL-PB) diz que a chegada do recesso parlamentar diminui os instrumentos de pressão de Davi Alcolumbre (União-AP) sobre a Casa. Leia mais (12/27/2026 - 12h00)",
+   "fonte_texto": "Folha",
+   "cat": "politica",
+   "hora": "2026-12-27T12:00-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/campanha-de-marinho-diz-que-recesso-reduz-poder-de-pressao-de-alcolumbre.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Fazenda de Lula 3 avança em reformas financeiras e deixa fundos de investimento na mira",
+   "trecho": "O Ministério da Fazenda encerra o governo Lula 3 com mudanças na regulação dos mercados de crédito e de capitais, mas deixa para a próxima equipe uma agenda de reformas que inclui a revisão de regras dos fundos de investimento , a modernização dos mecanismos de falência e…",
+   "fonte_texto": "Folha",
+   "cat": "economia",
+   "hora": "2026-12-27T12:00-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/fazenda-de-lula-3-avanca-em-reformas-financeiras-e-deixa-fundos-de-investimento-na-mira.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "De quanta água o organismo precisa e para quê?",
+   "trecho": "O ser humano pode passar três minutos sem oxigênio, 30 dias sem comida, porém apenas três dias sem ingerir líquido. Sem água, o corpo não funciona. Mas o excesso também pode ser fatal.",
+   "fonte_texto": "DW Brasil",
+   "cat": "mundo",
+   "hora": "2026-12-27T11:04-03:00",
+   "fontes": [
+    {
+     "nome": "DW Brasil",
+     "link": "https://www.dw.com/pt-br/de-quanta-água-o-organismo-precisa-e-para-quê/a-61989562?maca=bra-rss-br-all-1030-rdf",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Aérea japonesa terá Wi-Fi gratuito e de alta velocidade em todos os aviões da Embraer",
+   "trecho": "A ANA (All Nippon Airways) anunciou nesta sexta-feira (25) que disponibilizará Wi-Fi gratuito e de alta velocidade em todas as classes do novo jato regional Embraer E190-E2, a partir de 2028. A medida representa um salto significativo na experiência dos passageiros . Leia mais…",
+   "fonte_texto": "Folha",
+   "cat": "economia",
+   "hora": "2026-12-27T11:03-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/aerea-japonesa-tera-wi-fi-gratuito-e-de-alta-velocidade-em-todos-os-avioes-da-embraer.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Banco do Brasil anuncia pacote de apoio a vítimas das chuvas em MS",
+   "trecho": "O Banco do Brasil (BB) anunciou medidas emergenciais para apoiar famílias, empresas e produtores rurais atingidos pelas fortes chuvas registradas em Mato Grosso do Sul durante o Natal. O pacote inclui assistência humanitária, condições especiais de crédito, prorrogação de…",
+   "fonte_texto": "Agência Brasil",
+   "cat": "economia",
+   "hora": "2026-12-27T11:00-03:00",
+   "fontes": [
+    {
+     "nome": "Agência Brasil",
+     "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/banco-do-brasil-anuncia-pacote-de-apoio-vitimas-das-chuvas-em-ms",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Sérvia: transição democrática no centro da eleição presidencial, liderada por movimento estudantil",
+   "trecho": "A eleição presidencial deste domingo (27) na Sérvia representa uma etapa na transição democrática do país, com um Parlamento dominado pela \"Lista Estudantil\", agremiação anticorrupção e pró-democracia, além de um novo governo previsto para janeiro. O pleito acontece após a…",
+   "fonte_texto": "RFI Brasil",
+   "cat": "mundo",
+   "hora": "2026-12-27T11:00-03:00",
+   "fontes": [
+    {
+     "nome": "RFI Brasil",
+     "link": "https://www.rfi.fr/br/europa/20261227-s%C3%A9rvia-transi%C3%A7%C3%A3o-democr%C3%A1tica-no-centro-da-elei%C3%A7%C3%A3o-presidencial-liderada-por-movimento-estudantil",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Carlos Bolsonaro e Silas Malafaia trocam críticas por visita a Jair depois de racha na direita",
+   "trecho": "O senador eleito por Santa Catarina Carlos Bolsonaro ( PL ) e Silas Malafaia , pastor da Assembleia de Deus Vitória em Cristo, trocaram neste sábado (26) críticas nas redes sociais em razão de visita planejada por Malafaia a Jair Bolsonaro , preso domiciliarmente por tentativa…",
+   "fonte_texto": "Folha",
+   "cat": "politica",
+   "hora": "2026-12-27T10:51-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/carlos-bolsonaro-e-silas-malafaia-trocam-criticas-por-visita-a-jair-depois-de-racha-na-direita.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Ataques russos matam 10 na Ucrânia; países vizinhos relatam queda de drones",
+   "trecho": "Rússia volta a atacar Ucrânia logo após o fim do cessar-fogo de Natal Ataques russos em diversas regiões da Ucrânia deixaram 10 mortos neste domingo (27), informaram autoridades locais. A escalada ocorre em meio a relatos de países europeus vizinhos sobre a queda de drones e…",
+   "fonte_texto": "G1",
+   "cat": "mundo",
+   "hora": "2026-12-27T10:47-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/mundo/noticia/2026/12/27/ataques-russos-matam-10-na-ucrania-paises-vizinhos-relatam-queda-de-drones.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "China conclui investigações comerciais sobre EUA, mas não divulga resultado",
+   "trecho": "A China afirmou neste domingo (27) que concluiu duas investigações sobre barreiras comerciais dos EUA, mas não divulgou suas conclusões, deixando em aberto o próximo passo de Pequim poucos dias depois de as duas superpotências prorrogarem sua trégua comercial por mais seis meses…",
+   "fonte_texto": "Folha",
+   "cat": "economia",
+   "hora": "2026-12-27T10:37-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/china-conclui-investigacoes-comerciais-sobre-eua-mas-nao-divulga-resultado.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "O que é estresse térmico, causado por temperaturas extremas",
+   "trecho": "Fenômeno traz riscos para a saúde e, em casos graves, pode causar até morte. Saiba como se prevenir.",
+   "fonte_texto": "DW Brasil",
+   "cat": "mundo",
+   "hora": "2026-12-27T09:56-03:00",
+   "fontes": [
+    {
+     "nome": "DW Brasil",
+     "link": "https://www.dw.com/pt-br/o-que-é-estresse-térmico-causado-por-temperaturas-extremas/a-70322402?maca=bra-rss-br-all-1030-rdf",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Justiça determina que EBC esclareça transmissão do show de Roger Waters na posse de Lula",
+   "trecho": "",
+   "fonte_texto": "Estadão",
+   "cat": "politica",
+   "hora": "2026-12-27T09:53-03:00",
+   "fontes": [
+    {
+     "nome": "Estadão",
+     "link": "https://www.estadao.com.br/politica/justica-determina-que-ebc-esclareca-transmissao-do-show-de-roger-waters-na-posse-de-lula-npr/",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Fachin nega acordão com Congresso e diz que investigação sobre ministros será apreciada até março",
+   "trecho": "O presidente do STF (Supremo Tribunal Federal), Edson Fachin , negou, em entrevista ao jornal O Globo divulgada neste domingo (27), a possibilidade de fazer um acordão com o Congresso para preservar os ministros investigados por suspeita de ligação com Daniel Vorcaro , do Banco…",
+   "fonte_texto": "Folha",
+   "cat": "politica",
+   "hora": "2026-12-27T09:47-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/fachin-nega-acordao-com-congresso-e-diz-que-investigacao-sobre-ministros-sera-apreciada-ate-marco.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "O que é a Câmara dos Lordes que o governo do Reino Unido quer abolir após quase 7 séculos de história",
+   "trecho": "O Primeiro-ministro britânico quer mudar a estrutura do Parlamento \"O Reino Unido não pode ser um Estado-museu em que a pompa e a cerimônia importem mais do que a confiança na política\", declarou o primeiro-ministro Andy Burnham em 17 de dezembro ao defender um plano que causou…",
+   "fonte_texto": "G1",
+   "cat": "mundo",
+   "hora": "2026-12-27T07:50-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/mundo/noticia/2026/12/27/o-que-e-a-camara-dos-lordes-que-o-governo-do-reino-unido-quer-abolir-apos-quase-7-seculos-de-historia.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Cavalos de competição na região de Itapetininga recebem tratamento de atletas para recuperação",
+   "trecho": "Reprodução / TV TEM Para manter cavalos saudáveis mesmo com treinos e competições de alta intensidade, especialistas da região de Itapetininga (SP) investem em tratamentos semelhantes aos utilizados por atletas de alto rendimento. Em Tietê (SP), uma clínica veterinária trata…",
+   "fonte_texto": "G1",
+   "cat": "economia",
+   "hora": "2026-12-27T07:30-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/sp/sorocaba-jundiai/nosso-campo/noticia/2026/12/27/cavalos-de-competicao-na-regiao-de-itapetininga-recebem-tratamento-de-atletas-para-recuperacao.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Família de Araçatuba mantém viva a cultura dos relógios cuco",
+   "trecho": "Reprodução / TV TEM Originária da região da Floresta Negra, na Alemanha, a arte dos relógios cuco permanece ativa na zona rural de Araçatuba (SP). A família Miloch produz e vende peças artesanais para manter viva uma tradição de 300 anos. O objetivo é incluir a propriedade na…",
+   "fonte_texto": "G1",
+   "cat": "economia",
+   "hora": "2026-12-27T07:30-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/sp/sorocaba-jundiai/nosso-campo/noticia/2026/12/27/familia-de-aracatuba-mantem-viva-a-cultura-dos-relogios-cuco.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Os cinco melhores cafés brasileiros de 2026, segundo concurso",
+   "trecho": "O Cup of Excellence Brazil é uma das principais vitrines internacionais da produção de café especial e reúne lotes de diferentes regiões brasileiras em uma avaliação conduzida por especialistas. Na edição de 2026, 27 cafés foram reconhecidos pela qualidade sensorial da bebida…",
+   "fonte_texto": "Globo Rural",
+   "cat": "agro",
+   "hora": "2026-12-27T07:00-03:00",
+   "fontes": [
+    {
+     "nome": "Globo Rural",
+     "link": "https://globorural.globo.com/agricultura/cafe/noticia/2026/12/os-cinco-melhores-cafes-brasileiros-de-2026-segundo-concurso.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Condições de trabalho ainda desafiam produção de cacau no Brasil",
+   "trecho": "Sexto maior produtor mundial de cacau, o Brasil reúne 93 mil produtores, 80% deles pequenos e médios, que geram 300 mil empregos diretos. Esse contingente, contudo, ainda enfrenta desafios atualmente é alvo de uma campanha da Organização Internacional do Trabalho (OIT) para…",
+   "fonte_texto": "Globo Rural",
+   "cat": "agro",
+   "hora": "2026-12-27T06:30-03:00",
+   "fontes": [
+    {
+     "nome": "Globo Rural",
+     "link": "https://globorural.globo.com/podcasts/globo-rural-cast/noticia/2026/12/condicoes-de-trabalho-ainda-desafiam-producao-de-cacau-no-brasil.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Do brinde ao churrasco do dia 1º: qual espumante servir no Ano-Novo",
+   "trecho": "É uma cena clássica da meia-noite: sacudir a garrafa de espumante e deixar a rolha voar. Mas a brincadeira faz a bebida perder uma das suas principais características. 🗒️ Tem alguma sugestão de reportagem? Envie para o g1 \"Quando você expulsa a rolha com bastante velocidade, vai…",
+   "fonte_texto": "G1",
+   "cat": "economia",
+   "hora": "2026-12-27T06:00-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/27/do-brinde-ao-churrasco-do-dia-1o-qual-espumante-servir-no-ano-novo.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Tribunais de Contas se fortalecem em 2026 e focam reforma tributária no novo ano",
+   "trecho": "A promulgação da PEC da Essencialidade, em maio de 2026, deu aos 33 tribunais de contas do país uma proteção constitucional contra tentativas de extinção. Leia mais (12/27/2026 - 06h00)",
+   "fonte_texto": "Folha",
+   "cat": "politica",
+   "hora": "2026-12-27T06:00-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/tribunais-de-contas-se-fortalecem-em-2026-e-focam-reforma-tributaria-no-novo-ano.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Ao menos 121 companhias estão em situação crítica, mostra estudo",
+   "trecho": "",
+   "fonte_texto": "Estadão",
+   "cat": "economia",
+   "hora": "2026-12-27T06:00-03:00",
+   "fontes": [
+    {
+     "nome": "Estadão",
+     "link": "https://www.estadao.com.br/economia/coluna-da-broad/ao-menos-121-companhias-estao-em-situacao-critica-mostra-estudo/",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "TikTok Shop fecha ano com 1,2 mi de criadores e 227 mil lojistas no Brasil",
+   "trecho": "",
+   "fonte_texto": "Estadão",
+   "cat": "economia",
+   "hora": "2026-12-27T06:00-03:00",
+   "fontes": [
+    {
+     "nome": "Estadão",
+     "link": "https://www.estadao.com.br/economia/coluna-da-broad/tiktok-shop-fecha-ano-com-12-mi-de-criadores-e-227-mil-lojistas-no-brasil/",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Ex-JLL cria casa para assessorar fusões e aquisições em hotéis",
+   "trecho": "",
+   "fonte_texto": "Estadão",
+   "cat": "economia",
+   "hora": "2026-12-27T06:00-03:00",
+   "fontes": [
+    {
+     "nome": "Estadão",
+     "link": "https://www.estadao.com.br/economia/coluna-da-broad/ex-jll-cria-casa-para-assessorar-fusoes-e-aquisicoes-em-hoteis/",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Costelinha com molho de romã é opção de receita para a ceia de Ano-Novo",
+   "trecho": "Para quem busca uma opção diferente para a ceia de Ano-Novo, a costelinha com molho de romã é uma alternativa para variar o cardápio. A receita combina a carne suína com o sabor agridoce da fruta e pode ser servida na celebração da virada. Receita por Panelinha. Costelinha de…",
+   "fonte_texto": "Globo Rural",
+   "cat": "agro",
+   "hora": "2026-12-27T06:00-03:00",
+   "fontes": [
+    {
+     "nome": "Globo Rural",
+     "link": "https://globorural.globo.com/vida-na-fazenda/receitas/noticia/2026/12/costelinha-com-molho-de-roma-e-opcao-de-receita-para-a-ceia-de-ano-novo.ghtml",
+     "paywall": false
+    }
+   ]
+  }
+ ],
+ "fontes_indisponiveis": [],
+ "fontes_consultadas": [
+  "A Tarde",
+  "Agência Brasil",
+  "BBC News Brasil",
+  "CNN Brasil",
+  "Canal Rural",
+  "DW Brasil",
+  "Estadão",
+  "Folha",
+  "G1",
+  "G1 Bahia",
+  "Globo Rural",
+  "Poder360",
+  "RFI Brasil",
+  "Tecnoblog",
+  "Valor Econômico",
+  "ge"
+ ],
+ "total_noticias_lidas": 240
+}
