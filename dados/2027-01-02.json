@@ -1,0 +1,3920 @@
+{
+ "edicao": "2027-01-02",
+ "gerado_em": "2027-01-02T13:12-03:00",
+ "janela": {
+  "inicio": "2027-01-01T06:00-03:00",
+  "fim": "2027-01-02T06:00-03:00"
+ },
+ "tres_do_dia": [
+  {
+   "titulo": "Embaixadas dos EUA no Iraque, Arábia Saudita e Bahrein são alvos de ataques com drones",
+   "trecho": "Coluna de fumaça sobre em complexo da embaixada dos EUA no Iraque As embaixadas dos Estados Unidos no Iraque, na Arábia Saudita, e no Bahrein, foram alvos de ataques com drones neste sábado (2). A instalação norte-americana na capital saudita ficou em chamas. ✅ Siga o canal de…",
+   "fonte_texto": "G1",
+   "cat": "mundo",
+   "hora": "2027-01-02T05:30-03:00",
+   "fontes": [
+    {
+     "nome": "Estadão",
+     "link": "https://www.estadao.com.br/internacional/embaixadas-eua-arabia-saudita-iraque-ataques-npr/",
+     "paywall": true
+    },
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/mundo/noticia/2027/01/02/embaixadas-dos-eua-no-iraque-e-na-arabia-saudita-sao-alvos-de-ataques-com-drones-dizem-agencias.ghtml",
+     "paywall": false
+    },
+    {
+     "nome": "A Tarde",
+     "link": "https://atarde.com.br/mundo/eua-e-israel-lancam-novos-ataques-contra-o-ira-1414636",
+     "paywall": false
+    },
+    {
+     "nome": "Valor Econômico",
+     "link": "https://valor.globo.com/mundo/noticia/2027/01/01/ataques-conjuntos-de-eua-e-israel-contra-o-ir-foram-retomados-diz-funcionrio-de-washington.ghtml",
+     "paywall": true
+    },
+    {
+     "nome": "DW Brasil",
+     "link": "https://www.dw.com/pt-br/medo-de-novos-ataques-dos-eua-ainda-paira-sobre-havana/a-80332974?maca=bra-rss-br-all-1030-rdf",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Trump confirma ataque dos EUA ao Irã: 'Ofensiva como poucas vezes se viu na era militar moderna'",
+   "trecho": "Correspondente em Israel mostra mísseis sendo interceptados no país Mojtaba Khamenei, novo líder supremo do Irã, estava entre os alvos de alguns dos ataques, segundo dois funcionários israelenses ouvidos pelo \"The New York Times\". De acordo com o jornal, ele estava em um bunker…",
+   "fonte_texto": "G1",
+   "cat": "mundo",
+   "hora": "2027-01-02T04:23-03:00",
+   "fontes": [
+    {
+     "nome": "Estadão",
+     "link": "https://www.estadao.com.br/internacional/ira-reuniao-conselho-seguranca-onu-npr/",
+     "paywall": true
+    },
+    {
+     "nome": "Valor Econômico",
+     "link": "https://valor.globo.com/mundo/noticia/2027/01/02/ir-pede-reunio-de-emergncia-do-conselho-de-segurana-da-onu-aps-ataques-de-eua-e-israel.ghtml",
+     "paywall": true
+    },
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/mundo/noticia/2027/01/02/ira-pede-reuniao-de-emergencia-do-conselho-de-seguranca-da-onu-apos-ataque-dos-eua-e-israel.ghtml",
+     "paywall": false
+    },
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2027/01/ira-diz-ter-comecado-resposta-esmagadora-a-ataques-de-eua-e-israel.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "EUA usam 'mãe de todas as bombas' contra o Irã; veja VÍDEO do ataque e conheça a arma",
+   "trecho": "EUA usam 'mãe de todas as bombas' contra o Irã Os Estados Unidos usaram a bomba GBU-43/B, conhecida como \"mãe de todas as bombas\", no ataque contra o Irã nesta sexta-feira (1º). A informação foi confirmada pelo Exército dos EUA. ✅ Siga o canal de notícias internacionais do g1 no…",
+   "fonte_texto": "G1",
+   "cat": "mundo",
+   "hora": "2027-01-01T23:47-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/mundo/noticia/2027/01/01/eua-usam-mae-de-todas-as-bombas-contra-o-ira-saiba-detalhes-sobre-a-arma.ghtml",
+     "paywall": false
+    },
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2027/01/eua-usaram-mae-de-todas-as-bombas-pela-1a-vez-no-ira-dizem-militares.shtml",
+     "paywall": true
+    },
+    {
+     "nome": "DW Brasil",
+     "link": "https://www.dw.com/pt-br/eua-lançam-mãe-de-todas-as-bombas-no-irã/a-80334286?maca=bra-rss-br-all-1030-rdf",
+     "paywall": false
+    },
+    {
+     "nome": "Estadão",
+     "link": "https://www.estadao.com.br/internacional/eua-usaram-mae-de-todas-as-bombas-em-ataque-ao-ira/",
+     "paywall": true
+    }
+   ]
+  }
+ ],
+ "categorias": {
+  "brasil": [
+   {
+    "titulo": "Justiça mantém prisão de piloto envolvido no acidente que matou goleiro do Santos",
+    "trecho": "A Justiça do Rio de Janeiro manteve a prisão de Elialdo Paes da Silva, de 41 anos, piloto da lancha envolvida em acidente que matou Diógenes, goleiro do Santos, em Armação dos Búzios, na Região dos Lagos do Rio de Janeiro. A decisão foi tomada após audiência de custódia…",
+    "fonte_texto": "A Tarde",
+    "cat": "brasil",
+    "hora": "2027-01-01T18:50-03:00",
+    "fontes": [
+     {
+      "nome": "Folha",
+      "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2027/01/justica-do-rio-mantem-prisao-de-piloto-de-lancha-envolvida-em-acidente-que-matou-goleiro-do-santos.shtml",
+      "paywall": true
+     },
+     {
+      "nome": "A Tarde",
+      "link": "https://atarde.com.br/brasil/justica-mantem-prisao-de-piloto-envolvido-no-acidente-que-matou-goleiro-do-santos-1414617",
+      "paywall": false
+     }
+    ]
+   },
+   {
+    "titulo": "Cidade etíope convive com conflitos entre moradores e babuínos",
+    "trecho": "A professora Alemnesh Mekuria, 40, diz que fugiu de seu bairro no sudoeste da Etiópia não por causa de confrontos ou da falta de segurança, mas porque todas as casas haviam sido \"devastadas por babuínos\". Leia mais (01/02/2027 - 05h00)",
+    "fonte_texto": "Folha",
+    "cat": "brasil",
+    "hora": "2027-01-02T05:00-03:00",
+    "fontes": [
+     {
+      "nome": "Folha",
+      "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ambiente/2027/01/cidade-etiope-convive-com-conflitos-entre-moradores-e-babuinos.shtml",
+      "paywall": true
+     }
+    ]
+   }
+  ],
+  "politica": [
+   {
+    "titulo": "Lula fixou dois critérios para indicar ministro do STF: Confiança pessoal e certeza de aprovação",
+    "trecho": "",
+    "fonte_texto": "Estadão",
+    "cat": "politica",
+    "hora": "2027-01-02T05:30-03:00",
+    "fontes": [
+     {
+      "nome": "Estadão",
+      "link": "https://www.estadao.com.br/politica/coluna-do-estadao/lula-fixou-dois-criterios-para-indicar-ministro-do-stf-confianca-pessoal-e-certeza-de-aprovacao/",
+      "paywall": true
+     }
+    ]
+   },
+   {
+    "titulo": "Lula terá mais espaço para governar e ala radical do bolsonarismo ficará isolada, diz Abranches",
+    "trecho": "",
+    "fonte_texto": "Estadão",
+    "cat": "politica",
+    "hora": "2027-01-02T05:30-03:00",
+    "fontes": [
+     {
+      "nome": "Estadão",
+      "link": "https://www.estadao.com.br/politica/lula-tera-mais-espaco-para-governar-e-ala-radical-do-bolsonarismo-ficara-isolada-diz-abranches/",
+      "paywall": true
+     }
+    ]
+   }
+  ],
+  "economia": [
+   {
+    "titulo": "Pacote fiscal: veja mudanças que começam a valer nesta sexta-feira",
+    "trecho": "O ano de 2027 começa com novas regras para o controle das contas públicas federais. As mudanças fazem parte de três medidas aprovadas pelo Congresso Nacional no fim de 2026: a Lei Complementar 239/2026 , a Emenda Constitucional 143/2026 e a Lei 15.888 . O conjunto de iniciativas…",
+    "fonte_texto": "Agência Brasil",
+    "cat": "economia",
+    "hora": "2027-01-01T17:46-03:00",
+    "fontes": [
+     {
+      "nome": "Canal Rural",
+      "link": "https://www.canalrural.com.br/politica/salario-paternidade-comeca-a-ser-pedido-nesta-sexta-feira/",
+      "paywall": false
+     },
+     {
+      "nome": "Estadão",
+      "link": "https://www.estadao.com.br/economia/salario-paternidade-comeca-a-valer-nesta-sexta-feira-veja-quem-tem-direito-ao-beneficio/",
+      "paywall": true
+     },
+     {
+      "nome": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2027-01/salario-minimo-de-r-1743-passa-valer-nesta-sexta",
+      "paywall": false
+     },
+     {
+      "nome": "Folha",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2027/01/lcis-e-lcas-passam-a-pagar-ir-de-5-a-partir-desta-sexta-feira-1o-entenda-o-que-muda.shtml",
+      "paywall": true
+     }
+    ]
+   },
+   {
+    "titulo": "Trabalhador sofre acidente em obra de estrutura onde Lula discursará na posse",
+    "trecho": "Um trabalhador se acidentou na noite de quinta-feira durante a instalação da estrutura da cobertura do parlatório do Palácio do Planalto após uma das colunas da estrutura ceder e ele cair. O parlatório é o púlpito que fica na parte externa do Palácio e de onde Lula vai discursar…",
+    "fonte_texto": "Valor Econômico",
+    "cat": "economia",
+    "hora": "2027-01-01T18:17-03:00",
+    "fontes": [
+     {
+      "nome": "Valor Econômico",
+      "link": "https://valor.globo.com/politica/noticia/2027/01/01/trabalhador-cai-durante-montagem-de-estrutura-para-a-posse-de-lula-e-e-hospitalizado.ghtml",
+      "paywall": true
+     },
+     {
+      "nome": "Folha",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2027/01/trabalhador-cai-durante-montagem-de-estrutura-para-a-posse-e-e-hospitalizado.shtml",
+      "paywall": true
+     },
+     {
+      "nome": "Estadão",
+      "link": "https://www.estadao.com.br/politica/trabalhador-cai-durante-montagem-de-estrutura-para-posse-de-lula/",
+      "paywall": true
+     }
+    ]
+   }
+  ],
+  "mundo": [
+   {
+    "titulo": "Tempestade deixa 400 mil residências sem energia na França e provoca alerta máximo para inundações",
+    "trecho": "A tempestade Éric deixou cerca de 400 mil residências sem eletricidade na França nesta sexta-feira (1°), com ventos acima de 130 km/h, chuvas intensas e neve. Os departamentos de Gironde e Landes, no sudoeste, estão sob alerta vermelho para inundações. Autoridades locais…",
+    "fonte_texto": "RFI Brasil",
+    "cat": "mundo",
+    "hora": "2027-01-02T02:03-03:00",
+    "fontes": [
+     {
+      "nome": "Folha",
+      "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2027/01/tempestade-provoca-inundacoes-e-deixa-desaparecido-na-california.shtml",
+      "paywall": true
+     },
+     {
+      "nome": "RFI Brasil",
+      "link": "https://www.rfi.fr/br/fran%C3%A7a/20270101-tempestade-deixa-400-mil-resid%C3%AAncias-sem-energia-na-fran%C3%A7a-e-provoca-alerta-m%C3%A1ximo-para-inunda%C3%A7%C3%B5es",
+      "paywall": false
+     }
+    ]
+   },
+   {
+    "titulo": "Ex-negociador nuclear do Irã foi morto por bombardeio de Israel e EUA, diz mídia estatal iraniana",
+    "trecho": "Ex-negociador nuclear do Irã acena para população em comício Yalda Moayeri / Reuters A emissora estatal iraniana Press TV informou que Saeed Jalili, conselheiro sênior do líder supremo do Irã e ex-negociador nuclear, e sua família foram mortos em um ataque conjunto dos Estados…",
+    "fonte_texto": "G1",
+    "cat": "mundo",
+    "hora": "2027-01-01T23:48-03:00",
+    "fontes": [
+     {
+      "nome": "Folha",
+      "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2027/01/saeed-jalili-ex-negociador-nuclear-do-ira-e-morto-em-ataque-de-eua-e-israel-diz-tv-estatal.shtml",
+      "paywall": true
+     },
+     {
+      "nome": "G1",
+      "link": "https://g1.globo.com/mundo/noticia/2027/01/01/ex-negociador-nuclear-do-ira-foi-morto-em-ataques-diz-midia-estatal-iraniana.ghtml",
+      "paywall": false
+     }
+    ]
+   }
+  ],
+  "esportes": [
+   {
+    "titulo": "Santos vai incluir Diógenes entre \"Ídolos Eternos\" e pagar auxílio à família após o fim do contrato",
+    "trecho": "Marcelo Teixeira confirma que Santos vai cumprir contrato de Diógenes O Santos promete incluir Diógenes no projeto Ídolos Históricos e pagar uma ajuda de custo à família mesmo depois do fim do contrato do goleiro, em 2028. Na manhã desta sexta-feira (1º), no velório do jogador…",
+    "fonte_texto": "ge",
+    "cat": "esportes",
+    "hora": "2027-01-02T04:00-03:00",
+    "fontes": [
+     {
+      "nome": "ge",
+      "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2027/01/02/santos-vai-incluir-diogenes-entre-idolos-eternos-e-pagar-auxilio-a-familia-apos-o-fim-do-contrato.ghtml",
+      "paywall": false
+     },
+     {
+      "nome": "Folha",
+      "link": "https://redir.folha.com.br/redir/online/esporte/rss091/*https://www1.folha.uol.com.br/esporte/2027/01/santos-promete-homenagens-e-ajuda-pos-contrato-a-familia-de-diogenes.shtml",
+      "paywall": true
+     }
+    ]
+   },
+   {
+    "titulo": "Jogador brasileiro morre na África do Sul após acidente em treino",
+    "trecho": "Morreu nesta sexta-feira (1º) o jogador brasileiro Arthur Sales, do Mamelodi Sundowns, da África do Sul, aos 24 anos. O atacante estava internado desde o último dia 19 de dezembro na Cidade do Cabo, após sofrer um choque de cabeça durante um treinamento e passar por uma cirurgia…",
+    "fonte_texto": "Agência Brasil",
+    "cat": "esportes",
+    "hora": "2027-01-01T14:37-03:00",
+    "fontes": [
+     {
+      "nome": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/esportes/noticia/2027-01/jogador-brasileiro-morre-na-africa-do-sul-apos-acidente-em-treino",
+      "paywall": false
+     },
+     {
+      "nome": "G1",
+      "link": "https://g1.globo.com/mundo/noticia/2027/01/01/jogador-brasileiro-arthur-sales-do-mamelodi-sundonws-morre.ghtml",
+      "paywall": false
+     }
+    ]
+   }
+  ],
+  "bahia": [
+   {
+    "titulo": "Após melhora clínica, José Sarney recebe alta da UTI",
+    "trecho": "O ex-presidente José Sarney, de 96 anos, recebeu alta da UTI (Unidade de Terapia Intensiva) e foi transferido para um quarto no Hospital Sírio-Libanês, em São Paulo, onde está internado desde o último dia 17, em tratamento de uma broncopneumonia e infecção urinária.De acordo com…",
+    "fonte_texto": "A Tarde",
+    "cat": "bahia",
+    "hora": "2027-01-01T19:37-03:00",
+    "fontes": [
+     {
+      "nome": "A Tarde",
+      "link": "https://atarde.com.br/brasil/apos-melhora-clinica-jose-sarney-recebe-alta-da-uti-1414630",
+      "paywall": false
+     },
+     {
+      "nome": "Valor Econômico",
+      "link": "https://valor.globo.com/politica/noticia/2027/01/01/jos-sarney-recebe-alta-da-uti.ghtml",
+      "paywall": true
+     }
+    ]
+   },
+   {
+    "titulo": "Cuba admite produzir drones militares, mas nega ameaça aos EUA",
+    "trecho": "Cuba reconheceu nesta sexta-feira, 1º, que fabricava drones militares em uma das instalações bombardeadas pelos Estados Unidos na última segunda-feira, 28. O governo cubano afirmou, porém, que os equipamentos tinham finalidade defensiva e negou que representassem uma ameaça aos…",
+    "fonte_texto": "A Tarde",
+    "cat": "bahia",
+    "hora": "2027-01-01T19:36-03:00",
+    "fontes": [
+     {
+      "nome": "A Tarde",
+      "link": "https://atarde.com.br/mundo/cuba-admite-produzir-drones-militares-mas-nega-ameaca-aos-eua-1414629",
+      "paywall": false
+     },
+     {
+      "nome": "Folha",
+      "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2027/01/cuba-reconhece-programa-de-drones-para-defesa-mas-nega-ameaca-aos-eua.shtml",
+      "paywall": true
+     }
+    ]
+   }
+  ]
+ },
+ "acervo": [
+  {
+   "titulo": "Embaixadas dos EUA no Iraque, Arábia Saudita e Bahrein são alvos de ataques com drones",
+   "trecho": "Coluna de fumaça sobre em complexo da embaixada dos EUA no Iraque As embaixadas dos Estados Unidos no Iraque, na Arábia Saudita, e no Bahrein, foram alvos de ataques com drones neste sábado (2). A instalação norte-americana na capital saudita ficou em chamas. ✅ Siga o canal de…",
+   "fonte_texto": "G1",
+   "cat": "mundo",
+   "hora": "2027-01-02T05:30-03:00",
+   "fontes": [
+    {
+     "nome": "Estadão",
+     "link": "https://www.estadao.com.br/internacional/embaixadas-eua-arabia-saudita-iraque-ataques-npr/",
+     "paywall": true
+    },
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/mundo/noticia/2027/01/02/embaixadas-dos-eua-no-iraque-e-na-arabia-saudita-sao-alvos-de-ataques-com-drones-dizem-agencias.ghtml",
+     "paywall": false
+    },
+    {
+     "nome": "A Tarde",
+     "link": "https://atarde.com.br/mundo/eua-e-israel-lancam-novos-ataques-contra-o-ira-1414636",
+     "paywall": false
+    },
+    {
+     "nome": "Valor Econômico",
+     "link": "https://valor.globo.com/mundo/noticia/2027/01/01/ataques-conjuntos-de-eua-e-israel-contra-o-ir-foram-retomados-diz-funcionrio-de-washington.ghtml",
+     "paywall": true
+    },
+    {
+     "nome": "DW Brasil",
+     "link": "https://www.dw.com/pt-br/medo-de-novos-ataques-dos-eua-ainda-paira-sobre-havana/a-80332974?maca=bra-rss-br-all-1030-rdf",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Trump confirma ataque dos EUA ao Irã: 'Ofensiva como poucas vezes se viu na era militar moderna'",
+   "trecho": "Correspondente em Israel mostra mísseis sendo interceptados no país Mojtaba Khamenei, novo líder supremo do Irã, estava entre os alvos de alguns dos ataques, segundo dois funcionários israelenses ouvidos pelo \"The New York Times\". De acordo com o jornal, ele estava em um bunker…",
+   "fonte_texto": "G1",
+   "cat": "mundo",
+   "hora": "2027-01-02T04:23-03:00",
+   "fontes": [
+    {
+     "nome": "Estadão",
+     "link": "https://www.estadao.com.br/internacional/ira-reuniao-conselho-seguranca-onu-npr/",
+     "paywall": true
+    },
+    {
+     "nome": "Valor Econômico",
+     "link": "https://valor.globo.com/mundo/noticia/2027/01/02/ir-pede-reunio-de-emergncia-do-conselho-de-segurana-da-onu-aps-ataques-de-eua-e-israel.ghtml",
+     "paywall": true
+    },
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/mundo/noticia/2027/01/02/ira-pede-reuniao-de-emergencia-do-conselho-de-seguranca-da-onu-apos-ataque-dos-eua-e-israel.ghtml",
+     "paywall": false
+    },
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2027/01/ira-diz-ter-comecado-resposta-esmagadora-a-ataques-de-eua-e-israel.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "EUA usam 'mãe de todas as bombas' contra o Irã; veja VÍDEO do ataque e conheça a arma",
+   "trecho": "EUA usam 'mãe de todas as bombas' contra o Irã Os Estados Unidos usaram a bomba GBU-43/B, conhecida como \"mãe de todas as bombas\", no ataque contra o Irã nesta sexta-feira (1º). A informação foi confirmada pelo Exército dos EUA. ✅ Siga o canal de notícias internacionais do g1 no…",
+   "fonte_texto": "G1",
+   "cat": "mundo",
+   "hora": "2027-01-01T23:47-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/mundo/noticia/2027/01/01/eua-usam-mae-de-todas-as-bombas-contra-o-ira-saiba-detalhes-sobre-a-arma.ghtml",
+     "paywall": false
+    },
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2027/01/eua-usaram-mae-de-todas-as-bombas-pela-1a-vez-no-ira-dizem-militares.shtml",
+     "paywall": true
+    },
+    {
+     "nome": "DW Brasil",
+     "link": "https://www.dw.com/pt-br/eua-lançam-mãe-de-todas-as-bombas-no-irã/a-80334286?maca=bra-rss-br-all-1030-rdf",
+     "paywall": false
+    },
+    {
+     "nome": "Estadão",
+     "link": "https://www.estadao.com.br/internacional/eua-usaram-mae-de-todas-as-bombas-em-ataque-ao-ira/",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Pacote fiscal: veja mudanças que começam a valer nesta sexta-feira",
+   "trecho": "O ano de 2027 começa com novas regras para o controle das contas públicas federais. As mudanças fazem parte de três medidas aprovadas pelo Congresso Nacional no fim de 2026: a Lei Complementar 239/2026 , a Emenda Constitucional 143/2026 e a Lei 15.888 . O conjunto de iniciativas…",
+   "fonte_texto": "Agência Brasil",
+   "cat": "economia",
+   "hora": "2027-01-01T17:46-03:00",
+   "fontes": [
+    {
+     "nome": "Canal Rural",
+     "link": "https://www.canalrural.com.br/politica/salario-paternidade-comeca-a-ser-pedido-nesta-sexta-feira/",
+     "paywall": false
+    },
+    {
+     "nome": "Estadão",
+     "link": "https://www.estadao.com.br/economia/salario-paternidade-comeca-a-valer-nesta-sexta-feira-veja-quem-tem-direito-ao-beneficio/",
+     "paywall": true
+    },
+    {
+     "nome": "Agência Brasil",
+     "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2027-01/salario-minimo-de-r-1743-passa-valer-nesta-sexta",
+     "paywall": false
+    },
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2027/01/lcis-e-lcas-passam-a-pagar-ir-de-5-a-partir-desta-sexta-feira-1o-entenda-o-que-muda.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Trabalhador sofre acidente em obra de estrutura onde Lula discursará na posse",
+   "trecho": "Um trabalhador se acidentou na noite de quinta-feira durante a instalação da estrutura da cobertura do parlatório do Palácio do Planalto após uma das colunas da estrutura ceder e ele cair. O parlatório é o púlpito que fica na parte externa do Palácio e de onde Lula vai discursar…",
+   "fonte_texto": "Valor Econômico",
+   "cat": "economia",
+   "hora": "2027-01-01T18:17-03:00",
+   "fontes": [
+    {
+     "nome": "Valor Econômico",
+     "link": "https://valor.globo.com/politica/noticia/2027/01/01/trabalhador-cai-durante-montagem-de-estrutura-para-a-posse-de-lula-e-e-hospitalizado.ghtml",
+     "paywall": true
+    },
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2027/01/trabalhador-cai-durante-montagem-de-estrutura-para-a-posse-e-e-hospitalizado.shtml",
+     "paywall": true
+    },
+    {
+     "nome": "Estadão",
+     "link": "https://www.estadao.com.br/politica/trabalhador-cai-durante-montagem-de-estrutura-para-posse-de-lula/",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Por que Trump assinou lei que proíbe venda de carros chineses nos EUA até 2042",
+   "trecho": "Da bicicleta ao carro voador: a revolução na China que atropela o ocidente Reprodução O presidente dos EUA, Donald Trump, sancionou uma lei que proíbe a importação, a fabricação e a venda de carros chineses nos Estados Unidos até pelo menos 2042, informou a Casa Branca. A…",
+   "fonte_texto": "G1",
+   "cat": "economia",
+   "hora": "2027-01-01T14:28-03:00",
+   "fontes": [
+    {
+     "nome": "Valor Econômico",
+     "link": "https://valor.globo.com/mundo/noticia/2027/01/01/china-alerta-que-reagira-a-lei-dos-eua-que-proibe-carros-chineses-ate-2042.ghtml",
+     "paywall": true
+    },
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2027/01/china-promete-retaliar-contra-lei-dos-eua-que-proibe-carros-chineses.shtml",
+     "paywall": true
+    },
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/mundo/noticia/2027/01/01/por-que-trump-assinou-lei-que-proibe-venda-de-carros-chineses-nos-eua-ate-2042.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Santos vai incluir Diógenes entre \"Ídolos Eternos\" e pagar auxílio à família após o fim do contrato",
+   "trecho": "Marcelo Teixeira confirma que Santos vai cumprir contrato de Diógenes O Santos promete incluir Diógenes no projeto Ídolos Históricos e pagar uma ajuda de custo à família mesmo depois do fim do contrato do goleiro, em 2028. Na manhã desta sexta-feira (1º), no velório do jogador…",
+   "fonte_texto": "ge",
+   "cat": "esportes",
+   "hora": "2027-01-02T04:00-03:00",
+   "fontes": [
+    {
+     "nome": "ge",
+     "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2027/01/02/santos-vai-incluir-diogenes-entre-idolos-eternos-e-pagar-auxilio-a-familia-apos-o-fim-do-contrato.ghtml",
+     "paywall": false
+    },
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/esporte/rss091/*https://www1.folha.uol.com.br/esporte/2027/01/santos-promete-homenagens-e-ajuda-pos-contrato-a-familia-de-diogenes.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Tempestade deixa 400 mil residências sem energia na França e provoca alerta máximo para inundações",
+   "trecho": "A tempestade Éric deixou cerca de 400 mil residências sem eletricidade na França nesta sexta-feira (1°), com ventos acima de 130 km/h, chuvas intensas e neve. Os departamentos de Gironde e Landes, no sudoeste, estão sob alerta vermelho para inundações. Autoridades locais…",
+   "fonte_texto": "RFI Brasil",
+   "cat": "mundo",
+   "hora": "2027-01-02T02:03-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2027/01/tempestade-provoca-inundacoes-e-deixa-desaparecido-na-california.shtml",
+     "paywall": true
+    },
+    {
+     "nome": "RFI Brasil",
+     "link": "https://www.rfi.fr/br/fran%C3%A7a/20270101-tempestade-deixa-400-mil-resid%C3%AAncias-sem-energia-na-fran%C3%A7a-e-provoca-alerta-m%C3%A1ximo-para-inunda%C3%A7%C3%B5es",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Ex-negociador nuclear do Irã foi morto por bombardeio de Israel e EUA, diz mídia estatal iraniana",
+   "trecho": "Ex-negociador nuclear do Irã acena para população em comício Yalda Moayeri / Reuters A emissora estatal iraniana Press TV informou que Saeed Jalili, conselheiro sênior do líder supremo do Irã e ex-negociador nuclear, e sua família foram mortos em um ataque conjunto dos Estados…",
+   "fonte_texto": "G1",
+   "cat": "mundo",
+   "hora": "2027-01-01T23:48-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2027/01/saeed-jalili-ex-negociador-nuclear-do-ira-e-morto-em-ataque-de-eua-e-israel-diz-tv-estatal.shtml",
+     "paywall": true
+    },
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/mundo/noticia/2027/01/01/ex-negociador-nuclear-do-ira-foi-morto-em-ataques-diz-midia-estatal-iraniana.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Premiê de Israel diz que operação contra o Irã levará tempo",
+   "trecho": "O primeiro-ministro de Israel, Gadi Eisenkot, afirmou neste sábado que a operação militar contra o Irã levará tempo e que foi lançada porque Teerã acelerou os esforços para se prover de armas nucleares e \"capacidades de destruição em massa\". Uma autoridade militar israelense…",
+   "fonte_texto": "Valor Econômico",
+   "cat": "economia",
+   "hora": "2027-01-01T23:41-03:00",
+   "fontes": [
+    {
+     "nome": "Valor Econômico",
+     "link": "https://valor.globo.com/mundo/noticia/2027/01/01/premi-de-israel-diz-que-operao-contra-o-ir-levar-tempo.ghtml",
+     "paywall": true
+    },
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2027/01/premie-de-israel-afirma-que-ofensiva-junto-aos-eua-mira-programa-nuclear-do-ira.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Após melhora clínica, José Sarney recebe alta da UTI",
+   "trecho": "O ex-presidente José Sarney, de 96 anos, recebeu alta da UTI (Unidade de Terapia Intensiva) e foi transferido para um quarto no Hospital Sírio-Libanês, em São Paulo, onde está internado desde o último dia 17, em tratamento de uma broncopneumonia e infecção urinária.De acordo com…",
+   "fonte_texto": "A Tarde",
+   "cat": "bahia",
+   "hora": "2027-01-01T19:37-03:00",
+   "fontes": [
+    {
+     "nome": "A Tarde",
+     "link": "https://atarde.com.br/brasil/apos-melhora-clinica-jose-sarney-recebe-alta-da-uti-1414630",
+     "paywall": false
+    },
+    {
+     "nome": "Valor Econômico",
+     "link": "https://valor.globo.com/politica/noticia/2027/01/01/jos-sarney-recebe-alta-da-uti.ghtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Cuba admite produzir drones militares, mas nega ameaça aos EUA",
+   "trecho": "Cuba reconheceu nesta sexta-feira, 1º, que fabricava drones militares em uma das instalações bombardeadas pelos Estados Unidos na última segunda-feira, 28. O governo cubano afirmou, porém, que os equipamentos tinham finalidade defensiva e negou que representassem uma ameaça aos…",
+   "fonte_texto": "A Tarde",
+   "cat": "bahia",
+   "hora": "2027-01-01T19:36-03:00",
+   "fontes": [
+    {
+     "nome": "A Tarde",
+     "link": "https://atarde.com.br/mundo/cuba-admite-produzir-drones-militares-mas-nega-ameaca-aos-eua-1414629",
+     "paywall": false
+    },
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2027/01/cuba-reconhece-programa-de-drones-para-defesa-mas-nega-ameaca-aos-eua.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Caminhão explode em Nova York e deixa 8 feridos, 2 em estado grave",
+   "trecho": "Bombeiros trabalham no local da explosão de um caminhão que deixou oito feridos em Manhattan, Nova York. Reprodução/X/FDNY Uma explosão em um caminhão de pequeno porte deixou oito pessoas feridas, duas delas em estado grave, nesta sexta-feira (1º), em Nova York, nos Estados…",
+   "fonte_texto": "G1",
+   "cat": "mundo",
+   "hora": "2027-01-01T19:24-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2027/01/caminhao-explode-em-nova-york-e-fere-oito-pessoas.shtml",
+     "paywall": true
+    },
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/mundo/noticia/2027/01/01/caminhao-explode-em-nova-york.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "BRB segue com Pix fora do ar pelo 3º dia seguido após ocorrência de segurança",
+   "trecho": "O Banco de Brasília (BRB) chegou nesta sexta-feira (1º) ao terceiro dia seguido com o Pix indisponível para envio. Segundo o banco, o recebimento de pagamentos pelo sistema já foi normalizado, mas as transferências continuam suspensas. Em comunicado ao mercado divulgado na…",
+   "fonte_texto": "Valor Econômico",
+   "cat": "economia",
+   "hora": "2027-01-01T18:59-03:00",
+   "fontes": [
+    {
+     "nome": "Valor Econômico",
+     "link": "https://valor.globo.com/financas/noticia/2027/01/01/brb-segue-com-pix-fora-do-ar-pelo-3-dia-seguido-aps-ocorrncia-de-segurana.ghtml",
+     "paywall": true
+    },
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/financas/2027/01/brb-segue-com-pix-fora-do-ar-pelo-3o-dia-seguido-apos-ocorrencia-de-seguranca.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Justiça mantém prisão de piloto envolvido no acidente que matou goleiro do Santos",
+   "trecho": "A Justiça do Rio de Janeiro manteve a prisão de Elialdo Paes da Silva, de 41 anos, piloto da lancha envolvida em acidente que matou Diógenes, goleiro do Santos, em Armação dos Búzios, na Região dos Lagos do Rio de Janeiro. A decisão foi tomada após audiência de custódia…",
+   "fonte_texto": "A Tarde",
+   "cat": "brasil",
+   "hora": "2027-01-01T18:50-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2027/01/justica-do-rio-mantem-prisao-de-piloto-de-lancha-envolvida-em-acidente-que-matou-goleiro-do-santos.shtml",
+     "paywall": true
+    },
+    {
+     "nome": "A Tarde",
+     "link": "https://atarde.com.br/brasil/justica-mantem-prisao-de-piloto-envolvido-no-acidente-que-matou-goleiro-do-santos-1414617",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Rubio x Vance: o que o ataque a Cuba projeta para a sucessão de Trump",
+   "trecho": "Getty Images via BBC O secretário de Estado Marco Rubio foi uma das figuras de destaque ao lado do presidente Donald Trump enquanto os dois explicavam e defendiam a decisão dos Estados Unidos de atacar Cuba. Em uma conversa com jornalistas na manhã de segunda-feira (28/12)…",
+   "fonte_texto": "G1",
+   "cat": "mundo",
+   "hora": "2027-01-01T15:54-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/mundo/noticia/2027/01/01/rubio-x-vance-o-que-o-ataque-a-cuba-projeta-para-a-sucessao-de-trump.ghtml",
+     "paywall": false
+    },
+    {
+     "nome": "BBC News Brasil",
+     "link": "https://www.bbc.com/portuguese/articles/cwlyy8v0rdygo?at_medium=RSS&at_campaign=rss",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Lula veta regra que pouparia Congresso e Judiciário de cortar gastos para atingir meta fiscal",
+   "trecho": "O presidente Luiz Inácio Lula da Silva (PT) vetou nesta quinta-feira (31) uma regra da Lei de Diretrizes Orçamentárias (LDO) de 2027 que previa que o Executivo arcasse sozinho com contingenciamento de gastos feitos para levar o resultado das contas públicas ao centro da meta…",
+   "fonte_texto": "G1",
+   "cat": "economia",
+   "hora": "2027-01-01T15:46-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2027/01/lula-veta-protecao-a-corte-de-gastos-no-legislativo-e-judiciario.shtml",
+     "paywall": true
+    },
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/politica/noticia/2027/01/01/lula-veta-regra-que-pouparia-congresso-e-judiciario-de-cortar-gastos-para-atingir-meta-fiscal.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Equipes de resgate buscam sobreviventes após avalanche soterrar vilarejo na Caxemira indiana",
+   "trecho": "Esta fotografia, partilhada pela Força Aérea Indiana, mostra uma equipa de resgate a carregar suprimentos num helicóptero após uma enorme avalanche ter atingido o Vale de Gurez, provavelmente há alguns dias, na Caxemira controlada pela Índia, na sexta-feira, 1 de janeiro de…",
+   "fonte_texto": "G1",
+   "cat": "mundo",
+   "hora": "2027-01-01T15:44-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2027/01/numero-de-mortos-na-caxemira-indiana-sobe-para-72-apos-avalanche.shtml",
+     "paywall": true
+    },
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/mundo/noticia/2027/01/01/equipes-de-resgate-buscam-sobreviventes-avalanche-himalaia-caxemira.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Salário mínimo de R$ 1.743 passa a valer a partir desta sexta-feira",
+   "trecho": "O salário mínimo a partir desta sexta-feira (1º) passa a ser R$ 1.743. O valor representa um aumento de R$ 122 em relação ao piso atual, de R$ 1.621, uma alta de 7,53% (em termos nominais). O decreto publicado em dezembro também estabeleceu o valor diário do mínimo em R$ 58,10…",
+   "fonte_texto": "Valor Econômico",
+   "cat": "economia",
+   "hora": "2027-01-01T14:57-03:00",
+   "fontes": [
+    {
+     "nome": "Valor Econômico",
+     "link": "https://valor.globo.com/financas/noticia/2027/01/01/lcis-e-lcas-passam-a-pagar-ir-de-5-pontos-percentuais-a-partir-desta-sexta-feira.ghtml",
+     "paywall": true
+    },
+    {
+     "nome": "Estadão",
+     "link": "https://www.estadao.com.br/economia/negocios/petrobras-reducao-preco-querosene-de-aviacao/",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Jogador brasileiro morre na África do Sul após acidente em treino",
+   "trecho": "Morreu nesta sexta-feira (1º) o jogador brasileiro Arthur Sales, do Mamelodi Sundowns, da África do Sul, aos 24 anos. O atacante estava internado desde o último dia 19 de dezembro na Cidade do Cabo, após sofrer um choque de cabeça durante um treinamento e passar por uma cirurgia…",
+   "fonte_texto": "Agência Brasil",
+   "cat": "esportes",
+   "hora": "2027-01-01T14:37-03:00",
+   "fontes": [
+    {
+     "nome": "Agência Brasil",
+     "link": "https://agenciabrasil.ebc.com.br/esportes/noticia/2027-01/jogador-brasileiro-morre-na-africa-do-sul-apos-acidente-em-treino",
+     "paywall": false
+    },
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/mundo/noticia/2027/01/01/jogador-brasileiro-arthur-sales-do-mamelodi-sundonws-morre.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Papa Leão XIV alerta contra a 'adoração do poder' em missa de Ano Novo",
+   "trecho": "O Papa Leão 14 celebra uma missa para marcar o Dia Mundial da Paz na Basílica de São Pedro, no Vaticano. Remo Casilli / REUTERS O papa Leão XIV alertou contra a \"adoração do poder\" durante a missa de Ano Novo, nesta sexta-feira (1º), na Basílica de São Pedro, no Vaticano. Diante…",
+   "fonte_texto": "G1",
+   "cat": "economia",
+   "hora": "2027-01-01T13:28-03:00",
+   "fontes": [
+    {
+     "nome": "Valor Econômico",
+     "link": "https://valor.globo.com/mundo/noticia/2027/01/01/papa-alerta-para-culto-ao-poder-em-sermo-do-ano-novo.ghtml",
+     "paywall": true
+    },
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/mundo/noticia/2027/01/01/papa-leao-xiv-alerta-contra-a-adoracao-do-poder-em-missa-de-ano-novo.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Trump anuncia tarifa adicional de 10% sobre carros do Canadá",
+   "trecho": "Pouco antes da virada do ano, presidente dos EUA anuncia elevação de 25% par 35% nas tarifas sobre carros e componentes automotivos canadenses. Premiê do Canadá diz que nova tarifa é \"totalmente injustificada\".",
+   "fonte_texto": "DW Brasil",
+   "cat": "economia",
+   "hora": "2027-01-01T12:33-03:00",
+   "fontes": [
+    {
+     "nome": "Valor Econômico",
+     "link": "https://valor.globo.com/mundo/noticia/2027/01/01/trump-anuncia-tarifas-de-35-pontos-percentuais-sobre-automveis-do-canad.ghtml",
+     "paywall": true
+    },
+    {
+     "nome": "DW Brasil",
+     "link": "https://www.dw.com/pt-br/trump-anuncia-tarifa-adicional-de-10-sobre-carros-do-canadá/a-80331218?maca=bra-rss-br-all-1030-rdf",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Raúl Castro afirma que Cuba vencerá 'todos os obstáculos' em sua primeira mensagem após ataque dos EUA",
+   "trecho": "Raúl Castro em 1º de maio de 2025 em Havana, Cuba Norlys Perez / Reuters O ex-presidente cubano Raúl Castro instou seus compatriotas a se unir e superar \"todos os obstáculos\" em uma mensagem de Ano-Novo que marca suas primeiras declarações públicas desde o ataque aéreo americano…",
+   "fonte_texto": "G1",
+   "cat": "mundo",
+   "hora": "2027-01-01T10:11-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2027/01/venceremos-todos-os-obstaculos-diz-raul-castro-na-primeira-declaracao-desde-ataque-dos-eua.shtml",
+     "paywall": true
+    },
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/mundo/noticia/2027/01/01/raul-castro-afirma-que-cuba-vencera-todos-os-obstaculos-em-sua-primeira-mensagem-apos-ataque-dos-eua.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Ano de eleições decisivas pode ter profundo impacto na União Europeia",
+   "trecho": "Marine Le Pen repaginou o Reunião Nacional em busca de eleitores mais moderados Stephanie Lecocq/REUTERS A União Europeia (UE) se prepara para um ano de eleições decisivas, com a França no centro das atenções, que poderão mudar a configuração de poder político no bloco e…",
+   "fonte_texto": "G1",
+   "cat": "mundo",
+   "hora": "2027-01-01T09:05-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/mundo/noticia/2027/01/01/ano-de-eleicoes-decisivas-pode-ter-profundo-impacto-na-uniao-europeia.ghtml",
+     "paywall": false
+    },
+    {
+     "nome": "DW Brasil",
+     "link": "https://www.dw.com/pt-br/ano-de-eleições-decisivas-pode-ter-profundo-impacto-na-ue/a-80270547?maca=bra-rss-br-all-1030-rdf",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Ataques de Israel matam 15 pessoas em Gaza, entre elas duas crianças, dizem autoridades palestinas",
+   "trecho": "Funeral dos membros da família al-Khalili, mortos em ataques israelenses, segundo o Ministério da Saúde palestino, na cidade de Gaza Dawoud Abu Alkas / REUTERS Ataques de Israel mataram 15 pessoas na Faixa de Gaza nesta sexta-feira (1º), entre elas duas crianças, segundo…",
+   "fonte_texto": "G1",
+   "cat": "mundo",
+   "hora": "2027-01-01T07:30-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/mundo/noticia/2027/01/01/ataques-de-israel-matam-12-pessoas-em-gaza-entre-elas-duas-criancas-dizem-autoridades-palestinas.ghtml",
+     "paywall": false
+    },
+    {
+     "nome": "RFI Brasil",
+     "link": "https://www.rfi.fr/br/mundo/20270101-gaza-ataques-israelenses-matam-13-pessoas-incluindo-duas-crian%C3%A7as-no-primeiro-dia-do-ano",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Trump diz ter atingido 159 locais no Irã, que lança mísseis contra Israel e ataca embaixadas americanas",
+   "trecho": "Trump divulga mapa com 159 locais que teriam sido atingidos no Irã em 1º de janeiro de 2026. Divulgação/Donald Trump no Truth Social O presidente dos Estados Unidos, Donald Trump, divulgou neste sábado (2) um mapa com os locais atacados no Irã após a retomada da guerra. A imagem…",
+   "fonte_texto": "G1",
+   "cat": "mundo",
+   "hora": "2027-01-02T05:57-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/mundo/noticia/2027/01/02/trump-diz-ter-atingido-159-locais-ira-mapa.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Lula fixou dois critérios para indicar ministro do STF: Confiança pessoal e certeza de aprovação",
+   "trecho": "",
+   "fonte_texto": "Estadão",
+   "cat": "politica",
+   "hora": "2027-01-02T05:30-03:00",
+   "fontes": [
+    {
+     "nome": "Estadão",
+     "link": "https://www.estadao.com.br/politica/coluna-do-estadao/lula-fixou-dois-criterios-para-indicar-ministro-do-stf-confianca-pessoal-e-certeza-de-aprovacao/",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Lula terá mais espaço para governar e ala radical do bolsonarismo ficará isolada, diz Abranches",
+   "trecho": "",
+   "fonte_texto": "Estadão",
+   "cat": "politica",
+   "hora": "2027-01-02T05:30-03:00",
+   "fontes": [
+    {
+     "nome": "Estadão",
+     "link": "https://www.estadao.com.br/politica/lula-tera-mais-espaco-para-governar-e-ala-radical-do-bolsonarismo-ficara-isolada-diz-abranches/",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Preço dos imóveis perde para a inflação em SP em 2026, enquanto estoque cresce 36%",
+   "trecho": "",
+   "fonte_texto": "Estadão",
+   "cat": "economia",
+   "hora": "2027-01-02T05:30-03:00",
+   "fontes": [
+    {
+     "nome": "Estadão",
+     "link": "https://www.estadao.com.br/economia/negocios/preco-imoveis-inflacao-sp-estoque-cresce/",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Sem horário de verão de novo. Mas quem decide que horas são? Entenda no vídeo",
+   "trecho": "",
+   "fonte_texto": "Estadão",
+   "cat": "mundo",
+   "hora": "2027-01-02T05:30-03:00",
+   "fontes": [
+    {
+     "nome": "Estadão",
+     "link": "https://www.estadao.com.br/internacional/rodrigo-da-silva/sem-horario-de-verao-de-novo-mas-quem-decide-que-horas-sao-entenda-no-video/",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Foz do Iguaçu no Paranaense 2027: time-base, reforços, objetivo e agenda de jogos",
+   "trecho": "Operário-PR ergue a taça de campeão Paranaense de 2026 O Foz do Iguaçu chega à disputa do Campeonato Paranaense de 2027 depois de uma temporada de conquistas. Em 2026, a equipe cumpriu o maior objetivo ao permanecer na primeira divisão estadual e ainda garantiu o retorno à Série…",
+   "fonte_texto": "ge",
+   "cat": "esportes",
+   "hora": "2027-01-02T05:00-03:00",
+   "fontes": [
+    {
+     "nome": "ge",
+     "link": "https://ge.globo.com/pr/futebol/times/azuriz/noticia/2027/01/02/azuriz-no-paranaense-2027-time-base-reforcos-objetivo-e-agenda-de-jogos.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Da Copinha ao protagonismo na Série B: conheça Melk, novo reforço do Grêmio",
+   "trecho": "Grêmio anuncia contratação de Melk, promessa da base do Ceará Melquisedeque Costa de Oliveira, ou apenas Melk. Anunciado na última quarta-feira, o meia-atacante de 20 anos é o novo reforço do Grêmio, com contrato até 2030. Revelado na base do Ceará, foi um dos protagonistas na…",
+   "fonte_texto": "ge",
+   "cat": "esportes",
+   "hora": "2027-01-02T05:00-03:00",
+   "fontes": [
+    {
+     "nome": "ge",
+     "link": "https://ge.globo.com/rs/futebol/times/gremio/noticia/2027/01/02/da-copinha-ao-protagonismo-na-serie-b-conheca-melk-novo-reforco-do-gremio.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Futuro de Alan Patrick no Inter terá nova discussão depois de reapresentação; saiba mais",
+   "trecho": "De saída do Internacional, Rochet acerta com o Inter Miami e jogará ao lado de Messi O futuro de Alan Patrick no Inter voltará à pauta na retomada dos treinos no começo do novo ano. O empresário do meia, André Cury, projeta uma conversa com a nova direção colorada para discutir…",
+   "fonte_texto": "ge",
+   "cat": "esportes",
+   "hora": "2027-01-02T05:00-03:00",
+   "fontes": [
+    {
+     "nome": "ge",
+     "link": "https://ge.globo.com/rs/futebol/times/internacional/noticia/2027/01/02/futuro-de-alan-patrick-no-inter-tera-nova-discussao-depois-de-reapresentacao-saiba-mais.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Cidade etíope convive com conflitos entre moradores e babuínos",
+   "trecho": "A professora Alemnesh Mekuria, 40, diz que fugiu de seu bairro no sudoeste da Etiópia não por causa de confrontos ou da falta de segurança, mas porque todas as casas haviam sido \"devastadas por babuínos\". Leia mais (01/02/2027 - 05h00)",
+   "fonte_texto": "Folha",
+   "cat": "brasil",
+   "hora": "2027-01-02T05:00-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ambiente/2027/01/cidade-etiope-convive-com-conflitos-entre-moradores-e-babuinos.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Após recordes de calor, São Paulo deve ter temperatura abaixo de 30°C nos próximos dias",
+   "trecho": "Após dias seguidos de recorde de calor , o clima na cidade de São Paulo deve ter uma leve trégua no calorão, mas irá manter o padrão de tempo abafado, com variação de nebulosidade e previsão de chuva forte a partir da tarde neste sábado (2). A temperatura máxima deve se manter…",
+   "fonte_texto": "Folha",
+   "cat": "brasil",
+   "hora": "2027-01-02T05:00-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2027/01/apos-recordes-de-calor-sao-paulo-deve-ter-temperatura-abaixo-de-30c-nos-proximos-dias.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "EUA e Israel retomam bombardeios ao Irã, que reage e ataca vários países do Golfo",
+   "trecho": "Os Estados Unidos e Israel lançaram neste sábado (2) uma nova série de bombardeios de grande escala contra o Irã, que revidou com ataques a vários países da região e jurou \"colocar de joelhos\" seus inimigos. Os democratas, que a partir deste domingo assumirão o controle da…",
+   "fonte_texto": "RFI Brasil",
+   "cat": "mundo",
+   "hora": "2027-01-02T04:55-03:00",
+   "fontes": [
+    {
+     "nome": "RFI Brasil",
+     "link": "https://www.rfi.fr/br/mundo/20270102-eua-e-israel-retomam-bombardeios-ao-ir%C3%A3-que-reage-e-ataca-v%C3%A1rios-pa%C3%ADses-do-golfo",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Série escondida no Prime Video tem 12 episódios de puro suspense",
+   "trecho": "O começo de um novo ano é uma boa oportunidade para descobrir séries que merecem entrar na lista de quem gosta de suspense e histórias envolventes. Para quem procura uma produção de espionagem que consiga prender a atenção sem exigir uma maratona interminável, O Gerente da Noite…",
+   "fonte_texto": "A Tarde",
+   "cat": "bahia",
+   "hora": "2027-01-02T04:01-03:00",
+   "fontes": [
+    {
+     "nome": "A Tarde",
+     "link": "https://atarde.com.br/cineinsite/serie-escondida-no-prime-video-tem-12-episodios-de-puro-suspense-1414035",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "GWM Tank 300 vira flex sem perder a vocação de jipão; g1 testou na cidade e na trilha",
+   "trecho": "GWM Tank 300 Flex Carlos Cereijo/g1 Carros refletem os gostos e as preferências de seus proprietários, sobretudo nos segmentos de preços mais altos. Desfilar com um jipão pela cidade é dizer ao mundo, mesmo que de forma indireta, que o motorista gosta de aventura. O GWM Tank 300…",
+   "fonte_texto": "G1",
+   "cat": "economia",
+   "hora": "2027-01-02T04:00-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/carros/noticia/2027/01/02/gwm-tank-300-vira-flex-sem-perder-a-vocacao-de-jipao-g1-testou-na-cidade-e-na-trilha.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Serra Branca aposta em juventude no perfil de reforços para a temporada 2027",
+   "trecho": "Tiago Batizoco segue como técnico do Serra Branca em 2027 Após ser eliminado na semifinal nas últimas três edições do Campeonato Paraibano, o Serra Branca vai tentar chegar mais longe no Estadual de 2027. Para isso, o Carcará do Cariri vem apostando num perfil de contratações…",
+   "fonte_texto": "ge",
+   "cat": "esportes",
+   "hora": "2027-01-02T04:00-03:00",
+   "fontes": [
+    {
+     "nome": "ge",
+     "link": "https://ge.globo.com/pb/futebol/times/serra-branca/noticia/2027/01/02/serra-branca-aposta-em-juventude-no-perfil-de-reforcos-para-a-temporada-2027.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Zé Ricardo critica início antecipado do Pernambucano e coloca título como objetivo do Santa Cruz",
+   "trecho": "Assista à íntegra da entrevista do técnico Zé Ricardo, do Santa Cruz O técnico Zé Ricardo colocou a conquista do Campeonato Pernambucano entre os objetivos do Santa Cruz para a temporada 2027. O treinador destacou que o processo de reconstrução do clube não diminui a…",
+   "fonte_texto": "ge",
+   "cat": "esportes",
+   "hora": "2027-01-02T04:00-03:00",
+   "fontes": [
+    {
+     "nome": "ge",
+     "link": "https://ge.globo.com/pe/futebol/times/santa-cruz/noticia/2027/01/02/ze-ricardo-critica-inicio-antecipado-do-pernambucano-e-coloca-titulo-como-objetivo-do-santa-cruz.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Fluminense se reapresenta para a temporada 2027 sem reforços e com elenco ainda em aberto",
+   "trecho": "Jogadores do Fluminense fazem preparação virtual para 2027 O Fluminense inicia 2027 de vez neste sábado (02) quando os jogadores se reapresentam para iniciar os treinamentos presenciais da pré-temporada. O elenco que estará no CT Carlos Castilho tem poucas mudanças em relação ao…",
+   "fonte_texto": "ge",
+   "cat": "esportes",
+   "hora": "2027-01-02T04:00-03:00",
+   "fontes": [
+    {
+     "nome": "ge",
+     "link": "https://ge.globo.com/futebol/times/fluminense/noticia/2027/01/02/fluminense-se-reapresenta-para-a-temporada-2027-sem-reforcos-e-com-elenco-ainda-em-aberto.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Menos gastos e confiança na manutenção: Cruzeiro comemora 106 anos em nova era da SAF",
+   "trecho": "2026: Cruzeiro volta a superar 1 milhão de torcedores no Mineirão O Cruzeiro comemora 106 anos de existência neste sábado, 2 de janeiro de 2027. Data em que chega sem contratações para presentear o torcedor, mas com um cenário de projeto que baliza a confiança do clube na…",
+   "fonte_texto": "ge",
+   "cat": "esportes",
+   "hora": "2027-01-02T04:00-03:00",
+   "fontes": [
+    {
+     "nome": "ge",
+     "link": "https://ge.globo.com/futebol/times/cruzeiro/noticia/2027/01/02/menos-gastos-e-confianca-na-manutencao-cruzeiro-comemora-106-anos-em-nova-era-da-saf.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Veja como os clubes cearenses chegam para a Copinha 2027",
+   "trecho": "A Copa São Paulo de Futebol Júnior terá início no dia 2 de janeiro e vai contar com a participação de quatro clubes cearenses: Ceará, Fortaleza, Quixadá e Tirol. O ge traz aqui como cada equipe chega para a disputa da Copinha. Ceará Ceará Copinha Gabriel Silva/Ceará SC O Ceará…",
+   "fonte_texto": "ge",
+   "cat": "esportes",
+   "hora": "2027-01-02T04:00-03:00",
+   "fontes": [
+    {
+     "nome": "ge",
+     "link": "https://ge.globo.com/ce/futebol/noticia/2027/01/02/veja-como-os-clubes-cearenses-chegam-para-a-copinha-2027.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Solução para o ataque? Dupla retorna ao Atlético-MG e mira chance no Mineiro",
+   "trecho": "Contratações caras marcaram as últimas temporadas do Atlético Desde a saída de Hulk e Paulinho, o Atlético-MG procura soluções para o ataque. Em 2026, o setor foi um dos grandes problemas, sem conseguir encontrar um homem-gol. Para este ano, o clube iniciará o estadual com um…",
+   "fonte_texto": "ge",
+   "cat": "esportes",
+   "hora": "2027-01-02T04:00-03:00",
+   "fontes": [
+    {
+     "nome": "ge",
+     "link": "https://ge.globo.com/futebol/times/atletico-mg/noticia/2027/01/02/solucao-para-o-ataque-dupla-retorna-ao-atletico-mg-e-mira-chance-no-mineiro.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Sport x Decisão: onde assistir ao vivo, horário e escalações",
+   "trecho": "Sport e Decisão entram em campo às 16h30 deste sábado, na Ilha do Retiro, na estreia de ambas as equipes no Campeonato Pernambucano. O ge acompanha os lances da partida no Tempo Real. + Confira a tabela do Campeonato Pernambucano Ilha do Retiro Marlon Costa/AGIF O Sport começa o…",
+   "fonte_texto": "ge",
+   "cat": "esportes",
+   "hora": "2027-01-02T04:00-03:00",
+   "fontes": [
+    {
+     "nome": "ge",
+     "link": "https://ge.globo.com/pe/futebol/campeonato-pernambucano/noticia/2027/01/02/sport-x-decisao-onde-assistir-ao-vivo-horario-e-escalacoes.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Adriano Souza vê evolução do Treze, mas cobra melhora no ataque antes da Recopa",
+   "trecho": "Treze apresenta reforço para 2027 O Treze encerrou a sequência de amistosos de preparação para a temporada 2027. Na última quarta-feira (30), o Galo enfrentou o Palmeira-RN, no Estádio Presidente Vargas, e ficou no empate sem gols. Apesar do resultado, o técnico Adriano Souza…",
+   "fonte_texto": "ge",
+   "cat": "esportes",
+   "hora": "2027-01-02T04:00-03:00",
+   "fontes": [
+    {
+     "nome": "ge",
+     "link": "https://ge.globo.com/pb/futebol/times/treze/noticia/2027/01/02/adriano-souza-ve-evolucao-do-treze-mas-cobra-melhora-no-ataque-antes-da-recopa.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Anderson Jesus ganha espaço entre titulares do Náutico e projeta temporada de conquistas",
+   "trecho": "De volta pro ex? Jogadores voltam ao Náutico após passagens anteriores O zagueiro Anderson Jesus chega ao Náutico com a expectativa de protagonizar uma temporada de conquistas em 2027. O defensor treinou entre os titulares durante a preparação da equipe e deve iniciar o…",
+   "fonte_texto": "ge",
+   "cat": "esportes",
+   "hora": "2027-01-02T04:00-03:00",
+   "fontes": [
+    {
+     "nome": "ge",
+     "link": "https://ge.globo.com/pe/futebol/times/nautico/noticia/2027/01/02/anderson-jesus-ganha-espaco-entre-titulares-do-nautico-e-projeta-temporada-de-conquistas.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Elenco do Corinthians se reapresenta para pré-temporada com baixas e valores a receber",
+   "trecho": "Indefinições no ataque do time do Corinthians preocupa torcida O elenco do Corinthians se reapresenta na manhã deste sábado, no CT Joaquim Grava, para dar início à pré-temporada de 2027. + Siga o canal ge Corinthians no WhatsApp Em relação ao último ano, o grupo comandado pelo…",
+   "fonte_texto": "ge",
+   "cat": "esportes",
+   "hora": "2027-01-02T04:00-03:00",
+   "fontes": [
+    {
+     "nome": "ge",
+     "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2027/01/02/elenco-do-corinthians-se-reapresenta-para-pre-temporada-com-baixas-e-valores-a-receber.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Flamengo mira \"ano da escadinha\" em 2027 e terá chance de alcançar feito raro nos pontos corridos",
+   "trecho": "Rizek sobre o novo técnico do Flamengo: \"Nunca dirigiu um time deste tamanho\" O Flamengo começa 2027 com uma incógnita do que vai ser o trabalho do novo técnico uruguaio Joaquín Papa, mas ao mesmo tempo rodeado por oportunidades de grandes feitos. Clube brasileiro com mais…",
+   "fonte_texto": "ge",
+   "cat": "esportes",
+   "hora": "2027-01-02T04:00-03:00",
+   "fontes": [
+    {
+     "nome": "ge",
+     "link": "https://ge.globo.com/futebol/times/flamengo/noticia/2027/01/02/flamengo-mira-ano-da-escadinha-em-2027-e-tera-chance-de-alcancar-feito-raro-nos-pontos-corridos.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Sem contrato, Lucas analisa renovação com o São Paulo e fica fora de início da pré-temporada",
+   "trecho": "São Paulo inicia 2027 com pendências às vésperas da reapresentação do elenco Lucas não estará na reapresentação do São Paulo neste sábado, no CT da Barra Funda. O contrato do atacante com o clube terminou na última quinta-feira. As negociações pela renovação ainda estão…",
+   "fonte_texto": "ge",
+   "cat": "esportes",
+   "hora": "2027-01-02T04:00-03:00",
+   "fontes": [
+    {
+     "nome": "ge",
+     "link": "https://ge.globo.com/futebol/times/sao-paulo/noticia/2027/01/02/sem-contrato-lucas-analisa-renovacao-com-o-sao-paulo-e-fica-fora-de-inicio-da-pre-temporada.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Carlos Vinícius e Mosquera se apresentam ao Vasco para iniciar pré-temporada",
+   "trecho": "Vasco divulga os jogadores relacionados para a Copinha; veja os nomes Carlos Vinícius e Mosquera chegam ao Rio neste sábado para se apresentarem ao Vasco. Os dois primeiros reforços da temporada voltarão das férias para o Rio de Janeiro e são aguardados no CT Moacyr Barbosa na…",
+   "fonte_texto": "ge",
+   "cat": "esportes",
+   "hora": "2027-01-02T04:00-03:00",
+   "fontes": [
+    {
+     "nome": "ge",
+     "link": "https://ge.globo.com/futebol/times/vasco/noticia/2027/01/02/carlos-vinicius-e-mosquera-se-apresentam-ao-vasco-para-iniciar-pre-temporada.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Sem concessões: entenda como rigidez norteia negociações com elenco do Botafogo para 2027",
+   "trecho": "Rodrigo Caetano prega união no Botafogo e cita desejo de acesso com clube estruturado O Botafogo segue se movimentando nos primeiros dias de 2027 para arrumar a casa de olho na Série B do Brasileirão. Internamente, comandado pelo novo CEO do futebol Rodrigo Caetano, o clube…",
+   "fonte_texto": "ge",
+   "cat": "esportes",
+   "hora": "2027-01-02T04:00-03:00",
+   "fontes": [
+    {
+     "nome": "ge",
+     "link": "https://ge.globo.com/futebol/times/botafogo/noticia/2027/01/02/sem-concessoes-entenda-como-rigidez-norteia-negociacoes-com-elenco-do-botafogo-para-2027.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Não é só Veiga: Palmeiras tem mais três jogadores que voltam de empréstimo para 2027",
+   "trecho": "Palmeiras anuncia o retorno de Raphael Veiga: \"O mesmo, mas melhor\" Além de Raphael Veiga, outros jogadores que estavam emprestados pelo Palmeiras tiveram seus vínculos com os respectivos clubes encerrados na virada do ano. Nomes como Gilberto, Luighi e Rômulo retornam à…",
+   "fonte_texto": "ge",
+   "cat": "esportes",
+   "hora": "2027-01-02T04:00-03:00",
+   "fontes": [
+    {
+     "nome": "ge",
+     "link": "https://ge.globo.com/futebol/times/palmeiras/noticia/2027/01/02/nao-e-so-veiga-palmeiras-tem-mais-tres-jogadores-que-voltam-de-emprestimo-para-2027.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Menopausa induzida: quando tratamentos fazem os ovários desligarem",
+   "trecho": "A menopausa costuma ser associada ao envelhecimento, mas nem sempre chega por causa do tempo. Cirurgias e tratamentos médicos podem interromper o funcionamento dos ovários antes da hora, provocando uma queda acentuada na produção de hormônios sexuais, especialmente o estrogênio…",
+   "fonte_texto": "Folha",
+   "cat": "brasil",
+   "hora": "2027-01-02T04:00-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/equilibrioesaude/2027/01/menopausa-induzida-quando-tratamentos-fazem-os-ovarios-desligarem.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Série 'Ayô', da Globoplay, tem vocação de namoro, mas duração de ficada",
+   "trecho": "Houve um momento, durante a década de 2010, em que a televisão americana parecia ter um interesse particular por gente que não sabia muito bem o que fazer da própria vida. Melhor ainda se essas pessoas fossem responsáveis por escrever e protagonizar suas próprias séries . Foi…",
+   "fonte_texto": "Folha",
+   "cat": "brasil",
+   "hora": "2027-01-02T04:00-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ilustrada/2027/01/serie-ayo-da-globoplay-tem-vocacao-de-namoro-mas-duracao-de-ficada.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Pets ajudam a quebrar o gelo e aproximar as pessoas",
+   "trecho": "Quem passeia com cachorro na rua sabe que não é incomum alguém se aproximar para fazer um elogio ao pet ou perguntar o nome dele. Essa habilidade que os animais têm de quebrar o gelo e aproximar as pessoas também é comprovada por estudos científicos. Leia mais (01/02/2027…",
+   "fonte_texto": "Folha",
+   "cat": "brasil",
+   "hora": "2027-01-02T04:00-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/equilibrio/2027/01/pets-ajudam-a-quebrar-o-gelo-e-aproximar-as-pessoas.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "O que esperar do mundo miss em 2027? Confira 7 tendências do setor",
+   "trecho": "Após um 2026 de feitos inéditos -a primeira mãe Miss Universo , o retorno dos grandes concursos à TV aberta brasileira e candidatas que, até pouco tempo, nem podiam pisar no palco-, 2027 se desenha como um ano de teste no reino das faixas e coroas. Leia mais (01/02/2027 - 04h00)",
+   "fonte_texto": "Folha",
+   "cat": "brasil",
+   "hora": "2027-01-02T04:00-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/colunistas/de-faixa-a-coroa/2027/01/o-que-esperar-do-mundo-miss-em-2027-confira-7-tendencias-do-setor.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "EUA acusam Irã de preparar ataques contra autoridades do governo Trump; Teerã nega",
+   "trecho": "O presidente dos EUA, Donald Trump, discursa em um evento para sancionar a Lei Major Richard Star de Assistência aos Veteranos Americanos em Mar-a-Lago, Palm Beach, Flórida, EUA, em 28 de dezembro de 2026 REUTERS/Eric Lee O diretor de Inteligência Nacional dos Estados Unidos…",
+   "fonte_texto": "G1",
+   "cat": "mundo",
+   "hora": "2027-01-02T03:35-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/mundo/noticia/2027/01/02/eua-acusam-ira-de-preparar-ataques-contra-autoridades-do-governo-trump.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Agência nuclear da ONU busca informações após ataque a instalação no Irã",
+   "trecho": "EUA usam 'mãe de todas as bombas' contra o Irã A Agência Internacional de Energia Atômica (AIEA), órgão de vigilância nuclear da ONU, afirmou neste sábado (2) que está buscando informações das autoridades iranianas sobre a segurança nuclear local, e ainda não recebeu resposta. A…",
+   "fonte_texto": "G1",
+   "cat": "mundo",
+   "hora": "2027-01-02T03:23-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/mundo/noticia/2027/01/02/agencia-nuclear-da-onu-monitora-situacao-apos-ataque-a-instalacao-no-ira.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Grêmio Prudente x Rio Branco-ES - Copa São Paulo de Futebol Júnior 2027 - globoesporte.com",
+   "trecho": "Copa São Paulo de Futebol Júnior 2027 no globoesporte.com - acompanhe tudo sobre Grêmio Prudente x Rio Branco-ES: escalação, informações sobre o jogo, fotos e muito mais",
+   "fonte_texto": "ge",
+   "cat": "esportes",
+   "hora": "2027-01-02T03:03-03:00",
+   "fontes": [
+    {
+     "nome": "ge",
+     "link": "https://ge.globo.com/es/futebol/copa-sp-de-futebol-junior/jogo/03-01-2027/uniao-sao-joao-porto-vitoria-copinha.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "EUA restringem acesso da China a chips de IA após escândalo na Nvidia",
+   "trecho": "O presidente dos Estados Unidos, Donald Trump, permitiu que uma ampla legislação endurecendo as restrições ao acesso chinês à tecnologia avançada de chips norte-americana se tornasse lei neste sábado sem sua assinatura, arriscando renovar as tensões comerciais entre as duas…",
+   "fonte_texto": "Valor Econômico",
+   "cat": "economia",
+   "hora": "2027-01-02T02:55-03:00",
+   "fontes": [
+    {
+     "nome": "Valor Econômico",
+     "link": "https://valor.globo.com/mundo/noticia/2027/01/02/eua-restringem-acesso-da-china-a-chips-de-ia-aps-escndalo-na-nvidia.ghtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Aeroporto de Dubai, um dos mais movimentados do mundo, cancela voos após ataques dos EUA e Israel ao Irã",
+   "trecho": "Aviões da Emirates estacionados no Aeroporto Internacional de Dubai, nos Emirados Árabes Unidos, após dois drones atingirem o local, no dia 11 de março de 2026 Reuters O Aeroporto Internacional de Dubai informou neste sábado (2) que alguns voos foram atrasados ​​ou cancelados…",
+   "fonte_texto": "G1",
+   "cat": "mundo",
+   "hora": "2027-01-02T02:50-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/mundo/noticia/2027/01/02/aeroporto-de-dubai-um-dos-mais-movimentados-do-mundo-cancela-voos-apos-ataques-dos-eua-e-israel-ao-ira.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Em entrevista, Trump diz que quer vitória sobre o Irã, não um acordo: ‘Dei todas as oportunidades’",
+   "trecho": "",
+   "fonte_texto": "Estadão",
+   "cat": "mundo",
+   "hora": "2027-01-02T02:49-03:00",
+   "fontes": [
+    {
+     "nome": "Estadão",
+     "link": "https://www.estadao.com.br/internacional/entrevista-trump-ira-npr/",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Netflix esconde minissérie criminal com 6 episódios para maratonar",
+   "trecho": "A Netflix tem produções que acabam passando despercebidas mesmo quando apresentam histórias capazes de prender a atenção do público. Entre elas está Clark, minissérie sueca que revisita a trajetória de um dos criminosos mais conhecidos do país e transforma acontecimentos reais…",
+   "fonte_texto": "A Tarde",
+   "cat": "bahia",
+   "hora": "2027-01-02T02:13-03:00",
+   "fontes": [
+    {
+     "nome": "A Tarde",
+     "link": "https://atarde.com.br/cineinsite/netflix-esconde-minisserie-criminal-com-6-episodios-para-maratonar-1414029",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Cristiano Ronaldo, Alisson e mais: veja nomes que estão nos últimos seis meses de contrato",
+   "trecho": "Cristiano Ronaldo tem missão milésimo gol \"atrapalhada\" por companheiro A chegada de 2027 marca o início de um período decisivo para alguns dos principais nomes do futebol mundial. Cristiano Ronaldo, Alisson e Kevin De Bruyne estão entre os jogadores que entrarão nos últimos…",
+   "fonte_texto": "ge",
+   "cat": "esportes",
+   "hora": "2027-01-02T02:00-03:00",
+   "fontes": [
+    {
+     "nome": "ge",
+     "link": "https://ge.globo.com/futebol/futebol-internacional/noticia/2027/01/02/cristiano-ronaldo-alisson-e-mais-veja-nomes-que-estao-nos-ultimos-seis-meses-de-contrato.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Previsão do tempo hoje para Várzea da Roça (BA): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+   "trecho": "Previsão do tempo hoje em Várzea da Roça g1 A previsão do tempo para este sábado (2) para Várzea da Roça (BA) é de sol com muitas nuvens durante o dia e períodos de céu nublado. Noite com muitas nuvens. As máximas são de 34°C e as mínimas de 22°C. Clique aqui para ver a previsão…",
+   "fonte_texto": "G1 Bahia",
+   "cat": "bahia",
+   "hora": "2027-01-02T01:39-03:00",
+   "fontes": [
+    {
+     "nome": "G1 Bahia",
+     "link": "https://g1.globo.com/ba/bahia/previsao-do-tempo/noticia/2027/01/02/previsao-do-tempo-hoje-para-urandi-ba-muitas-nuvens-o-dia-todo-com-aberturas-de-sol.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "LeBron bate o próprio recorde como jogador mais velho a fazer um triplo-duplo",
+   "trecho": "Gui Santos receberá mais que LeBron James nesta temporada da NBA No primeiro jogo depois de completar 42 anos, LeBron James estabeleceu mais uma marca na história da NBA. Desta vez, porém, ele superou um recorde que já lhe pertencia. Nesta sexta-feira (1) contra o Milwaukee…",
+   "fonte_texto": "ge",
+   "cat": "esportes",
+   "hora": "2027-01-02T01:26-03:00",
+   "fontes": [
+    {
+     "nome": "ge",
+     "link": "https://ge.globo.com/basquete/nba/noticia/2027/01/02/lebron-bate-o-proprio-recorde-como-jogador-mais-velho-a-fazer-um-triplo-duplo.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Líder do ranking pede explicações sobre crise financeira da WTA: \"Queremos saber\"",
+   "trecho": "\"Mais do que racionalizar, tenho que sentir\", diz Bia Haddad Maia sobre retorno Desde setembro de 2026, quando a imprensa britânica trouxe a informação de que a WTA projetava encerrar a temporada com prejuízo financeiro, o assunto é recorrente nos bastidores da modalidade. Em…",
+   "fonte_texto": "ge",
+   "cat": "esportes",
+   "hora": "2027-01-02T01:12-03:00",
+   "fontes": [
+    {
+     "nome": "ge",
+     "link": "https://ge.globo.com/tenis/noticia/2027/01/02/lider-do-ranking-pede-explicacoes-sobre-crise-financeira-da-wta-queremos-saber.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Avião pousa de nariz nos EUA após falha no trem de pouso; 5 pessoas ficaram feridas",
+   "trecho": "Voo da JetBlue apresentou problemas com o trem de pouso nos EUA Joshua Davie/HONS via AP Um avião da JetBlue com 141 pessoas a bordo deslizou de nariz pela pista de um aeroporto na Flórida na sexta-feira (1º), depois que o trem de pouso dianteiro não foi acionado, disseram as…",
+   "fonte_texto": "G1",
+   "cat": "mundo",
+   "hora": "2027-01-02T01:00-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/mundo/noticia/2027/01/02/aviao-pousa-de-nariz-nos-eua-apos-falha-no-trem-de-pouso-5-pessoas-ficaram-feridas.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "O que é a 'Montanha da Picareta', instalação nuclear iraniana que Trump ameaça atacar",
+   "trecho": "O presidente dos Estados Unidos , Donald Trump , disse em entrevista ao canal Fox News nesta sexta-feira (1º) que os ataques americanos ao Irã devem continuar e que entre os alvos sob sua consideração está uma instalação nuclear subterrânea relativamente nova que as forças…",
+   "fonte_texto": "Folha",
+   "cat": "brasil",
+   "hora": "2027-01-02T00:40-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2027/01/o-que-e-a-montanha-da-picareta-instalacao-nuclear-iraniana-que-trump-ameaca-atacar.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Copinha 2027 começa neste sábado com quatro jogos; veja tudo sobre o torneio",
+   "trecho": "Taça da Copinha 2027 vai para estratosfera em campanha da FPF A 57ª edição da Copa São Paulo de Futebol Júnior, o maior torneio de categorias de base do Brasil, começa neste sábado com quatro jogos. As partidas são válidas pelos grupos 3 e 9, com destaque para Grêmio e…",
+   "fonte_texto": "ge",
+   "cat": "esportes",
+   "hora": "2027-01-02T00:01-03:00",
+   "fontes": [
+    {
+     "nome": "ge",
+     "link": "https://ge.globo.com/sp/ribeirao-preto-e-regiao/futebol/copa-sp-de-futebol-junior/noticia/2027/01/02/copinha-2027-comeca-neste-sabado-com-quatro-jogos-veja-tudo-sobre-o-torneio.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Governo paga R$ 46,1 bilhões em emendas parlamentares em 2026; valor nominal é recorde",
+   "trecho": "Torres do Prédio do Congresso Nacional, na Esplanada dos Ministérios, no dia 13 de julho de 2026 Rafa Neddermeyer/Agência Brasil O ano de 2026 bateu recorde de emendas parlamentares pagas pelo governo federal. Ao todo, foram R$ 46,12 bilhões, entre emendas do Orçamento do ano…",
+   "fonte_texto": "G1",
+   "cat": "politica",
+   "hora": "2027-01-02T00:00-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/politica/noticia/2027/01/02/governo-paga-r-461-bilhoes-em-emendas-parlamentares-em-2026-valor-e-recorde.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Posse de Lula: China e Rússia enviam representantes de nível mais alto que o dos designados pelos EUA",
+   "trecho": "O governo chinês vai enviar para a posse do presidente Luiz Inácio Lula da Silva (PT), marcada para a próxima terça-feira (5), um representante no nível de vice-chefe de governo. O nome ainda não foi divulgado. Maior comprador e maior fornecedor do Brasil, a China deve ganhar…",
+   "fonte_texto": "G1",
+   "cat": "politica",
+   "hora": "2027-01-02T00:00-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/politica/noticia/2027/01/02/china-e-russia-enviam-representantes-de-nivel-mais-alto-que-os-eua-para-a-posse-de-lula.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Abono salarial PIS/Pasep 2027: veja calendário, quem tem direito e as regras para receber",
+   "trecho": "Antigo PIS/Pasep: novo lote de dinheiro esquecido começa a ser pago nesta sexta (25) Quem trabalhou com carteira assinada em 2025 pode ter direito a receber o abono salarial em 2027. Os pagamentos começam em 15 de fevereiro e seguem até 16 agosto, conforme calendário divulgado…",
+   "fonte_texto": "G1",
+   "cat": "economia",
+   "hora": "2027-01-02T00:00-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2027/01/02/abono-salarial-pispasep-2027-calendario-de-pagamentos.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Ataque ao Irã teve como alvo líder supremo Mojtaba Khamenei, diz Trump",
+   "trecho": "O ataque à cidade iraniana de Mashhad nesta sexta-feira (1º), como parte da ofensiva conjunta de Estados Unidos e Israel , teve como alvo o líder supremo do Irã, Mojtaba Khamenei , de acordo com declaração do presidente Donald Trump ao jornal The New York Times. Leia mais…",
+   "fonte_texto": "Folha",
+   "cat": "brasil",
+   "hora": "2027-01-01T23:42-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2027/01/ataque-ao-ira-teve-como-alvo-lider-supremo-mojtaba-khamenei-diz-jornal.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Anthony Davis é apresentado pelos Warriors e revela quando fará estreia pela equipe",
+   "trecho": "Veja o drible espetacular de Gui Santos na vitória dos Warriors contra o Nuggets O Golden State Warriors apresentou oficialmente Anthony Davis nesta sexta-feira (1º), em San Francisco, nos Estados Unidos. Contratado em uma negociação com o Washington Wizards, o pivô de 33 anos…",
+   "fonte_texto": "ge",
+   "cat": "esportes",
+   "hora": "2027-01-01T23:40-03:00",
+   "fontes": [
+    {
+     "nome": "ge",
+     "link": "https://ge.globo.com/basquete/nba/noticia/2027/01/01/anthony-davis-e-apresentado-pelo-warriors-e-revela-quando-fara-estreia-pela-equipe.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "China deve evitar grandes brigas em 2027 para proteger congresso de Xi",
+   "trecho": "Na semana passada, escrevi que o premiê Li Qiang seria o nome central das minhas duas colunas de previsões para 2027. Mantenho o que disse sobre a economia e a disputa dentro do partido, mas esta segunda parte trata de geopolítica, e a política externa chinesa tem um dono só: Xi…",
+   "fonte_texto": "Folha",
+   "cat": "brasil",
+   "hora": "2027-01-01T23:00-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/igor-patrick/2027/01/china-deve-evitar-grandes-brigas-em-2027-para-proteger-congresso-de-xi.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Chineses vivem entre choques culturais e conflitos trabalhistas na Bahia",
+   "trecho": "Foi um dia agitado. Na tarde de 11 de dezembro, operários chineses das obras da montadora BYD, em Camaçari, se rebelaram. Três deles escalaram um telhado para protestar contra atrasos salariais e jornadas exaustivas. Outros gritavam palavras de ordem junto aos sindicalistas…",
+   "fonte_texto": "Folha",
+   "cat": "brasil",
+   "hora": "2027-01-01T23:00-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/negocios/2027/01/chineses-vivem-entre-choques-culturais-e-conflitos-trabalhistas-na-bahia.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Bukelização da América Latina se consolida, mas réplicas expõem limites de modelo de El Salvador",
+   "trecho": "\"Operação Cérbero: O crime não terá escapatória.\" Em uma tipografia típica de filmes de super-heróis, a frase abre o vídeo que apresenta a transferência de 1.500 presos a um recém-inaugurado presídio. Leia mais (01/01/2027 - 23h00)",
+   "fonte_texto": "Folha",
+   "cat": "brasil",
+   "hora": "2027-01-01T23:00-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2027/01/bukelizacao-da-america-latina-se-consolida-mas-replicas-expoem-limites-de-modelo-de-el-salvador.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Governadores eleitos e reeleitos terão que enfrentar desafios nas finanças e na relação com Lula",
+   "trecho": "Os 27 governadores eleitos em 2026 tomam posse na próxima quarta-feira (6) em um cenário de restrições fiscais e desafios na relação com o governo federal, sob comando do presidente Lula ( PT ). Leia mais (01/01/2027 - 23h00)",
+   "fonte_texto": "Folha",
+   "cat": "brasil",
+   "hora": "2027-01-01T23:00-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2027/01/governadores-eleitos-e-reeleitos-terao-que-enfrentar-desafios-nas-financas-e-na-relacao-com-lula.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Dois em cada três motoristas e entregadores de aplicativo dizem não ter reserva financeira, aponta pesquisa",
+   "trecho": "Dois em cada três motoristas e entregadores de aplicativo (66,4%) dizem não ter dinheiro guardado para pagar as contas se precisarem parar de trabalhar, segundo levantamento da GigU, plataforma voltada a esses profissionais, em parceria com a Jangada Consultoria de Comunicação…",
+   "fonte_texto": "Folha",
+   "cat": "brasil",
+   "hora": "2027-01-01T23:00-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/monicabergamo/2027/01/dois-em-cada-tres-motoristas-e-entregadores-de-aplicativo-dizem-nao-ter-reserva-financeira-aponta-pesquisa.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Economistas propõem rever reservas internacionais e dizem que câmbio virou 'bet de luxo'",
+   "trecho": "Um estudo liderado pelo economista José Roberto Afonso propõe rever alguns dogmas do mercado de câmbio , como o patamar atual de reservas brasileiras em moeda estrangeira e a regulação de fluxos de capitais e derivativos, contratos negociados na Bolsa que ele classifica como uma…",
+   "fonte_texto": "Folha",
+   "cat": "brasil",
+   "hora": "2027-01-01T23:00-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2027/01/economistas-propoem-rever-reservas-internacionais-e-dizem-que-cambio-virou-bet-de-luxo.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Colunistas do C-Level recomendam cautela e adaptação na preparação para 2027",
+   "trecho": "Economia mais fraca , juros altos, a entrada em vigor da reforma tributária , a adaptação à escala 5x2 e o avanço da inteligência artificial formam o cenário que empreendedores e profissionais irão enfrentar em 2027. Leia mais (01/01/2027 - 23h00)",
+   "fonte_texto": "Folha",
+   "cat": "brasil",
+   "hora": "2027-01-01T23:00-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/negocios/2027/01/colunistas-do-c-level-recomendam-cautela-e-adaptacao-na-preparacao-para-2027.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "A genialidade do calendário",
+   "trecho": "Você já imaginou como seria a nossa vida se não existisse o Ano-Novo ? Se os dias simplesmente se sucedessem, sem que houvesse um momento em que pudéssemos dizer que um ciclo terminou e outro começou ? Entre 31 de dezembro e 1º de janeiro passam-se apenas 24 horas. Mas quantos…",
+   "fonte_texto": "Folha",
+   "cat": "brasil",
+   "hora": "2027-01-01T23:00-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/sergio-zimerman/2027/01/a-genialidade-do-calendario.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Ricardo Couto chega a fim de governo no RJ após conciliar funções no Executivo e no Judiciário",
+   "trecho": "No último dia 14, o presidente do Tribunal de Justiça do Rio de Janeiro , Ricardo Couto , deixou seu gabinete no centro da cidade e se deslocou por 5 km até o Palácio Guanabara. Na sede do Executivo fluminense, em Laranjeiras, deu posse, como governador interino, a duas novas…",
+   "fonte_texto": "Folha",
+   "cat": "brasil",
+   "hora": "2027-01-01T23:00-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2027/01/ricardo-couto-chega-a-fim-de-governo-no-rj-apos-conciliar-funcoes-no-executivo-e-no-judiciario.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Menos promessas e mais boas medidas contra o pessimismo",
+   "trecho": "A equipe econômica do Lula 4, que assume o leme após a posse de terça-feira (5), terá adversidades de proporções titânicas. Leia mais (01/01/2027 - 23h00)",
+   "fonte_texto": "Folha",
+   "cat": "brasil",
+   "hora": "2027-01-01T23:00-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/adriana-fernandes/2027/01/menos-promessas-e-mais-boas-medidas-contra-o-pessimismo.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Saneamento tem R$ 57,6 bi em projetos à espera de leilão, e setor aponta juro alto como entrave",
+   "trecho": "O setor de saneamento terá pela frente R$ 57,6 bilhões em investimentos de 22 projetos de concessões e PPPs (parcerias público-privadas) que ainda não foram leiloados , de acordo com levantamento da Abcon (Associação Brasileira das Empresas de Saneamento). Os novos aportes são…",
+   "fonte_texto": "Folha",
+   "cat": "brasil",
+   "hora": "2027-01-01T23:00-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/infraestrutura/2027/01/saneamento-tem-r-576-bi-em-projetos-a-espera-de-leilao-e-setor-aponta-juro-alto-como-entrave.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Manifestante joga tinta sobre 'A Noite Estrelada', de Van Gogh, no MoMA; veja",
+   "trecho": "Um manifestante lançou tinta vermelha sobre \"A Noite Estrelada\", de Vincent van Gogh , no Museu de Arte Moderna, o MoMA, na tarde de sexta-feira, em protesto contra o apoio militar dos Estados Unidos a Israel. Leia mais (01/01/2027 - 22h57)",
+   "fonte_texto": "Folha",
+   "cat": "brasil",
+   "hora": "2027-01-01T22:57-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ilustrada/2027/01/manifestante-joga-tinta-vermelha-sobre-a-noite-estrelada-de-van-gogh-no-moma-veja.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Fast anuncia argentino Leonardo Rolón, ex-Vélez e companheiro de Ángel Correa na seleção sub-20",
+   "trecho": "O Fast anunciou nesta sexta (1º) a contratação do atacante argentino Leonardo Rolón para a temporada 2027. Aos 31 anos, o jogador chega ao Tricolor de Aço com experiência internacional, formação no Vélez Sarsfield e passagem pela seleção argentina sub-20, pela qual conquistou o…",
+   "fonte_texto": "ge",
+   "cat": "esportes",
+   "hora": "2027-01-01T22:54-03:00",
+   "fontes": [
+    {
+     "nome": "ge",
+     "link": "https://ge.globo.com/am/futebol/times/fast/noticia/2027/01/01/fast-anuncia-argentino-leonardo-rolon-ex-velez-e-companheiro-de-angel-correa-na-selecao-sub-20.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Anderson Cooper, da CNN, encontra refúgio em casa no sul da Bahia",
+   "trecho": "O apresentador da CNN Anderson Cooper encontrou em Trancoso, no sul da Bahia, um refúgio da rotina de viagens e do noticiário internacional. Dono de uma propriedade no Quadrado, centro histórico da vila, o jornalista construiu uma casa inspirada na arquitetura e nos materiais da…",
+   "fonte_texto": "Folha",
+   "cat": "brasil",
+   "hora": "2027-01-01T22:47-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/voceviu/2027/01/anderson-cooper-da-cnn-encontra-refugio-em-casa-no-sul-da-bahia.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Marvel arrecada cerca de US$ 4,4 bilhões em 2026 e faz 12% da bilheteria global",
+   "trecho": "O Universo Cinematográfico Marvel arrecadou cerca de US$ 4,4 bilhões em 2026, o equivalente a mais de 12% da bilheteria mundial, estimada em US$ 35,4 bilhões. O resultado supera a receita global de estúdios como Warner Bros. e Paramount somadas. Leia mais (01/01/2027 - 22h36)",
+   "fonte_texto": "Folha",
+   "cat": "brasil",
+   "hora": "2027-01-01T22:36-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ilustrada/2027/01/marvel-arrecada-cerca-de-us-44-bilhoes-em-2026-e-faz-12-da-bilheteria-global.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Líder democrata promete mobilizar Senado para barrar guerra com o Irã",
+   "trecho": "O líder dos democratas no Senado americano, Chuck Schumer, condenou nesta sexta-feira (1º) a retomada dos bombardeios contra o Irã e afirmou que o partido usará a maioria que terá na Casa a partir deste domingo (3) para tentar conter as ações militares do presidente Donald Trump…",
+   "fonte_texto": "Folha",
+   "cat": "brasil",
+   "hora": "2027-01-01T22:34-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2027/01/lider-democrata-promete-mobilizar-senado-para-barrar-guerra-com-o-ira.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Alta da inadimplência prenuncia um 2027 mais difícil",
+   "trecho": "Os dados do Banco Central relativos ao crédito de novembro mostram a inadimplência no maior nível desde o início de série histórica, em 2011. Os atrasos acima de 90 dias chegaram a 5,2% dos empréstimos e financiamentos totais , e a 6,3% dos concedidos a famílias. Em 2025, esses…",
+   "fonte_texto": "Folha",
+   "cat": "brasil",
+   "hora": "2027-01-01T22:00-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/opiniao/2027/01/alta-da-inadimplencia-prenuncia-um-2027-mais-dificil.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Amazônia entre a seca e o fogo",
+   "trecho": "Neste fim de ano, o Brasil arde com altas temperaturas impulsionadas pelo El Niño , e a amazônia volta a padecer de seus efeitos, que se somam aos do aquecimento global. Na última ocorrência do fenômeno, entre 2023 e 2024, a região sofreu estiagens históricas. Leia mais…",
+   "fonte_texto": "Folha",
+   "cat": "brasil",
+   "hora": "2027-01-01T22:00-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/opiniao/2027/01/amazonia-entre-a-seca-e-o-fogo.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Projeto irá investigar trajetórias da população negra na educação e no trabalho",
+   "trecho": "A Fundação Carlos Chagas, o Geledés ? Instituto da Mulher Negra e a Fundação Tide Setubal lançaram um projeto de pesquisa para investigar as trajetórias da população negra na educação e no mercado de trabalho . A iniciativa pretende identificar como as experiências dessas…",
+   "fonte_texto": "Folha",
+   "cat": "brasil",
+   "hora": "2027-01-01T22:00-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/monicabergamo/2027/01/projeto-ira-investigar-trajetorias-da-populacao-negra-na-educacao-e-no-trabalho.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "A economia deve melhorar em 2027? NÃO",
+   "trecho": "O título deste artigo, \"Muito cedo ficou tarde demais\", foi inspirado em uma frase do livro \"O Amante\", de Marguerite Duras, em que a escritora mostra que escolhas feitas ainda muito jovem podem produzir marcas duradouras. Aplicada ao Brasil de hoje, a ideia é que nossas…",
+   "fonte_texto": "Folha",
+   "cat": "brasil",
+   "hora": "2027-01-01T22:00-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/opiniao/2027/01/a-economia-deve-melhorar-em-2027-sim.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Sem reformas estruturais, estamos caminhando para a recessão, a inflação ou ambas",
+   "trecho": "",
+   "fonte_texto": "Estadão",
+   "cat": "economia",
+   "hora": "2027-01-01T22:00-03:00",
+   "fontes": [
+    {
+     "nome": "Estadão",
+     "link": "https://www.estadao.com.br/economia/jose-marcio-camargo/sem-reformas-estruturais-estamos-caminhando-para-a-recessao-a-inflacao-ou-ambas/",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Ex-árbitro assistente FIFA comanda pré-temporada da arbitragem acreana; veja programação",
+   "trecho": "A arbitragem acreana vai passar por um treinamento de pré-temporada, neste sábado (2) e domingo (3), na Faculdade Unama, no Via Verde Shopping, e no Estádio Tonicão, ambos em Rio Branco. A capacitação será comandada pelo ex-árbitro assistente da FIFA e membro da Comissão de…",
+   "fonte_texto": "ge",
+   "cat": "esportes",
+   "hora": "2027-01-01T21:54-03:00",
+   "fontes": [
+    {
+     "nome": "ge",
+     "link": "https://ge.globo.com/ac/noticia/2027/01/01/ex-arbitro-assistente-fifa-comanda-pre-temporada-da-arbitragem-acreana-veja-programacao.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Israel fecha espaço aéreo após ataques ao Irã e suspende voos no país",
+   "trecho": "O governo de Israel anunciou, na noite desta sexta-feira (1º), o fechamento do espaço aéreo e a suspensão de voos comerciais em todo o país, em meio a ataques realizados contra cidades do Irã em conjunto com os Estados Unidos. Leia mais (01/01/2027 - 21h47)",
+   "fonte_texto": "Folha",
+   "cat": "brasil",
+   "hora": "2027-01-01T21:47-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2027/01/israel-fecha-espaco-aereo-apos-ataques-ao-ira-e-suspende-voos-no-pais.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Janones sai em defesa de Lula: ‘Ninguém deve nada a ninguém’",
+   "trecho": "",
+   "fonte_texto": "Estadão",
+   "cat": "politica",
+   "hora": "2027-01-01T21:45-03:00",
+   "fontes": [
+    {
+     "nome": "Estadão",
+     "link": "https://www.estadao.com.br/politica/janones-sai-em-defesa-de-lula-ninguem-deve-nada-a-ninguem/",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "'Lula é um grosso incorrigível', diz leitora ao comentar caso Marina Silva",
+   "trecho": "Marina Silva Leia mais (01/01/2027 - 21h44)",
+   "fonte_texto": "Folha",
+   "cat": "brasil",
+   "hora": "2027-01-01T21:44-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/paineldoleitor/2027/01/lula-e-um-grosso-incorrigivel-diz-leitora-ao-comentar-caso-marina-silva.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Explosões são ouvidas em Dubai após Irã prometer retaliação; Arábia Saudita e Kuwait relatam mísseis",
+   "trecho": "",
+   "fonte_texto": "Estadão",
+   "cat": "mundo",
+   "hora": "2027-01-01T21:39-03:00",
+   "fontes": [
+    {
+     "nome": "Estadão",
+     "link": "https://www.estadao.com.br/internacional/explosoes-sao-ouvidas-em-dubai-apos-ira-falar-que-retaliacao-nao-tera-limites-npr/",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Calor deve levar máximas a 35 °C em quatro municípios de Mato Grosso",
+   "trecho": "Previsão da Climatempo para segunda-feira (4) indica temperaturas máximas de 34 °C a 35 °C, com desvios de até 6,6 °C acima da normal climatológica. O post Calor deve levar máximas a 35 °C em quatro municípios de Mato Grosso apareceu primeiro em Canal Rural .",
+   "fonte_texto": "Canal Rural",
+   "cat": "agro",
+   "hora": "2027-01-01T21:21-03:00",
+   "fontes": [
+    {
+     "nome": "Canal Rural",
+     "link": "https://www.canalrural.com.br/previsao-do-tempo/mt/calor-deve-levar-maximas-a-35-c-em-quatro-municipios-de-mato-grosso/",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Ataque ao Irã tem proporção raramente vista na era militar moderna, diz Trump",
+   "trecho": "O presidente dos Estados Unidos , Donald Trump , anunciou nesta sexta-feira (1º) a retomada dos bombardeios contra o Irã , horas depois de afirmar que não havia uma ofensiva iminente contra a República Islâmica, e disse que irá aniquilar diversos elementos do país em caso de…",
+   "fonte_texto": "Folha",
+   "cat": "brasil",
+   "hora": "2027-01-01T21:13-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2027/01/ataque-ao-ira-tem-proporcao-raramente-vista-na-era-militar-moderna-diz-trump.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Trump diz que vai continuar ofensiva e Irã ataca aliados dos EUA",
+   "trecho": "Em pronunciamento, Trump evoca Império Romano em ameaça, diz que liderança do regime é \"fanática\" e que vai manter ataques até \"destruir máquina de guerra do Irã\". Teerã lança ataques retaliatórios no Oriente Médio",
+   "fonte_texto": "DW Brasil",
+   "cat": "mundo",
+   "hora": "2027-01-01T21:02-03:00",
+   "fontes": [
+    {
+     "nome": "DW Brasil",
+     "link": "https://www.dw.com/pt-br/trump-diz-que-vai-continuar-ofensiva-e-irã-ataca-aliados-dos-eua/live-80333582?maca=bra-rss-br-all-1030-rdf",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "EUA querem Delcy Rodríguez como mediadora em diálogo com Cuba",
+   "trecho": "Os Estados Unidos querem que a presidente da Venezuela , Delcy Rodríguez , seja a mediadora de um possível diálogo que o governo Trump pretende iniciar com Cuba após os bombardeios realizados na última segunda-feira (28). Leia mais (01/01/2027 - 21h00)",
+   "fonte_texto": "Folha",
+   "cat": "brasil",
+   "hora": "2027-01-01T21:00-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2027/01/eua-querem-delcy-rodriguez-como-mediadora-em-dialogo-com-cuba.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Polêmicas da Copa do Mundo, crime organizado e Master lideraram repercussão nas redes em 2026",
+   "trecho": "As polêmicas da Copa do Mundo , o crime organizado e o caso do Banco Master lideram o ranking dos assuntos que mais movimentaram as redes sociais em 2026, segundo retrospectiva da Ativaweb DataLab. O documento reúne mais de 70 levantamentos realizados pela empresa ao longo do…",
+   "fonte_texto": "Folha",
+   "cat": "brasil",
+   "hora": "2027-01-01T21:00-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/monicabergamo/2027/01/polemicas-da-copa-do-mundo-crime-organizado-e-master-lideraram-repercussao-nas-redes-em-2026.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Simaria interrompe show e pede fim de área VIP: 'Quero o meu público pertinho de mim'",
+   "trecho": "A cantora Simaria interrompeu uma apresentação no Réveillon de Manaus, no Amazonas, para pedir a retirada de uma área reservada a influenciadores diante do palco. A artista disse que só continuaria o show depois que o espaço fosse liberado para os fãs. Leia mais (01/01/2027…",
+   "fonte_texto": "Folha",
+   "cat": "brasil",
+   "hora": "2027-01-01T20:55-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/celebridades/2027/01/simaria-interrompe-show-e-pede-fim-de-area-vip-quero-o-meu-publico-pertinho-de-mim.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Irã dispara mísseis contra Israel após ataque; explosões são ouvidas em Tel Aviv",
+   "trecho": "",
+   "fonte_texto": "Estadão",
+   "cat": "mundo",
+   "hora": "2027-01-01T20:51-03:00",
+   "fontes": [
+    {
+     "nome": "Estadão",
+     "link": "https://www.estadao.com.br/internacional/ira-dispara-misseis-contra-israel-apos-ataque-explosoes-sao-ouvidas-em-tel-aviv/",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "O que há na Montanha Pickaxe, o bunker secreto do Irã?",
+   "trecho": "Complexo subterrâneo próximo a Natanz volta ao foco após novos ataques dos EUA e Israel. Sem acesso da AIEA, instalação cercada de sigilo alimenta especulações sobre o programa nuclear iraniano.",
+   "fonte_texto": "DW Brasil",
+   "cat": "mundo",
+   "hora": "2027-01-01T20:42-03:00",
+   "fontes": [
+    {
+     "nome": "DW Brasil",
+     "link": "https://www.dw.com/pt-br/o-que-há-na-montanha-pickaxe-o-bunker-secreto-do-irã/a-78105976?maca=bra-rss-br-all-1030-rdf",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Estados Unidos e Israel retomam guerra e atacam Irã, que retalia",
+   "trecho": "Forças dos Estados Unidos e de Israel lançaram ataques contra o Irã nesta sexta-feira (1º), em uma ofensiva que pode marcar a retomada da guerra em larga escala no Oriente Médio . O presidente Donald Trump confirmou a operação na rede Truth Social e afirmou que a ação envolveu…",
+   "fonte_texto": "Folha",
+   "cat": "brasil",
+   "hora": "2027-01-01T20:13-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2027/01/eua-e-israel-lancam-ataques-contra-ira.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Presidente da Fifa lamenta morte de Arthur Sales e presta homenagem",
+   "trecho": "O presidente da Fifa, Gianni Infantino, manifestou pesar pela morte do atacante brasileiro Arthur Sales, de 24 anos, nesta sexta-feira, 1º. O dirigente publicou uma homenagem ao jogador, que defendia o Mamelodi Sundowns, da África do Sul, e destacou sua participação na final da…",
+   "fonte_texto": "A Tarde",
+   "cat": "bahia",
+   "hora": "2027-01-01T20:12-03:00",
+   "fontes": [
+    {
+     "nome": "A Tarde",
+     "link": "https://atarde.com.br/esportes/futebol/presidente-da-fifa-lamenta-morte-de-arthur-sales-e-presta-homenagem-1414635",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Exército israelense diz que detectou mísseis do Irã disparados contra o país",
+   "trecho": "Um foguete iraniano visto sobre Jerusalém, em 2 de janeiro de 2027 Ronen Zvulun/Reuters As Forças Armadas israelenses detectaram mísseis lançados pelo Irã contra Jerusalém nesta sexta-feira (1º), segundo a agência de notícias Reuters. No fuso horário local, já é madrugada de…",
+   "fonte_texto": "G1",
+   "cat": "mundo",
+   "hora": "2027-01-01T20:10-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/mundo/noticia/2027/01/01/israel-sirenes-alerta.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Governador reduz pena de prisão perpétua de Brendan Dassey, da série 'Making a Murderer'",
+   "trecho": "Brendan Dassey em corte de Manitowoc, em Wisconsin (EUA), em 2010 Sue Pischke / Herald Times Reporter via AP O governador de Wisconsin, Tony Evers, reduziu nesta sexta-feira (1º) a pena de prisão perpétua de Brendan Dassey, um homem condenado por estupro e assassinato na…",
+   "fonte_texto": "G1",
+   "cat": "mundo",
+   "hora": "2027-01-01T20:08-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/pop-arte/tv-e-series/noticia/2027/01/01/governador-reduz-pena-de-prisao-perpetua-de-brendan-dassey-da-serie-making-a-murderer.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "A paz é uma invenção humana?",
+   "trecho": "",
+   "fonte_texto": "Estadão",
+   "cat": "economia",
+   "hora": "2027-01-01T20:00-03:00",
+   "fontes": [
+    {
+     "nome": "Estadão",
+     "link": "https://www.estadao.com.br/economia/fabio-gallo/a-paz-e-uma-invencao-humana/",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Tata Werneck põe Isabel Teixeira e Débora Falabella para bater coxa em dancinha",
+   "trecho": "Tata Werneck , Isabel Teixeira e Débora Falabella trocaram os roteiros pela pista de dança nesta sexta-feira (1). As três atrizes publicaram um vídeo em que aparecem tentando acompanhar a coreografia de \"Bate Coxa\", música de Pedro Sampaio, MC Marsha, MC Iguinho CT e Gordinho…",
+   "fonte_texto": "Folha",
+   "cat": "brasil",
+   "hora": "2027-01-01T19:56-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/celebridades/2027/01/tata-werneck-poe-isabel-teixeira-e-debora-falabella-para-bater-coxa-em-dancinha.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Um quarto de século de Lula",
+   "trecho": "Leia mais (01/01/2027 - 19h26)",
+   "fonte_texto": "Folha",
+   "cat": "brasil",
+   "hora": "2027-01-01T19:26-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/blogs/claudio-hebdo/2027/01/um-quarto-de-seculo-de-lula.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Grécia é o 1° país da UE a proibir redes sociais a menores de 15 anos",
+   "trecho": "Medida visa combater o bullying online e o vício em redes sociais. Plataformas devem garantir o cumprimento das restrições, sob pena de multas e outras sanções.",
+   "fonte_texto": "DW Brasil",
+   "cat": "mundo",
+   "hora": "2027-01-01T19:15-03:00",
+   "fontes": [
+    {
+     "nome": "DW Brasil",
+     "link": "https://www.dw.com/pt-br/grécia-é-o-1°-país-da-ue-a-proibir-redes-sociais-a-menores-de-15-anos/a-80333186?maca=bra-rss-br-all-1030-rdf",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Análise: Lula busca legado e blindagem contra a falta de perspectiva de poder em 2030",
+   "trecho": "A quarta posse está por provar a capacidade de produzir uma imagem que supere as duas mais significativas desde a volta do presidente Luiz Inácio Lula da Silva ao poder, o transporte de idosos por seus netos no segundo turno de 2026 e a trupe de brasileiros que o acompanhou na…",
+   "fonte_texto": "Valor Econômico",
+   "cat": "economia",
+   "hora": "2027-01-01T19:08-03:00",
+   "fontes": [
+    {
+     "nome": "Valor Econômico",
+     "link": "https://valor.globo.com/politica/especial/analise-lula-busca-legado-e-blindagem-contra-a-falta-de-perspectiva-de-poder-em-2030.ghtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Bancos poderão reduzir limite do cartão de quem atrasar faturas",
+   "trecho": "Bancos e fintechs terão de seguir a partir desta sexta-feira, 1º, novas regras para acompanhar o uso do crédito rotativo por clientes de cartão de crédito.Na prática, a mudança pode resultar na redução gradual do limite de quem acumular atrasos frequentes no pagamento das…",
+   "fonte_texto": "A Tarde",
+   "cat": "bahia",
+   "hora": "2027-01-01T19:04-03:00",
+   "fontes": [
+    {
+     "nome": "A Tarde",
+     "link": "https://atarde.com.br/economia/bancos-poderao-reduzir-limite-do-cartao-de-quem-atrasar-faturas-1414626",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Vitor Rocha terá duas peças musicais em cartaz no Teatro Estúdio em janeiro",
+   "trecho": "O dramaturgo Vitor Rocha retorna em janeiro ao Teatro Estúdio, em São Paulo, com a reestreia de dois espetáculos de sua autoria. Leia mais (01/01/2027 - 19h00)",
+   "fonte_texto": "Folha",
+   "cat": "brasil",
+   "hora": "2027-01-01T19:00-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/monicabergamo/2027/01/vitor-rocha-tera-duas-pecas-musicais-em-cartaz-no-teatro-estudio-em-janeiro.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "'His & Hers' lidera audiência nos EUA e supera rivais em 2026",
+   "trecho": "A série \"His & Hers\", da Netflix, foi a produção de entretenimento mais assistida de 2026 nos Estados Unidos, segundo levantamento da Nielsen. Baseada no livro homônimo de Alice Feeney, a trama atraiu 25,6 milhões de espectadores nos primeiros 35 dias de exibição, considerando o…",
+   "fonte_texto": "Folha",
+   "cat": "brasil",
+   "hora": "2027-01-01T18:58-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/cinema-e-series/2027/01/his-hers-lidera-audiencia-nos-eua-e-supera-rivais-em-2026.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "EUA deslocam equipamentos militares para possível novo ataque a Cuba, diz jornal",
+   "trecho": "O governo dos Estados Unidos está deslocando equipamentos militares para preparar uma possível segunda rodada de ataques contra Cuba caso o presidente Donald Trump autorize a operação, segundo autoridades americanas ouvidas pelo jornal Wall Street Journal . Leia mais (01/01/2027…",
+   "fonte_texto": "Folha",
+   "cat": "brasil",
+   "hora": "2027-01-01T18:56-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2027/01/eua-deslocam-equipamentos-militares-para-possivel-novo-ataque-a-cuba-diz-jornal.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "VÍDEO: Shakira manda recado aos fãs e confirma show em Salvador",
+   "trecho": "Para os fãs de Shakira que irão ao show da cantora na próxima quarta-feira, 6, na Arena Acelen Fonte Nova, em Salvador, boas notícias! A artista gravou um vídeo com uma mensagem de Ano Novo e reforçou que o encontro com os fãs está marcado. Na gravação, a cantora deseja que 2027…",
+   "fonte_texto": "A Tarde",
+   "cat": "bahia",
+   "hora": "2027-01-01T18:55-03:00",
+   "fontes": [
+    {
+     "nome": "A Tarde",
+     "link": "https://atarde.com.br/entretenimento/video-shakira-manda-recado-aos-fas-antes-de-show-em-salvador-1414625",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Ano nasce sem garantias para a floresta",
+   "trecho": "Em um ano de recordes climáticos e reeleição de Lula , a troca no comando do Meio Ambiente lança sombras sobre o futuro da floresta. Leia mais (01/01/2027 - 18h50)",
+   "fonte_texto": "Folha",
+   "cat": "brasil",
+   "hora": "2027-01-01T18:50-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/txai-surui/2027/01/ano-nasce-sem-garantias-para-a-floresta.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "PM prende Lindemberg, do caso Eloá, após saída temporária ser revogada",
+   "trecho": "Policiais militares prenderam nesta sexta-feira (1º) o ex-motoboy Lindemberg Alves Fernandes, condenado pelo assassinato de Eloá Pimentel , que tinha 15 anos quando foi morta após ser mantida em cárcere privado, em 2008. Leia mais (01/01/2027 - 18h49)",
+   "fonte_texto": "Folha",
+   "cat": "brasil",
+   "hora": "2027-01-01T18:49-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2027/01/pm-prende-lindemberg-do-caso-eloa-apos-saida-temporaria-ser-revogada.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Futuro ministro da Secom inicia transição com Sidônio e confirma três nomes na equipe",
+   "trecho": "A reformulação da Secretaria de Comunicação Social da Presidência da República (Secom) já começou a ganhar forma no Palácio do Planalto, com a definição de nomes que devem integrar a equipe do futuro ministro Reginaldo Lopes. A transição vem sendo conduzida em reuniões entre o…",
+   "fonte_texto": "A Tarde",
+   "cat": "bahia",
+   "hora": "2027-01-01T18:32-03:00",
+   "fontes": [
+    {
+     "nome": "A Tarde",
+     "link": "https://atarde.com.br/politica/futuro-ministro-da-secom-inicia-transicao-com-sidonio-e-confirma-tres-nomes-na-equipe-1414624",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Colômbia bombardeia reduto de cartel de drogas e deixa 29 mortos, anuncia presidente",
+   "trecho": "Pelo menos 29 membros do grupo armado ilegal “Conquistadores de la Sierra Nevada” morreram nesta sexta-feira em um bombardeio das forças militares em uma região do nordeste da Colômbia, informou o presidente Abelardo De La Espriella. Trata-se do maior número de baixas sofridas…",
+   "fonte_texto": "Valor Econômico",
+   "cat": "economia",
+   "hora": "2027-01-01T18:31-03:00",
+   "fontes": [
+    {
+     "nome": "Valor Econômico",
+     "link": "https://valor.globo.com/mundo/noticia/2027/01/01/colmbia-bombardeia-reduto-de-cartel-de-drogas-e-deixa-29-mortos-anuncia-presidente.ghtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Com festa da posse, Janja se consolida como a real ministra da Cultura",
+   "trecho": "No próximo dia 5 acontecerá a posse de Lula pelo seu quarto mandato . Quase 80 artistas irão se apresentar no Festival do Brasil, a grande micareta de início de mandato que se tornou a posse de presidentes do país. Leia mais (01/01/2027 - 18h30)",
+   "fonte_texto": "Folha",
+   "cat": "brasil",
+   "hora": "2027-01-01T18:30-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/gustavo-alonso/2027/01/com-festa-da-posse-janja-se-consolida-como-a-real-ministra-da-cultura.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Colômbia bombardeia grupo paramilitar no primeiro dia de 2027",
+   "trecho": "Ofensiva ordenada pelo presidente Abelardo de la Espriella atinge grupo armado no norte do país. Governo relata cerca de 29 mortos, em meio a críticas pelo risco de atingir menores de idade.",
+   "fonte_texto": "DW Brasil",
+   "cat": "mundo",
+   "hora": "2027-01-01T18:27-03:00",
+   "fontes": [
+    {
+     "nome": "DW Brasil",
+     "link": "https://www.dw.com/pt-br/colômbia-bombardeia-grupo-paramilitar-no-primeiro-dia-de-2027/a-80333175?maca=bra-rss-br-all-1030-rdf",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Morreu António Damásio, venceu o corticocentrismo",
+   "trecho": "Em 1848, uma explosão fez uma barra de ferro atravessar a frente do cérebro de Phineas Gage , mestre de obras de uma ferrovia americana. Quando o médico chegou, Gage brincou que ali havia serviço de sobra para um doutor. Recuperou-se rápido e muitos falaram em milagre, mas quem…",
+   "fonte_texto": "Folha",
+   "cat": "brasil",
+   "hora": "2027-01-01T18:23-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/alvaro-machado-dias/2027/01/morreu-antonio-damasio-venceu-o-corticocentrismo.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Diógenes e família são sepultados em cerimônia marcada por homenagens",
+   "trecho": "O sepultamento do goleiro Diógenes Vinicius da Silva, de 25 anos, da mãe dele, Vilma Maria da Silva, de 46, e do filho, Miguel, de apenas 11 meses, foi realizado na manhã desta sexta-feira, 1º, no Memorial Necrópole Ecumênica, em Santos. A cerimônia foi marcada pela comoção de…",
+   "fonte_texto": "A Tarde",
+   "cat": "bahia",
+   "hora": "2027-01-01T18:15-03:00",
+   "fontes": [
+    {
+     "nome": "A Tarde",
+     "link": "https://atarde.com.br/esportes/diogenes-e-familia-sao-sepultados-em-cerimonia-marcada-por-homenagens-1414623",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Desabamento no Blue Praia Bar deve levar debate sobre alvarás à Câmara de Salvador",
+   "trecho": "A tragédia no Blue Praia Bar, na Praia do Buracão, deve ser tema de uma audiência pública na Câmara Municipal de Salvador.A proposta foi apresentada pela vereadora Aladilce Souza (PCdoB), que quer cobrar da Secretaria Municipal de Desenvolvimento Urbano (Sedur) explicações sobre…",
+   "fonte_texto": "A Tarde",
+   "cat": "bahia",
+   "hora": "2027-01-01T18:15-03:00",
+   "fontes": [
+    {
+     "nome": "A Tarde",
+     "link": "https://atarde.com.br/politica/desabamento-no-blue-praia-bar-pode-ser-tema-de-audiencia-na-camara-1414622",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Cuba, ilha de símbolos",
+   "trecho": "O ataque dos EUA a Cuba nasceu da frustração. Durante meses, sem sucesso, Rubio e a CIA procuraram uma Delcy Rodríguez cubana. Descobriram, como reconheceu o secretário de Estado, que Cuba não é uma Venezuela -e isso em vários sentidos. Leia mais (01/01/2027 - 18h14)",
+   "fonte_texto": "Folha",
+   "cat": "brasil",
+   "hora": "2027-01-01T18:14-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/demetriomagnoli/2027/01/cuba-ilha-de-simbolos.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Secretária de política sobre drogas recusa convite para permanecer no cargo e indica aliada, que assumirá vaga",
+   "trecho": "Novo ministro da Justiça, o advogado Marco Aurélio Carvalho, queria manter a atual Secretária Nacional de Política sobre Drogas, Marta Machado, no cargo. Leia mais (01/01/2027 - 18h00)",
+   "fonte_texto": "Folha",
+   "cat": "politica",
+   "hora": "2027-01-01T18:00-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2027/01/secretaria-sobre-drogas-recusa-convite-para-permanecer-no-cargo-e-indica-aliada-que-assumira-vaga.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Quanto dinheiro você precisa manter para imprevistos?",
+   "trecho": "Os hospitais que utilizam geradores de energia precisam prever mais do que a frequência com que falta eletricidade. É preciso saber quais equipamentos permanecerão em funcionamento, quanta energia o gerador consegue fornecer e por quanto tempo será necessário mantê-lo ligado…",
+   "fonte_texto": "Folha",
+   "cat": "economia",
+   "hora": "2027-01-01T18:00-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/blogs/de-grao-em-grao/2027/01/quanto-dinheiro-voce-precisa-manter-para-imprevistos.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Juristas elogiam proposta de Fux de limitar decisões individuais, mas criticam fim de Turmas do STF",
+   "trecho": "",
+   "fonte_texto": "Estadão",
+   "cat": "politica",
+   "hora": "2027-01-01T18:00-03:00",
+   "fontes": [
+    {
+     "nome": "Estadão",
+     "link": "https://www.estadao.com.br/politica/juristas-elogiam-proposta-de-fux-de-limitar-decisoes-individuais-mas-criticam-fim-de-turmas-do-stf/",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Reajuste de benefício do INSS acima do mínimo será conhecido no dia 12",
+   "trecho": "O reajuste das aposentadorias do INSS acima do salário mínimo em 2027 entra em vigor na competência de janeiro de 2027, com pagamentos a partir de 1º de fevereiro de 2027 , conforme o final do benefício, mas o percentual ainda não foi definido. Leia mais (01/01/2027 - 17h55)",
+   "fonte_texto": "Folha",
+   "cat": "economia",
+   "hora": "2027-01-01T17:55-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2027/01/reajuste-de-beneficio-do-inss-acima-do-minimo-sera-conhecido-no-dia-12.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Posse Lula: 133 países e 37 organismos internacionais confirmam presença; veja lista completa",
+   "trecho": "Presidente Luiz Inácio Lula da Silva (PT) no Palácio do Planalto. Ricardo Stuckert A posse do presidente Luiz Inácio Lula da Silva (PT), na terça-feira (5), em Brasília, já tem presença confirmada de 170 delegações, entre representantes de 133 países e 37 organismos…",
+   "fonte_texto": "G1",
+   "cat": "politica",
+   "hora": "2027-01-01T17:52-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/politica/noticia/2027/01/01/posse-lula-133-paises-e-37-organismos-internacionais-confirmam-presenca-veja-lista-completa.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Condenado pela morte de Eloá, Lindemberg Alves volta à prisão; saiba o motivo",
+   "trecho": "Lindemberg Alves Fernandes, condenado pelo assassinato da adolescente Eloá Cristina Pimentel, foi recapturado pela Polícia Militar nesta quinta-feira, 1º, em Bertioga, no litoral de São Paulo. A prisão ocorreu após a Justiça determinar a suspensão do benefício concedido ao…",
+   "fonte_texto": "A Tarde",
+   "cat": "bahia",
+   "hora": "2027-01-01T17:42-03:00",
+   "fontes": [
+    {
+     "nome": "A Tarde",
+     "link": "https://atarde.com.br/policia/condenado-pela-morte-de-eloa-lindemberg-alves-volta-a-prisao-saiba-o-motivo-1414619",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Agro começa 2027 sob pressão de dívidas e novas regras tributárias e trabalhistas, avalia CNA",
+   "trecho": "Entidade cobra medidas estruturantes para enfrentar o endividamento e evitar que mudanças na legislação comprometam a competitividade do setor O post Agro começa 2027 sob pressão de dívidas e novas regras tributárias e trabalhistas, avalia CNA apareceu primeiro em Canal Rural .",
+   "fonte_texto": "Canal Rural",
+   "cat": "agro",
+   "hora": "2027-01-01T17:39-03:00",
+   "fontes": [
+    {
+     "nome": "Canal Rural",
+     "link": "https://www.canalrural.com.br/agricultura/agro-comeca-2027-sob-pressao-de-dividas-e-novas-regras-tributarias-e-trabalhistas-avalia-cna/",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Peru decreta emergência em 1.296 municípios após chuvas associadas ao El Niño",
+   "trecho": "O governo do Peru decretou estado de emergência em 1.296 cidades de 22 departamentos do país diante do risco iminente de chuvas intensas associadas ao fenômeno El Niño . A medidaterá duração de 60 dias e prevê ações imediatas para reduzir os riscos, além de medidas de resposta e…",
+   "fonte_texto": "Folha",
+   "cat": "mundo",
+   "hora": "2027-01-01T17:37-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2027/01/peru-decreta-emergencia-em-1296-municipios-apos-chuvas-associadas-ao-el-nino.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Com 10 minutos de fogos, 1 milhão acompanham virada em Fortaleza",
+   "trecho": "Mais de 1 milhão de pessoas se reuniram no Aterro da Praia de Iracema, em Fortaleza, para celebrar a chegada de 2027. A noite da virada (31) e a madrugada desta quinta-feira (1º) foram marcadas pela diversidade musical, com apresentações de artistas locais, como Marcos Lessa, e…",
+   "fonte_texto": "Agência Brasil",
+   "cat": "brasil",
+   "hora": "2027-01-01T17:37-03:00",
+   "fontes": [
+    {
+     "nome": "Agência Brasil",
+     "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2027-01/com-10-minutos-de-fogos-1-milhao-acompanham-virada-em-fortaleza",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Lula sanciona LDO de 2027 com meta de superávit de R$ 73,2 bilhões",
+   "trecho": "A Lei de Diretrizes Orçamentárias (LDO) de 2027 estabelece que o governo federal deverá alcançar um superávit primário de R$ 73,2 bilhões, o equivalente a 0,5% do Produto Interno Bruto (PIB). A meta está prevista na Lei nº 15.623, sancionada pelo presidente Luiz Inácio Lula da…",
+   "fonte_texto": "A Tarde",
+   "cat": "bahia",
+   "hora": "2027-01-01T17:37-03:00",
+   "fontes": [
+    {
+     "nome": "A Tarde",
+     "link": "https://atarde.com.br/politica/lula-sanciona-ldo-de-2027-com-meta-de-superavit-de-r-732-bilhoes-1414618",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Cuba abre visita à base bombardeada pelos EUA e nega produção de drones de ataque",
+   "trecho": "Destroços de base militar bombardeada em Havana Norlys Perez / REUTERS Cuba afirmou na sexta-feira (1º) que os drones fabricados em um complexo militar-industrial atingido por bombas dos EUA destinavam-se estritamente a fins defensivos, enquanto autoridades confirmaram que pelo…",
+   "fonte_texto": "G1",
+   "cat": "mundo",
+   "hora": "2027-01-01T17:30-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/mundo/noticia/2027/01/01/cuba-abre-visita-a-base-bombardeada-pelos-eua-e-nega-producao-de-drones-de-ataque.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "O retorno do financiamento empresarial: por que dizer sim, mas com regras claras",
+   "trecho": "",
+   "fonte_texto": "Estadão",
+   "cat": "politica",
+   "hora": "2027-01-01T17:28-03:00",
+   "fontes": [
+    {
+     "nome": "Estadão",
+     "link": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/o-retorno-do-financiamento-empresarial-por-que-dizer-sim-mas-com-regras-claras/",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Mulher morre em festa de Ano Novo em Salvador após desabamento em bar",
+   "trecho": "Uma mulher de 27 anos morreu após o desabamento da estrutura de um bar em uma festa de réveillon em Salvador (BA). Ao menos outras cinco pessoas foram encaminhadas ao Hospital Geral do Estado (HGE) com ferimentos leves ou moderados. A vítima era Maria Luísa Gama de Andrade…",
+   "fonte_texto": "Agência Brasil",
+   "cat": "brasil",
+   "hora": "2027-01-01T17:28-03:00",
+   "fontes": [
+    {
+     "nome": "Agência Brasil",
+     "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2027-01/mulher-morre-em-festa-de-ano-novo-em-salvador-apos-desabamento-em-bar",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Bombeiros buscam 3 desaparecidos após naufrágio na Região dos Lagos",
+   "trecho": "O Corpo de Bombeiros Militar do Estado do Rio de Janeiro (CBMERJ) informou que seguem nesta sexta-feira (1º) as buscas por três pessoas desaparecidas após o naufrágio de uma embarcação de pesca na Região dos Lagos, ocorrido na tarde de quinta-feira (31). No dia do acidente, duas…",
+   "fonte_texto": "Agência Brasil",
+   "cat": "brasil",
+   "hora": "2027-01-01T17:20-03:00",
+   "fontes": [
+    {
+     "nome": "Agência Brasil",
+     "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2027-01/bombeiros-buscam-3-desaparecidos-apos-naufragio-na-regiao-dos-lagos",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Campeã da Libertadores, Byanca Brasil se consagra Rainha da América",
+   "trecho": "Campeã da Libertadores Feminina pelo Cruzeiro, Byanca Brasil foi a ganhadora do prêmio Rainha da América, organizado pelo jornal uruguaio El País . Em pleito que teve a participação de 250 jornalistas do continente, a jogadora de 31 anos recebeu 66 votos, 26 a mais que a também…",
+   "fonte_texto": "Agência Brasil",
+   "cat": "esportes",
+   "hora": "2027-01-01T17:13-03:00",
+   "fontes": [
+    {
+     "nome": "Agência Brasil",
+     "link": "https://agenciabrasil.ebc.com.br/esportes/noticia/2027-01/campea-da-libertadores-byanca-brasil-se-consagra-rainha-da-america",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "O que as bibliotecas australianas ensinam ao Brasil",
+   "trecho": "",
+   "fonte_texto": "Estadão",
+   "cat": "politica",
+   "hora": "2027-01-01T17:10-03:00",
+   "fontes": [
+    {
+     "nome": "Estadão",
+     "link": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/o-que-as-bibliotecas-australianas-ensinam-ao-brasil/",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "União recusa ações da Cemig, MGI e Codemge para abater dívida de MG no âmbito do Propag",
+   "trecho": "A Secretaria do Tesouro Nacional (STN) enviou um ofício ao governo de Minas Gerais, na quinta-feira (31/12), afirmando que a União não vai aceitar as participações societárias da Companhia Energética de Minas Gerais (Cemig), da Minas Gerais Participações (MGI) e da Companhia de…",
+   "fonte_texto": "Valor Econômico",
+   "cat": "economia",
+   "hora": "2027-01-01T17:05-03:00",
+   "fontes": [
+    {
+     "nome": "Valor Econômico",
+     "link": "https://valor.globo.com/brasil/noticia/2027/01/01/unio-recusa-aes-da-cemig-mgi-e-codemge-para-abater-dvida-de-mg-no-mbito-do-propag.ghtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "ANP define metas preliminares redução de emissões para distribuidoras de combustíveis em 2027",
+   "trecho": "Liza Sigareva/Pexels A Agência Nacional do Petróleo, Gás Natural e Biocombustíveis (ANP) definiu as metas preliminares de redução de gases de efeito estufa para distribuidoras de combustíveis válidas para 2027. Segundo a agência, a redução de emissões será realizada em 2027 com…",
+   "fonte_texto": "Valor Econômico",
+   "cat": "economia",
+   "hora": "2027-01-01T17:01-03:00",
+   "fontes": [
+    {
+     "nome": "Valor Econômico",
+     "link": "https://valor.globo.com/brasil/noticia/2027/01/01/anp-define-metas-preliminares-reduo-de-emisses-para-distribuidoras-de-combustveis-em-2027.ghtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Como os cubanos chegam a quase 70 anos de revolução, dias após o ataque dos EUA a Havana",
+   "trecho": "Repórter da BBC News Mundo, serviço em língua espanhola da BBC, relata de Havana como os cubanos receberam o Ano Novo e suas reflexões dias após o bombardeio americano ao país.",
+   "fonte_texto": "BBC News Brasil",
+   "cat": "mundo",
+   "hora": "2027-01-01T16:54-03:00",
+   "fontes": [
+    {
+     "nome": "BBC News Brasil",
+     "link": "https://www.bbc.com/portuguese/articles/c39wwggjzrp2o?at_medium=RSS&at_campaign=rss",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Hacker vestida de Power Ranger apaga 75 mil vídeos íntimos de mulheres filmadas sem consentimento",
+   "trecho": "Especialista em invasões digitais, a hacker alemã Martha Root invadiu plataforma que lucrava com imagens de mulheres obtidas ilegalmente e substituiu o conteúdo por vídeos de si mesma sentada no vaso sanitário.",
+   "fonte_texto": "RFI Brasil",
+   "cat": "mundo",
+   "hora": "2027-01-01T16:54-03:00",
+   "fontes": [
+    {
+     "nome": "RFI Brasil",
+     "link": "https://www.rfi.fr/br/mundo/20270101-hacker-vestida-de-power-ranger-apaga-75-mil-v%C3%ADdeos-%C3%ADntimos-de-mulheres-filmadas-sem-consentimento",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Drummond, samba e ancestralidade: brasileiros marcam presença na agenda cultural de Paris em 2027",
+   "trecho": "A arte brasileira ocupará espaços de destaque na programação cultural de Paris em 2027, com exposições de Jonathas de Andrade, Sonia Gomes e Solange Pessoa em algumas das principais instituições da capital francesa. O Brasil também terá presença marcada com nomes como Elba…",
+   "fonte_texto": "RFI Brasil",
+   "cat": "mundo",
+   "hora": "2027-01-01T16:34-03:00",
+   "fontes": [
+    {
+     "nome": "RFI Brasil",
+     "link": "https://www.rfi.fr/br/podcasts/rendez-vous-cultural/20270101-drummond-samba-e-ancestralidade-brasileiros-marcam-presen%C3%A7a-na-agenda-cultural-de-paris-em-2027",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Glifosato e mais 115 insumos têm corte de 60% no IBS e CBS; veja a lista",
+   "trecho": "O Ministério da Fazenda divulgou, em edição extra do Diário Oficial da União (DOU) desta quinta-feira (31/12), lista de insumos para fabricação de defensivos agrícolas, incluindo novos produtos, com redução em 60% das alíquotas da Contribuição Social sobre Bens e Serviços (CBS)…",
+   "fonte_texto": "Globo Rural",
+   "cat": "agro",
+   "hora": "2027-01-01T16:21-03:00",
+   "fontes": [
+    {
+     "nome": "Globo Rural",
+     "link": "https://globorural.globo.com/insumos/noticia/2027/01/fazenda-divulga-lista-de-insumos-de-defensivos-com-reducao-de-cbs-e-ibs.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Bombardeio militar contra grupo narcotraficante deixa 29 mortos na Colômbia",
+   "trecho": "Um bombardeio militar contra um grupo de narcotraficantes no norte da Colômbia deixou pelo menos 29 mortos nesta sexta-feira (1º), segundo um balanço preliminar divulgado pelo presidente Abelardo de La Espriella. O líder de direita enfrenta a pior onda de violência no país em…",
+   "fonte_texto": "G1",
+   "cat": "mundo",
+   "hora": "2027-01-01T16:17-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/mundo/noticia/2027/01/01/bombardeio-militar-colombia.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Cacau Show quer antecipar vendas de Páscoa para primeira semana de janeiro",
+   "trecho": "Encerradas as festas de Natal e Ano Novo, a indústria de chocolates quer tentar adiantar o faturamento da Pascoa de 2027 já para o mês de janeiro. Leia mais (01/01/2027 - 16h15)",
+   "fonte_texto": "Folha",
+   "cat": "economia",
+   "hora": "2027-01-01T16:15-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/painelsa/2027/01/cacau-show-quer-antecipar-vendas-de-pascoa-para-primeira-semana-de-janeiro.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "VÍDEO: Holandeses ignoram proibição e soltam fogos de artifício para celebrar Ano Novo",
+   "trecho": "Holandeses ignoram proibição e soltam fogos de artifício no Ano Novo A Holanda proibiu que seus cidadãos estourassem fogos de artifício por conta própria, mas, no primeiro Ano Novo com a lei em vigor, muitos holandeses ignoraram a norma e iluminaram os céus do país — mesmo…",
+   "fonte_texto": "G1",
+   "cat": "mundo",
+   "hora": "2027-01-01T15:57-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/mundo/noticia/2027/01/01/video-holandeses-ignoram-proibicao-e-soltam-fogos-de-artificio-para-celebrar-ano-novo.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Lula veta regra do Orçamento que pouparia Congresso e Judiciário de cortes para cumprir meta fiscal",
+   "trecho": "O presidente Lula vetou trecho da Lei de Diretrizes Orçamentárias (LDO) de 2027 que, na prática, poupava os poderes Legislativo e Judiciário de contigenciarem gastos para garantir o cumprimento da meta fiscal. O veto foi publicado na última edição do Diário Oficial da União…",
+   "fonte_texto": "Valor Econômico",
+   "cat": "economia",
+   "hora": "2027-01-01T15:40-03:00",
+   "fontes": [
+    {
+     "nome": "Valor Econômico",
+     "link": "https://valor.globo.com/politica/noticia/2027/01/01/lula-veta-regra-do-oramento-que-pouparia-congresso-e-judicirio-de-cortes-para-cumprir-meta-fiscal.ghtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Tomb Raider, Final Fantasy: Os games e trends da indústria de jogos para ficar de olho em 2027",
+   "trecho": "'Resident Evil Veronica', 'God of War Laufey' e 'Fable' também estão entre as novidades aguardadas para este ano.",
+   "fonte_texto": "BBC News Brasil",
+   "cat": "mundo",
+   "hora": "2027-01-01T15:32-03:00",
+   "fontes": [
+    {
+     "nome": "BBC News Brasil",
+     "link": "https://www.bbc.com/portuguese/articles/cmdee2gwljnyo?at_medium=RSS&at_campaign=rss",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Por que marcas decidiram diversificar portfólio apostando no segmento de tranças em 2026",
+   "trecho": "",
+   "fonte_texto": "Estadão",
+   "cat": "economia",
+   "hora": "2027-01-01T15:30-03:00",
+   "fontes": [
+    {
+     "nome": "Estadão",
+     "link": "https://www.estadao.com.br/economia/governanca/por-que-marcas-decidiram-diversificar-portfolio-apostando-no-segmento-de-trancas-em-2026/",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Quanto as empresas deixam de ganhar por falta de itens específicos para consumidor negro",
+   "trecho": "",
+   "fonte_texto": "Estadão",
+   "cat": "economia",
+   "hora": "2027-01-01T15:29-03:00",
+   "fontes": [
+    {
+     "nome": "Estadão",
+     "link": "https://www.estadao.com.br/economia/governanca/quanto-as-empresas-deixam-de-ganhar-por-falta-de-itens-especificos-para-consumidor-negro/",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Presidente do Santos afirma que contrato de Diógenes será cumprido",
+   "trecho": "O presidente do Santos, Marcelo Teixeira, afirmou nesta quinta-feira (1º) que o clube cumprirá o contrato do goleiro Diógenes, válido até 31 de dezembro de 2028. O atleta, de 25 anos, morreu na última terça-feira (29), em um acidente de lancha em Armação dos Búzios (RJ). A mãe…",
+   "fonte_texto": "Agência Brasil",
+   "cat": "esportes",
+   "hora": "2027-01-01T15:18-03:00",
+   "fontes": [
+    {
+     "nome": "Agência Brasil",
+     "link": "https://agenciabrasil.ebc.com.br/esportes/noticia/2027-01/presidente-do-santos-afirma-que-contrato-de-diogenes-sera-cumprido",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Europa começa 2027 sob onda de ciberataques contra governos, bancos e serviços essenciais",
+   "trecho": "A Europa entrou em 2027 sob uma onda de ciberataques contra governos, empresas e serviços essenciais. França, Itália, Espanha, Alemanha e Reino Unido registraram diversos incidentes. O avanço das invasões expõe fragilidades de sistemas públicos e privados e amplia os alertas…",
+   "fonte_texto": "RFI Brasil",
+   "cat": "mundo",
+   "hora": "2027-01-01T15:18-03:00",
+   "fontes": [
+    {
+     "nome": "RFI Brasil",
+     "link": "https://www.rfi.fr/br/europa/20270101-europa-come%C3%A7a-2027-sob-onda-de-ciberataques-contra-governos-bancos-e-servi%C3%A7os-essenciais",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "BYD encerra 2026 como quarta maior montadora do Brasil, quase dobrando participação de mercado",
+   "trecho": "A fabricante chinesa de carros elétricos BYD afirmou nesta sexta-feira que encerrou 2026 como a quarta maior montadora do Brasil em vendas, quase dobrando sua participação de mercado, para 8,4%. Leia mais (01/01/2027 - 15h07)",
+   "fonte_texto": "Folha",
+   "cat": "economia",
+   "hora": "2027-01-01T15:07-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2027/01/byd-encerra-2026-como-quarta-maior-montadora-do-brasil-quase-dobrando-participacao-de-mercado.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Por que, a partir desta sexta, quem completar 18 anos nunca mais poderá comprar cigarros no Reino Unido",
+   "trecho": "Uma nova lei que proíbe a venda de cigarros e tabaco a qualquer pessoa nascida desde 1º de janeiro de 2009 entrou em vigor no Reino Unido . Leia mais (01/01/2027 - 15h05)",
+   "fonte_texto": "Folha",
+   "cat": "mundo",
+   "hora": "2027-01-01T15:05-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/equilibrioesaude/2027/01/por-que-a-partir-desta-sexta-quem-completar-18-anos-nunca-mais-podera-comprar-cigarros-no-reino-unido.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "STJ nega pedido para que líder do PCC retorne a hospital psiquiátrico",
+   "trecho": "O presidente do STJ , ministro Luis Felipe Salomão , negou o pedido feito pela defesa de um preso apontado como um dos líderes do PCC (Primeiro Comando da Capital) para retornar ao hospital psiquiátrico. Leia mais (01/01/2027 - 15h00)",
+   "fonte_texto": "Folha",
+   "cat": "politica",
+   "hora": "2027-01-01T15:00-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2027/01/stj-nega-pedido-para-que-lider-do-pcc-retorne-a-hospital-psiquiatrico.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "João Fonseca tenta deixar lesões para trás após ano de boas vitórias e frustrações",
+   "trecho": "Já apontado como grande promessa do tênis em 2024, João Fonseca não decepcionou em 2025, com seus dois primeiros títulos da categoria ATP, de primeira linha, e entrou em 2026 cercado de expectativa. Teve bons momentos e grandes vitórias, mas também frustrações. Leia mais…",
+   "fonte_texto": "Folha",
+   "cat": "esportes",
+   "hora": "2027-01-01T14:52-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/esporte/rss091/*https://www1.folha.uol.com.br/esporte/2027/01/joao-fonseca-tenta-deixar-lesoes-para-tras-apos-ano-de-boas-vitorias-e-frustracoes.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Fux propõe extinguir turmas do STF e deixar execução de penas na 1ª instância",
+   "trecho": "O ministro Luiz Fux , do STF (Supremo Tribunal Federal), propõe extinguir as duas turmas da corte, ampliar as restrições às decisões individuais dos ministros e transferir para a primeira instância a execução das penas impostas pelo tribunal. Leia mais (01/01/2027 - 14h46)",
+   "fonte_texto": "Folha",
+   "cat": "politica",
+   "hora": "2027-01-01T14:46-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2027/01/fux-propoe-extinguir-turmas-do-stf-e-deixar-execucao-de-penas-na-1a-instancia.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Cubanos começam 2027 com apreensão após ataque dos EUA; regime reforça presença militar",
+   "trecho": "Cubanos começaram o ano de 2027 nesta sexta-feira (1º) em estado de alerta e com a segurança reforçada após o ataque dos Estados Unidos contra a ilha . Segundo relatos de agências internacionais, a capital, Havana, vivia um clima de tensão diante do temor de uma nova ofensiva…",
+   "fonte_texto": "Folha",
+   "cat": "mundo",
+   "hora": "2027-01-01T14:42-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2027/01/cubanos-comecam-2027-com-apreensao-apos-ataque-dos-eua-regime-reforca-presenca-militar.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Executivos de Wall Street embolsam US$ 3,2 bilhões em meio à guerra por talentos",
+   "trecho": "No auge do \"boom\" em Wall Street durante a pandemia de covid-19, há cinco anos, algumas das empresas mais poderosas do setor distribuíram bônus especiais para convencer seus principais executivos a permanecerem na organização. Agora, após um ano em que as ações dessas empresas…",
+   "fonte_texto": "Valor Econômico",
+   "cat": "economia",
+   "hora": "2027-01-01T14:40-03:00",
+   "fontes": [
+    {
+     "nome": "Valor Econômico",
+     "link": "https://valor.globo.com/financas/noticia/2027/01/01/executivos-de-wall-street-embolsam-us-32-bilhoes-em-meio-a-guerra-por-talentos.ghtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Light superou limite da Aneel para duração de apagões em seis de dez meses durante 2026",
+   "trecho": "Um dos principais indicadores de qualidade da Light, a duração dos cortes de energia, ficou acima dos limites estabelecidos pela Agência Nacional de Energia Elétrica (Aneel), que regula o serviço de distribuição de energia elétrica. Dados da Aneel apontam que, nos últimos meses…",
+   "fonte_texto": "Valor Econômico",
+   "cat": "economia",
+   "hora": "2027-01-01T14:32-03:00",
+   "fontes": [
+    {
+     "nome": "Valor Econômico",
+     "link": "https://valor.globo.com/brasil/noticia/2027/01/01/light-superou-limite-da-aneel-para-durao-de-apages-em-seis-de-dez-meses-durante-2026.ghtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Aeroporto da era nazista vira centro de disputa por moradias em Berlim",
+   "trecho": "Transformado em parque, antigo terminal divide opiniões entre defensores da preservação ambiental e partidários da construção de milhares de apartamentos.",
+   "fonte_texto": "DW Brasil",
+   "cat": "mundo",
+   "hora": "2027-01-01T14:27-03:00",
+   "fontes": [
+    {
+     "nome": "DW Brasil",
+     "link": "https://www.dw.com/pt-br/aeroporto-da-era-nazista-vira-centro-de-disputa-por-moradias-em-berlim/a-80332303?maca=bra-rss-br-all-1030-rdf",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Delegado aposentado da PF será número 2 de Alckmin no Ministério da Segurança Pública",
+   "trecho": "O vice-presidente Geraldo Alckmin escolheu o delegado da Polícia Federal (PF) aposentado e ex-secretário do governo Renato Casagrande, no Espírito Santo, Álvaro Rogero Duboc Fajardo para o cargo de secretário-executivo do futuro Ministério da Segurança Pública. O anúncio foi…",
+   "fonte_texto": "Valor Econômico",
+   "cat": "economia",
+   "hora": "2027-01-01T14:10-03:00",
+   "fontes": [
+    {
+     "nome": "Valor Econômico",
+     "link": "https://valor.globo.com/politica/noticia/2027/01/01/delegado-aposentado-da-pf-ser-nmero-2-de-alckmin-no-ministrio-da-segurana-pblica.ghtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "PT terá os maiores orçamentos em 2027, mas Centrão ficará com ministérios mais recheados de emendas",
+   "trecho": "",
+   "fonte_texto": "Estadão",
+   "cat": "politica",
+   "hora": "2027-01-01T14:00-03:00",
+   "fontes": [
+    {
+     "nome": "Estadão",
+     "link": "https://www.estadao.com.br/politica/pt-maiores-orcamentos-centrao-ministerios-emendas/",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Jornadas de até 12 horas por dia: como CEOs tentam equilibrar trabalho e vida pessoal",
+   "trecho": "",
+   "fonte_texto": "Estadão",
+   "cat": "economia",
+   "hora": "2027-01-01T14:00-03:00",
+   "fontes": [
+    {
+     "nome": "Estadão",
+     "link": "https://www.estadao.com.br/economia/negocios/como-ceos-tentam-equilibrar-trabalho-e-vida-pessoal/",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Indústria de eletrodomésticos projeta alta de até 10% em 2027, apesar dos juros",
+   "trecho": "A indústria de eletrodomésticos e eletrônicos projeta crescer de 5% a 10% no país em 2027, com investimentos na produção local e lançamento de produtos. O avanço, porém, dependerá da capacidade de sustentar a demanda em um cenário de juros elevados e endividamento das famílias…",
+   "fonte_texto": "Valor Econômico",
+   "cat": "economia",
+   "hora": "2027-01-01T14:00-03:00",
+   "fontes": [
+    {
+     "nome": "Valor Econômico",
+     "link": "https://valor.globo.com/empresas/noticia/2027/01/01/indstria-de-eletrodomsticos-projeta-alta-de-at-10-pontos-percentuais-em-2027-apesar-dos-juros.ghtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Lula veta trecho na LDO que permitia a ex-parlamentares manter controle sobre emendas",
+   "trecho": "",
+   "fonte_texto": "Estadão",
+   "cat": "economia",
+   "hora": "2027-01-01T13:54-03:00",
+   "fontes": [
+    {
+     "nome": "Estadão",
+     "link": "https://www.estadao.com.br/economia/lula-vetos-dispositivos-ldo/",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Janeiro terá chuvas acima da média no Nordeste e em áreas do Sudeste",
+   "trecho": "A previsão do Instituto Nacional de Meteorologia (Inmet) para janeiro de 2027 indica chuvas acima da média na região Nordeste, em áreas do Sudeste e nos estados de Tocantins, Goiás, Mato Grosso do Sul e Minas Gerais. Na região Sul, as precipitações devem ocorrer de forma…",
+   "fonte_texto": "Valor Econômico",
+   "cat": "economia",
+   "hora": "2027-01-01T13:49-03:00",
+   "fontes": [
+    {
+     "nome": "Valor Econômico",
+     "link": "https://valor.globo.com/brasil/noticia/2027/01/01/janeiro-ter-chuvas-acima-da-mdia-no-nordeste-e-em-reas-do-sudeste.ghtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Resoluções de 1º de janeiro são cumpridas por 6 em cada 10 pessoas após um ano, mostra estudo sueco",
+   "trecho": "A ideia de que promessas de Ano-Novo estão condenadas ao fracasso nem sempre é verdade. Pesquisas sugerem que a continuidade depende menos de uma disciplina impecável do que da capacidade de retomar hábitos após deslizes e encontrar satisfação na rotina. Entre relatos de quem…",
+   "fonte_texto": "RFI Brasil",
+   "cat": "mundo",
+   "hora": "2027-01-01T13:47-03:00",
+   "fontes": [
+    {
+     "nome": "RFI Brasil",
+     "link": "https://www.rfi.fr/br/europa/20270101-resolu%C3%A7%C3%B5es-de-1%C2%BA-de-janeiro-s%C3%A3o-cumpridas-por-6-em-cada-10-pessoas-ap%C3%B3s-um-ano-mostra-estudo-sueco",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Cuba e Nicarágua dependem da China para sistemas não tripulados, diz inteligência dos EUA",
+   "trecho": "Cuba e Nicarágua dependem fortemente da China para desenvolver sistemas não tripulados, de acordo com informações de inteligência dos Estados Unidos desclassificadas obtidas pela Reuters nesta sexta-feira. Matéria exclusiva para assinantes. Para ter acesso completo, acesse o…",
+   "fonte_texto": "Valor Econômico",
+   "cat": "economia",
+   "hora": "2027-01-01T13:34-03:00",
+   "fontes": [
+    {
+     "nome": "Valor Econômico",
+     "link": "https://valor.globo.com/mundo/noticia/2027/01/01/cuba-e-nicargua-dependem-da-china-para-sistemas-no-tripulados-diz-inteligncia-dos-eua.ghtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "São Paulo confirma a contratação do técnico Rafael Guanaes",
+   "trecho": "O São Paulo anunciou nesta sexta-feira (1º) a contratação do técnico Rafael Guanaes, ex-Mirassol. A chegada do novo treinador, que assume o posto no lugar de Dorival Júnior , já havia sido encaminhada desde o fim do ano passado pelo novo presidente do clube, Marcelo Portugal…",
+   "fonte_texto": "Folha",
+   "cat": "esportes",
+   "hora": "2027-01-01T13:30-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/esporte/rss091/*https://www1.folha.uol.com.br/esporte/2027/01/sao-paulo-confirma-a-contratacao-do-tecnico-rafael-guanaes.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Petrobras anuncia queda de 20,9% no preço do QAV para distribuidoras",
+   "trecho": "O querosene de aviação (QAV) comercializado pela Petrobras começa o novo ano 20,9% mais barato, informou a empresa nesta sexta-feira (1º). Leia mais (01/01/2027 - 13h29)",
+   "fonte_texto": "Folha",
+   "cat": "economia",
+   "hora": "2027-01-01T13:29-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2027/01/petrobras-anuncia-queda-de-209-no-preco-do-qav-para-distribuidoras.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "União Europeia proíbe importação de gás natural liquefeito da Rússia",
+   "trecho": "Proibição da entrada de GNL russo transportado por navios entrou em vigor nesta sexta. UE tem como próximo alvo importações por gasodutos. Europeus tentam reduzir dependência da Rússia e negar receitas para o Kremlin",
+   "fonte_texto": "DW Brasil",
+   "cat": "mundo",
+   "hora": "2027-01-01T13:24-03:00",
+   "fontes": [
+    {
+     "nome": "DW Brasil",
+     "link": "https://www.dw.com/pt-br/união-europeia-proíbe-importação-de-gás-natural-liquefeito-da-rússia/a-80332259?maca=bra-rss-br-all-1030-rdf",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Resultados eleitorais históricos levam novas figuras ao poder nos EUA",
+   "trecho": "Uma onda histórica de mulheres, minorias e outros políticos sub-representados de ambos os partidos está assumindo cargos no Congresso e nas assembleias legislativas estaduais nos Estados Unidos, remodelando a liderança política americana após uma eleição que deu aos democratas o…",
+   "fonte_texto": "Valor Econômico",
+   "cat": "economia",
+   "hora": "2027-01-01T13:19-03:00",
+   "fontes": [
+    {
+     "nome": "Valor Econômico",
+     "link": "https://valor.globo.com/mundo/noticia/2027/01/01/resultados-eleitorais-histricos-levam-novas-figuras-ao-poder-nos-eua.ghtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Papelaria ganha espaço no mercado de presentes",
+   "trecho": "Cadernos, estojos, agendas e acessórios de papelaria estão ganhando novas formas, cores e propostas. Tradicionalmente associados à rotina escolar e ao ambiente de trabalho, esses produtos passam a incorporar elementos de design, estampas marcantes e características autorais…",
+   "fonte_texto": "Valor Econômico",
+   "cat": "economia",
+   "hora": "2027-01-01T13:15-03:00",
+   "fontes": [
+    {
+     "nome": "Valor Econômico",
+     "link": "https://valor.globo.com/patrocinado/dino/noticia/2027/01/01/papelaria-ganha-espaco-no-mercado-de-presentes-1.ghtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Temporais avançam pelo Sul e Centro-Oeste no primeiro fim de semana de 2027",
+   "trecho": "O primeiro fim de semana de 2027 será marcado pela combinação de temperaturas elevadas e pancadas de chuva em diferentes regiões do Brasil. No Sul, Santa Catarina e Paraná têm maior potencial para temporais no sábado (2/1), enquanto as instabilidades avançam sobre o Rio Grande…",
+   "fonte_texto": "Globo Rural",
+   "cat": "agro",
+   "hora": "2027-01-01T13:13-03:00",
+   "fontes": [
+    {
+     "nome": "Globo Rural",
+     "link": "https://globorural.globo.com/previsao-do-tempo/noticia/2027/01/temporais-avancam-pelo-sul-e-centro-oeste-no-primeiro-fim-de-semana-de-2027.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Atacante brasileiro do Mamelodi, Arthur Sales morre aos 24 anos",
+   "trecho": "O atacante brasileiro Arthur Sales, de 24 anos, do Mamelodi Sundowns, morreu nesta sexta-feira (1º), informou o clube sul-africano em comunicado nas redes sociais. Leia mais (01/01/2027 - 13h12)",
+   "fonte_texto": "Folha",
+   "cat": "esportes",
+   "hora": "2027-01-01T13:12-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/esporte/rss091/*https://www1.folha.uol.com.br/esporte/2027/01/atacante-brasileiro-do-mamelodi-morre-aos-24-anos.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "China foi país que mais deu presentes a Lula neste mandato, e Rússia foi a única a dar vodcas",
+   "trecho": "Um quadro bordado de fios de seda com a imagem oficial do presidente Lula (PT) . Esse foi um dos cerca de 30 presentes dados ao petista neste mandato pela China , o país que mais presenteou o chefe do Executivo brasileiro ao longo dos últimos quatro anos. Leia mais (01/01/2027…",
+   "fonte_texto": "Folha",
+   "cat": "politica",
+   "hora": "2027-01-01T13:00-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2027/01/china-foi-pais-que-mais-deu-presentes-a-lula-neste-mandato-e-russia-foi-a-unica-a-dar-vodkas.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Vetos de Lula à LDO atingem orçamento e seguro rural",
+   "trecho": "Os vetos do presidente Luiz Inácio Lula da Silva à Lei de Diretrizes Orçamentárias (LDO) de 2027 atingem diretamente o orçamento e os mecanismos de proteção do agronegócio, segundo a Confederação da Agricultura e Pecuária do Brasil (CNA). A Lei 15.623/2026 e os vetos foram…",
+   "fonte_texto": "Globo Rural",
+   "cat": "agro",
+   "hora": "2027-01-01T12:57-03:00",
+   "fontes": [
+    {
+     "nome": "Globo Rural",
+     "link": "https://globorural.globo.com/politica/noticia/2027/01/vetos-lula-ldo-atingem-orcamento-mecanismos-protecao-agro.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Geração de eletricidade em Itaipu cresce 11% em 2026",
+   "trecho": "A usina hidrelétrica Itaipu Nacional encerrou 2026 com uma geração de 81,1 milhões de megawatt-hora (MWh), montante 11,3% superior a 2025. De acordo com o empreendimento, dividido entre Brasil e Paraguai, é o melhor resultado nos últimos três anos. O desempenho foi impulsionado…",
+   "fonte_texto": "Valor Econômico",
+   "cat": "economia",
+   "hora": "2027-01-01T12:55-03:00",
+   "fontes": [
+    {
+     "nome": "Valor Econômico",
+     "link": "https://valor.globo.com/brasil/noticia/2027/01/01/gerao-de-eletricidade-em-itaipu-cresce-11-pontos-percentuais-em-2026.ghtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Inspiradas nas 'batalhas de aura', disputas ligadas à machosfera preocupam a polícia britânica",
+   "trecho": "A multiplicação de encontros de jovens para participar das chamadas mog battles, em áreas centrais de grandes cidades britânicas, vem despertando a preocupação da polícia do Reino Unido. Inspiradas nas \"batalhas de aura\", essas disputas de aparência física estão associadas ao…",
+   "fonte_texto": "RFI Brasil",
+   "cat": "mundo",
+   "hora": "2027-01-01T12:54-03:00",
+   "fontes": [
+    {
+     "nome": "RFI Brasil",
+     "link": "https://www.rfi.fr/br/europa/20270101-inspiradas-nas-batalhas-de-aura-disputas-ligadas-%C3%A0-machosfera-preocupam-a-pol%C3%ADcia-brit%C3%A2nica",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Fux propõe acabar com Turmas no STF e submeter todas decisões ao plenário",
+   "trecho": "O ministro Luiz Fux, do Supremo Tribunal Federal (STF), apresentou na quinta-feira uma proposta de alteração do regimento interno do tribunal para acabar com as turmas e obrigar os ministros a submeterem decisões liminares ao plenário da Corte. Fux também propôs que, em casos de…",
+   "fonte_texto": "Valor Econômico",
+   "cat": "economia",
+   "hora": "2027-01-01T12:44-03:00",
+   "fontes": [
+    {
+     "nome": "Valor Econômico",
+     "link": "https://valor.globo.com/politica/noticia/2027/01/01/fux-prope-acabar-com-turmas-no-stf-e-submeter-todas-decises-ao-plenrio.ghtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Temperatura em SP deve superar os 30°C no 1º dia de 2027, com condições para pancadas de chuva",
+   "trecho": "A cidade de São Paulo deve voltar a ver os termômetros marcarem mais de 30°C nesta sexta-feira (1º), a exemplo dos últimos dias de 2026, quando houve calor recorde. Conforme o Centro de Gerenciamento de Emergências (CGE), da prefeitura, uma frente fria passa muito afastada da…",
+   "fonte_texto": "Valor Econômico",
+   "cat": "economia",
+   "hora": "2027-01-01T12:40-03:00",
+   "fontes": [
+    {
+     "nome": "Valor Econômico",
+     "link": "https://valor.globo.com/brasil/noticia/2027/01/01/temperatura-em-sp-deve-superar-os-30c-no-1o-dia-de-2027-com-condicoes-para-pancadas-de-chuva.ghtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Desejos para 2027 no esporte",
+   "trecho": "Nina é fã de esportes. E minha afilhada não é apenas torcedora. Ela já praticou vários, é fera no futebol e no tênis , seus preferidos no momento. Aos 11 anos de idade, conversa comigo em alto nível sobre competições internacionais, sabe mais do que muitos adultos, frequenta…",
+   "fonte_texto": "Folha",
+   "cat": "esportes",
+   "hora": "2027-01-01T12:24-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/esporte/rss091/*https://www1.folha.uol.com.br/colunas/marina-izidro/2027/01/desejos-para-2027-no-esporte.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Restrições dos EUA a chips destinados à China devem virar lei, elevando risco de novas tensões comerciais",
+   "trecho": "Novas e abrangentes restrições ao acesso da China a tecnologias americanas sensíveis para a fabricação de chips de computador devem virar lei se o presidente Donald Trump cumprir a promessa de não vetar a medida. A iniciativa pode reacender as tensões comerciais entre as duas…",
+   "fonte_texto": "Folha",
+   "cat": "economia",
+   "hora": "2027-01-01T12:18-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2027/01/restricoes-dos-eua-a-chips-destinados-a-china-devem-virar-lei-elevando-risco-de-novas-tensoes-comerciais.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Você pode ver todos os documentários e, ainda assim, não aprender nada",
+   "trecho": "Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
+   "fonte_texto": "Valor Econômico",
+   "cat": "economia",
+   "hora": "2027-01-01T12:15-03:00",
+   "fontes": [
+    {
+     "nome": "Valor Econômico",
+     "link": "https://valor.globo.com/opiniao/coluna/voce-pode-ver-todos-os-documentarios-e-ainda-assim-nao-aprender-nada.ghtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Primeira manhã de 2027 no Rio tem quase 40 mil clientes da Light sem energia",
+   "trecho": "Na primeira manhã de 2027, quase 40 mil clientes da Light no Rio estavam sem energia. De acordo com o mapa de ocorrências da distribuidora das 19h33, dado mais recente disponível, ainda há 36 mil unidades consumidoras na capital fluminense sem luz. O bairro de Copacabana, na…",
+   "fonte_texto": "Valor Econômico",
+   "cat": "economia",
+   "hora": "2027-01-01T12:05-03:00",
+   "fontes": [
+    {
+     "nome": "Valor Econômico",
+     "link": "https://valor.globo.com/brasil/noticia/2027/01/01/primeira-manh-de-2027-no-rio-tem-quase-40-mil-clientes-da-light-sem-energia.ghtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Cartões de crédito terão novas regras a partir de janeiro",
+   "trecho": "As instituições financeiras terão novas obrigações para acompanhar o uso do crédito rotativo do cartão a partir desta sexta-feira, 1º de janeiro. A mudança está prevista em resolução publicada pelo Banco Central (BC) em novembro . A medida integra um pacote do BC para conter o…",
+   "fonte_texto": "Agência Brasil",
+   "cat": "economia",
+   "hora": "2027-01-01T12:01-03:00",
+   "fontes": [
+    {
+     "nome": "Agência Brasil",
+     "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/cartoes-de-credito-terao-novas-regras-partir-de-janeiro",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Chefe da PRF já discute nomes para equipe e articula permanência no cargo no Lula 4",
+   "trecho": "Diante da possível mudança nos comandos das corporações policiais no Lula 4, o atual diretor-geral da PRF ( Polícia Rodoviária Federal ), Antônio Fernando Souza, se articula para permanecer no cargo e já discute eventuais nomes para compor a nova equipe. Leia mais (01/01/2027…",
+   "fonte_texto": "Folha",
+   "cat": "politica",
+   "hora": "2027-01-01T12:00-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2027/01/chefe-da-prf-ja-discute-nomes-para-equipe-e-articula-permanencia-no-cargo-no-lula-4.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Estudo aponta revolução de 1959, e não embargo, como principal causa da queda do PIB de Cuba",
+   "trecho": "Se Cuba não tivesse passado pela revolução em 1959 e pelo embargo econômico imposto pelos Estados Unidos nos anos seguintes, o PIB (Produto Interno Bruto) per capita da ilha seria maior, mesmo sem o apoio econômico da União Soviética, de acordo com um estudo publicado no Journal…",
+   "fonte_texto": "Folha",
+   "cat": "economia",
+   "hora": "2027-01-01T12:00-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2027/01/estudo-aponta-revolucao-de-1959-e-nao-embargo-como-principal-causa-da-queda-do-pib-de-cuba.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Conheça o Reels da Silva, personagem viral que ironiza os políticos influencers",
+   "trecho": "",
+   "fonte_texto": "Estadão",
+   "cat": "politica",
+   "hora": "2027-01-01T12:00-03:00",
+   "fontes": [
+    {
+     "nome": "Estadão",
+     "link": "https://www.estadao.com.br/politica/conheca-o-reels-da-silva-personagem-viral-que-ironiza-os-politicos-influencers/",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Gaúchos pedalam 2 mil km do RS ao DF para acompanhar a posse de Lula",
+   "trecho": "A posse para o quarto mandato do presidente Luiz Inácio Lula da Silva, em Brasília, se aproxima. Pela primeira vez, a cerimônia cívico-popular será realizada em 5 de janeiro, e não no 1º dia do ano, em razão de mudanças na Constituição aprovadas em 2021. A Secretaria de Estado…",
+   "fonte_texto": "Agência Brasil",
+   "cat": "politica",
+   "hora": "2027-01-01T12:00-03:00",
+   "fontes": [
+    {
+     "nome": "Agência Brasil",
+     "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2027-01/gauchos-pedalam-2-mil-km-do-rs-ao-df-para-acompanhar-posse-de-lula",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Reino Unido proíbe venda de tabaco a nascidos a partir de 2009, mesmo após os 18 anos",
+   "trecho": "O Reino Unido passou a proibir, nesta sexta-feira (1º), a venda de cigarros e outros produtos derivados do tabaco a pessoas nascidas a partir de 1º de janeiro de 2009, mesmo depois de completarem 18 anos. A medida, uma das mais rigorosas do mundo, visa impedir que novas gerações…",
+   "fonte_texto": "RFI Brasil",
+   "cat": "mundo",
+   "hora": "2027-01-01T12:00-03:00",
+   "fontes": [
+    {
+     "nome": "RFI Brasil",
+     "link": "https://www.rfi.fr/br/europa/20270101-reino-unido-pro%C3%ADbe-venda-de-tabaco-a-nascidos-a-partir-de-2009-mesmo-ap%C3%B3s-os-18-anos",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Ataques israelenses deixam maior número de vítimas em Gaza em um dia sob Eisenkot",
+   "trecho": "Ataques israelenses em Gaza mataram pelo menos 20 pessoas nesta sexta-feira, segundo autoridades palestinas, o maior número de mortos em um único dia desde que o primeiro-ministro israelense, Gadi Eisenkot, assumiu o cargo, em 10 de dezembro. Um bombardeio de artilharia atingiu…",
+   "fonte_texto": "Valor Econômico",
+   "cat": "economia",
+   "hora": "2027-01-01T11:59-03:00",
+   "fontes": [
+    {
+     "nome": "Valor Econômico",
+     "link": "https://valor.globo.com/mundo/noticia/2027/01/01/ataques-israelenses-matam-ao-menos-18-em-gaza-maior-nmero-de-vtimas-em-um-dia-sob-eisenkot.ghtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Raúl Castro afirma que Cuba 'superará os obstáculos', enquanto Trump diz que os Castros podem deixar o país",
+   "trecho": "Raúl Castro faz primeira declaração desde ataque contra Havana; nos EUA, veículos de comunicação informaram que avaliações da inteligência americana concluíram que as armas cubanas não seriam capazes de atingir o país.",
+   "fonte_texto": "BBC News Brasil",
+   "cat": "mundo",
+   "hora": "2027-01-01T11:52-03:00",
+   "fontes": [
+    {
+     "nome": "BBC News Brasil",
+     "link": "https://www.bbc.com/portuguese/articles/cmgjj82nz1wyo?at_medium=RSS&at_campaign=rss",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Excesso de bancários leva desemprego no setor a máxima histórica na Suíça",
+   "trecho": "O desemprego entre os bancários suíços atingiu uma máxima histórica, à medida que o colapso do Credit Suisse e a adoção da inteligência artificial remodelam o mercado de trabalho em um dos principais centros financeiros do mundo. Leia mais (01/01/2027 - 11h36)",
+   "fonte_texto": "Folha",
+   "cat": "economia",
+   "hora": "2027-01-01T11:36-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/financas/2027/01/excesso-de-bancarios-na-suica-desemprego-no-setor-atinge-maxima-historica.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Petrobras reduz preços médios do querosene de aviação em 20,9% a partir desta sexta",
+   "trecho": "A Petrobras anunciou uma redução média de 20,9% nos preços do querosene de aviação (QAV), o que corresponde a uma queda de R$ 1,41 por litro em relação aos valores praticados em dezembro. Os novos preços praticados para o combustível em cada uma de 13 refinarias da empresa…",
+   "fonte_texto": "Valor Econômico",
+   "cat": "economia",
+   "hora": "2027-01-01T11:22-03:00",
+   "fontes": [
+    {
+     "nome": "Valor Econômico",
+     "link": "https://valor.globo.com/brasil/noticia/2027/01/01/petrobras-reduz-precos-medios-do-querosene-de-aviacao-em-209percent-a-partir-desta-sexta.ghtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Mega da Virada 2026: confira os números sorteados; sete apostas ganharam",
+   "trecho": "Mega da Virada 2026: veja os números sorteados O sorteio da Mega da Virada 2026 foi realizado na manhã desta sexta-feira (1). Em sua 18ª edição, o concurso especial de número 3100 tem prêmio de R$ 905.097.557,01. Sete apostas acertaram as seis dezenas da Mega da Virada 2026…",
+   "fonte_texto": "G1",
+   "cat": "economia",
+   "hora": "2027-01-01T11:13-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/loterias/mega-sena/noticia/2027/01/01/mega-da-virada-2026-resultado.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Remuneração dos principais chefes de segurança cibernética dispara 50% com avanço das ameaças de IA",
+   "trecho": "A remuneração dos principais diretores de segurança da informação aumentou até 50% nos últimos três anos, em meio à disparada da demanda por executivos capazes de defender empresas de ameaças cibernéticas relacionadas à IA ( inteligência artificial ). Leia mais (01/01/2027…",
+   "fonte_texto": "Folha",
+   "cat": "economia",
+   "hora": "2027-01-01T11:11-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/ia/2027/01/remuneracao-dos-principais-chefes-de-seguranca-cibernetica-dispara-50-com-avanco-das-ameacas-de-ia.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Sete livros de autoajuda que realmente ajudam para começar 2027",
+   "trecho": "Você sofre de \"dúvida de estante\"? Muitas pessoas têm estantes abarrotadas de manuais de \"autoajuda\" que estão longe de ser tão úteis quanto seus títulos prometem. Leia mais (01/01/2027 - 11h00)",
+   "fonte_texto": "Folha",
+   "cat": "economia",
+   "hora": "2027-01-01T11:00-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2027/01/sete-livros-de-autoajuda-que-realmente-ajudam-para-comecar-2027.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "2027 será um ano melhor na opinião de 58% e pior para 21%, diz Datafolha",
+   "trecho": "Para 58% dos brasileiros, o ano que começa hoje será melhor que o anterior, segundo pesquisa Datafolha divulgada na noite de quinta-feira. Outros 21% acreditam que 2027 será pior, quase o dobro de quem respondeu dessa forma em 2026. É o percentual mais alto desde 2020, quando o…",
+   "fonte_texto": "Valor Econômico",
+   "cat": "economia",
+   "hora": "2027-01-01T11:00-03:00",
+   "fontes": [
+    {
+     "nome": "Valor Econômico",
+     "link": "https://valor.globo.com/politica/noticia/2027/01/01/2027-sera-um-ano-melhor-na-opiniao-de-58percent-e-pior-para-21percent-diz-datafolha.ghtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Gigantes da IA terão de relatar rapidamente falhas de segurança sob novas leis estaduais dos EUA",
+   "trecho": "As principais empresas de inteligência artificial do mundo terão de comunicar falhas graves de segurança aos órgãos reguladores estaduais dos EUA em até 72 horas a partir desta sexta-feira (1º), quando entraram em vigor, em Nova York e Illinois, novas leis rigorosas voltadas aos…",
+   "fonte_texto": "Folha",
+   "cat": "economia",
+   "hora": "2027-01-01T10:49-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/ia/2027/01/gigantes-da-ia-terao-de-relatar-rapidamente-falhas-de-seguranca-sob-novas-leis-estaduais-dos-eua.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Aneel marca fiscalização presencial no Rio de Janeiro após quedas de energia",
+   "trecho": "A Agência Nacional de Energia Elétrica (Aneel) informou que realizará fiscalização presencial no Rio de Janeiro entre 5 e 7 de janeiro. A decisão foi tomada depois de problemas no fornecimento na área de concessão da Light no fim de dezembro de 2026, que afetaram dezenas de…",
+   "fonte_texto": "Valor Econômico",
+   "cat": "economia",
+   "hora": "2027-01-01T10:37-03:00",
+   "fontes": [
+    {
+     "nome": "Valor Econômico",
+     "link": "https://valor.globo.com/brasil/noticia/2027/01/01/aneel-marca-fiscalizao-presencial-no-rio-de-janeiro-aps-quedas-de-energia.ghtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Grandes economias devem resistir ao impacto da IA sobre os empregos em 2027, aponta pesquisa do Financial Times",
+   "trecho": "As grandes economias devem resistir neste ano às transformações provocadas pela IA ( inteligência artificial ) sem perdas significativas de empregos, segundo uma pesquisa anual do Financial Times com economistas. Leia mais (01/01/2027 - 10h30)",
+   "fonte_texto": "Folha",
+   "cat": "economia",
+   "hora": "2027-01-01T10:30-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/ia/2027/01/grandes-economias-devem-resistir-ao-impacto-da-ia-sobre-os-empregos-em-2027-aponta-pesquisa-do-financial-times.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Rússia e Ucrânia trocam acusações de violações da trégua de Ano Novo",
+   "trecho": "A Ucrânia e a Rússia acusaram-se mutuamente nesta sexta-feira de violar milhares de vezes a trégua de Ano Novo por meio de ataques com drones e disparos de artilharia, embora não tenha havido relatos de grandes ataques aéreos. Os dois lados afirmaram estar respeitando…",
+   "fonte_texto": "Valor Econômico",
+   "cat": "economia",
+   "hora": "2027-01-01T10:23-03:00",
+   "fontes": [
+    {
+     "nome": "Valor Econômico",
+     "link": "https://valor.globo.com/mundo/noticia/2027/01/01/rssia-e-ucrnia-trocam-acusaes-de-violaes-da-trgua-de-ano-novo.ghtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Todo mundo quer acesso às salas VIP dos aeroportos, e isso é um problema",
+   "trecho": "Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
+   "fonte_texto": "Valor Econômico",
+   "cat": "economia",
+   "hora": "2027-01-01T10:15-03:00",
+   "fontes": [
+    {
+     "nome": "Valor Econômico",
+     "link": "https://valor.globo.com/opiniao/coluna/todo-mundo-quer-acesso-as-salas-vip-dos-aeroportos-e-isso-e-um-problema.ghtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Metas para 2027? Veja seis dicas de como cumpri-las",
+   "trecho": "Parar de fumar, fazer mais exercícios, alimentar-se de maneira saudável. Todos os anos traçamos grandes planos – e, muitas vezes, falhamos miseravelmente. Veja dicas de como abordar metas de maneira realista.",
+   "fonte_texto": "DW Brasil",
+   "cat": "mundo",
+   "hora": "2027-01-01T10:06-03:00",
+   "fontes": [
+    {
+     "nome": "DW Brasil",
+     "link": "https://www.dw.com/pt-br/metas-para-2027-veja-seis-dicas-de-como-cumpri-las/a-67883962?maca=bra-rss-br-all-1030-rdf",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "2027 começa com 17 brasileiros já classificados para o Olympia; confira os nomes",
+   "trecho": "2027 começou nesta sexta-feira (1º) e a edição deste ano do Olympia , o torneio mais renomado do fisiculturismo, já tem 17 atletas brasileiros classificados. Leia mais (01/01/2027 - 10h00)",
+   "fonte_texto": "Folha",
+   "cat": "esportes",
+   "hora": "2027-01-01T10:00-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/esporte/rss091/*https://www1.folha.uol.com.br/blogs/musculo/2027/01/2027-comeca-com-17-brasileiros-ja-classificados-para-o-olympia-confira-os-nomes.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Começam a valer as novas regras para licença-paternidade. Entenda",
+   "trecho": "Já estão valendo, neste mês de janeiro, as novas regras para a ampliação gradual da licença-paternidade, que passou de cinco para dez dias e poderá chegar a 20 dias em 2029. A nova legislação também institui estabilidade provisória ao trabalhador e transfere o pagamento do…",
+   "fonte_texto": "Valor Econômico",
+   "cat": "economia",
+   "hora": "2027-01-01T10:00-03:00",
+   "fontes": [
+    {
+     "nome": "Valor Econômico",
+     "link": "https://valor.globo.com/legislacao/noticia/2027/01/01/comecam-a-valer-as-novas-regras-para-licenca-paternidade-entenda.ghtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Petróleo disparou mais de 40% em 2026, impulsionado pela guerra no Oriente Médio",
+   "trecho": "Os preços do petróleo subiram nesta quinta-feira (31), em meio a temores de que os Estados Unidos voltem a atacar o Irã , em um conflito que levou o petróleo a encerrar 2026 com uma valorização superior a 40%. Leia mais (01/01/2027 - 09h33)",
+   "fonte_texto": "Folha",
+   "cat": "economia",
+   "hora": "2027-01-01T09:33-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2027/01/petroleo-disparou-mais-de-40-em-2026-impulsionado-pela-guerra-no-oriente-medio.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Lituânia assume presidência rotativa da União Europeia e prioriza segurança e defesa",
+   "trecho": "A Lituânia assume nesta sexta-feira (1º) a presidência rotativa do Conselho da União Europeia, sucedendo à Irlanda. Até 30 de junho de 2027, o país báltico pretende colocar a segurança e a defesa no centro das discussões do bloco, com atenção especial à guerra na Ucrânia e à…",
+   "fonte_texto": "RFI Brasil",
+   "cat": "mundo",
+   "hora": "2027-01-01T09:21-03:00",
+   "fontes": [
+    {
+     "nome": "RFI Brasil",
+     "link": "https://www.rfi.fr/br/europa/20270101-litu%C3%A2nia-assume-presid%C3%AAncia-rotativa-da-uni%C3%A3o-europeia-e-prioriza-seguran%C3%A7a-e-defesa",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "EUA elevam tarifa sobre carros canadenses e intensificam guerra comercial",
+   "trecho": "O presidente dos Estados Unidos , Donald Trump , elevou nesta quinta-feira (31) as tarifas sobre veículos de passeio e peças automotivas do Canadá de 25% para 35%, informou a Casa Branca, reacendendo uma guerra comercial latente com o país vizinho, mas sem chegar a dobrar as…",
+   "fonte_texto": "Folha",
+   "cat": "economia",
+   "hora": "2027-01-01T09:14-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2027/01/eua-elevam-tarifa-sobre-carros-canadenses-e-intensificam-guerra-comercial.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Famílias buscam babá com disponibilidade para viajar",
+   "trecho": "Com a chegada das férias de janeiro, a disponibilidade para viajar passou a aparecer em anúncios de famílias que procuram babá. Entre os pedidos publicados em dezembro há ida à praia, viagens pelo Brasil e roteiros internacionais ao longo do ano. O motivo costuma ser prático. Na…",
+   "fonte_texto": "Valor Econômico",
+   "cat": "economia",
+   "hora": "2027-01-01T09:00-03:00",
+   "fontes": [
+    {
+     "nome": "Valor Econômico",
+     "link": "https://valor.globo.com/patrocinado/dino/noticia/2027/01/01/familias-buscam-baba-com-disponibilidade-para-viajar-1.ghtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "O que aprendi ao analisar 26 mil arrependimentos de pessoas ao redor do mundo — e as lições para ter um 2027 melhor",
+   "trecho": "Quando Daniel Pink começou a se perguntar o que fazer com seus próprios arrependimentos, percebeu que precisava investigar essa emoção. Descobriu que ela é 'a mais incompreendida, mas potencialmente a mais valiosa'.",
+   "fonte_texto": "BBC News Brasil",
+   "cat": "mundo",
+   "hora": "2027-01-01T08:54-03:00",
+   "fontes": [
+    {
+     "nome": "BBC News Brasil",
+     "link": "https://www.bbc.com/portuguese/articles/cqdrrgmjnk82o?at_medium=RSS&at_campaign=rss",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Alemanha: réveillon tem mais de 400 prisões e 2 mortos por fogos",
+   "trecho": "Noite de Ano-Novo foi mais uma vez marcada por fogos lançados contra pedestres e equipes de emergência, incêndios e feridos por artefatos pirotécnicos.",
+   "fonte_texto": "DW Brasil",
+   "cat": "mundo",
+   "hora": "2027-01-01T08:34-03:00",
+   "fontes": [
+    {
+     "nome": "DW Brasil",
+     "link": "https://www.dw.com/pt-br/alemanha-réveillon-tem-mais-de-400-prisões-e-2-mortos-por-fogos/a-80330778?maca=bra-rss-br-all-1030-rdf",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Alemanha começa a investir na futura aposentadoria de crianças a partir dos 6 anos",
+   "trecho": "Entra em vigor nesta sexta-feira (1) na Alemanha uma reforma que pretende mudar o jeito como as pessoas se preparam para a aposentadoria. Entre as medidas está a criação de um programa de previdência privada para crianças a partir dos seis anos de idade. O objetivo do pacote é…",
+   "fonte_texto": "RFI Brasil",
+   "cat": "mundo",
+   "hora": "2027-01-01T08:25-03:00",
+   "fontes": [
+    {
+     "nome": "RFI Brasil",
+     "link": "https://www.rfi.fr/br/podcasts/linha-direta/20270101-alemanha-come%C3%A7a-a-investir-na-futura-aposentadoria-de-crian%C3%A7as-a-partir-dos-6-anos",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Ecovias integra gestão de 2.459 km de rodovias em Uberlândia",
+   "trecho": "A gestão de 2.459 quilômetros de rodovias federais passa a contar com uma estrutura integrada de inteligência operacional em Uberlândia (MG). O Núcleo de Inteligência Operacional (NIOP MG), implantado pelo Grupo EcoRodovias, reúne as operações da Ecovias Minas Goiás, Ecovias…",
+   "fonte_texto": "Valor Econômico",
+   "cat": "economia",
+   "hora": "2027-01-01T08:00-03:00",
+   "fontes": [
+    {
+     "nome": "Valor Econômico",
+     "link": "https://valor.globo.com/patrocinado/dino/noticia/2027/01/01/ecovias-integra-gestao-de-2459-km-de-rodovias-em-uberlandia-1.ghtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Como o Rio tem seduzido chefs estrangeiros",
+   "trecho": "Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
+   "fonte_texto": "Valor Econômico",
+   "cat": "economia",
+   "hora": "2027-01-01T08:00-03:00",
+   "fontes": [
+    {
+     "nome": "Valor Econômico",
+     "link": "https://valor.globo.com/eu-e/noticia/2027/01/01/como-o-rio-tem-seduzido-chefs-estrangeiros.ghtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Raúl Castro rompe silêncio após ataque dos EUA a Cuba, e Irã nega fornecimento de armas à ilha",
+   "trecho": "Em mensagem de Ano-Novo, Raúl Castro se pronunciou pela primeira vez desde o ataque dos Estados Unidos a Cuba e afirmou que o país será capaz de \"superar todos os obstáculos\". O Irã, por sua vez, negou ter fornecido ajuda militar à ilha, contrariando as acusações do governo…",
+   "fonte_texto": "RFI Brasil",
+   "cat": "mundo",
+   "hora": "2027-01-01T08:00-03:00",
+   "fontes": [
+    {
+     "nome": "RFI Brasil",
+     "link": "https://www.rfi.fr/br/mundo/20270101-ra%C3%BAl-castro-rompe-sil%C3%AAncio-ap%C3%B3s-ataque-dos-eua-a-cuba-e-ir%C3%A3-nega-fornecimento-de-armas-%C3%A0-ilha",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "EUA tentaram derrubar governos 23 vezes na América Latina durante a Guerra Fria; Brasil está na lista",
+   "trecho": "Protesto contra os ataques dos EUA à Venezuela e a prisão de Nicolás Maduro na cidade de Nova York REUTERS/Jeenah Moon Recente ataque dos Estados Unidos a Cuba é mais um capítulo de uma longa história de intervenções militares e influência política americana na região, que…",
+   "fonte_texto": "G1",
+   "cat": "mundo",
+   "hora": "2027-01-01T07:45-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/mundo/noticia/2027/01/01/o-historico-de-intervencoes-dos-eua-na-america-latina.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Como a América Latina volta a se dividir por causa dos EUA e de Cuba",
+   "trecho": "O ataque dos EUA a Cuba, na madrugada da última segunda-feira, reacendeu uma antiga divisão política na América Latina em torno da hostilidade entre os dois países.",
+   "fonte_texto": "BBC News Brasil",
+   "cat": "mundo",
+   "hora": "2027-01-01T07:43-03:00",
+   "fontes": [
+    {
+     "nome": "BBC News Brasil",
+     "link": "https://www.bbc.com/portuguese/articles/cr1eeg8p91xjo?at_medium=RSS&at_campaign=rss",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Ano Novo 2027: veja a virada no Brasil e no mundo",
+   "trecho": "Confira imagens e vídeos das celebrações de réveillon pelo mundo.",
+   "fonte_texto": "G1",
+   "cat": "mundo",
+   "hora": "2027-01-01T07:21-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/mundo/ao-vivo/ano-novo-2027.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Maioria das empresas não planeja sucessão da alta liderança, diz pesquisa",
+   "trecho": "As novas agendas de trabalho dos CIOs (diretores de tecnologia), que englobam mais tarefas ligadas à inteligência artificial (IA), riscos cibernéticos e transformações tecnológicas, estão mudando o papel desses executivos com mais rapidez do que as políticas de sucessão e…",
+   "fonte_texto": "Valor Econômico",
+   "cat": "economia",
+   "hora": "2027-01-01T07:15-03:00",
+   "fontes": [
+    {
+     "nome": "Valor Econômico",
+     "link": "https://valor.globo.com/carreira/noticia/2027/01/01/maioria-das-empresas-nao-planeja-sucessao-da-alta-lideranca-diz-pesquisa.ghtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Reino Unido é o primeiro país da Europa a proibir venda de cigarros para as novas gerações",
+   "trecho": "Integração na Universidade; Projeto 'Livre de Fumar'; Uberlândia; UFU TV Integração/Reprodução O Reino Unido passou a proibir, nesta sexta-feira (1º), a venda de cigarros e outros produtos de tabaco para qualquer pessoa nascida a partir de 1º de janeiro de 2009, mesmo depois de…",
+   "fonte_texto": "G1",
+   "cat": "mundo",
+   "hora": "2027-01-01T07:13-03:00",
+   "fontes": [
+    {
+     "nome": "G1",
+     "link": "https://g1.globo.com/mundo/noticia/2027/01/01/reino-unido-proibe-venda-de-cigarros.ghtml",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Trabuco é peça-chave para valorização do real em 2027, dizem gigantes gestoras globais",
+   "trecho": "Luiz Carlos Trabuco é o nome mais citado por grandes gestoras globais e bancos internacionais nos comentários sobre a perspectiva do câmbio brasileiro em 2027. Segundo as casas, o calcanhar de Aquiles do país continuará sendo o endividamento público, e é justamente o ministro…",
+   "fonte_texto": "Valor Econômico",
+   "cat": "economia",
+   "hora": "2027-01-01T07:00-03:00",
+   "fontes": [
+    {
+     "nome": "Valor Econômico",
+     "link": "https://valor.globo.com/financas/intraday/post/2027/01/trabuco-e-peca-chave-para-valorizacao-do-real-em-2027-dizem-gigantes-gestoras-globais.ghtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Após Réveillon com multidão em Paris, França enfrenta tempestade com ventos de até 130 km/h",
+   "trecho": "A festa de Réveillon na avenida Champs-Élysées, em Paris, atraiu centenas de milhares de pessoas, apesar da longa espera sob frio e vento, às vésperas da chegada da tempestade Éric à França, nesta sexta-feira (1º). Ao todo, mais de 60% do território francês está em alerta…",
+   "fonte_texto": "RFI Brasil",
+   "cat": "mundo",
+   "hora": "2027-01-01T06:06-03:00",
+   "fontes": [
+    {
+     "nome": "RFI Brasil",
+     "link": "https://www.rfi.fr/br/fran%C3%A7a/20270101-ap%C3%B3s-r%C3%A9veillon-com-multid%C3%A3o-em-paris-fran%C3%A7a-enfrenta-tempestade-com-ventos-de-at%C3%A9-130-km-h",
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "titulo": "Bolsonaristas criticam deputado do PL que disputa Câmara contra Motta",
+   "trecho": "Deputados federais do PL têm feito críticas ao colega de bancada Luiz Philippe de Orleans e Bragança (PL-SP), candidato à Presidência da Câmara contra Hugo Motta ( Republicanos -PB). Leia mais (01/01/2027 - 06h00)",
+   "fonte_texto": "Folha",
+   "cat": "politica",
+   "hora": "2027-01-01T06:00-03:00",
+   "fontes": [
+    {
+     "nome": "Folha",
+     "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2027/01/bolsonaristas-criticam-deputado-do-pl-que-disputa-camara-contra-motta.shtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "Calendário da inovação 2027: veja quais são os principais eventos de tecnologia e negócios deste ano",
+   "trecho": "A agenda de 2027 promete ser movimentada para os setores de tecnologia, inovação e negócios. Ao longo do ano, conferências, feiras e encontros no Brasil e no exterior vão reunir empresas, pesquisadores, investidores e empreendedores para apresentar novidades, debater tendências…",
+   "fonte_texto": "Valor Econômico",
+   "cat": "economia",
+   "hora": "2027-01-01T06:00-03:00",
+   "fontes": [
+    {
+     "nome": "Valor Econômico",
+     "link": "https://valor.globo.com/inovacao/noticia/2027/01/01/calendario-da-inovacao-2027-veja-quais-sao-os-principais-eventos-de-tecnologia-e-negocios-deste-ano.ghtml",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "titulo": "De onde vem a água do coco?",
+   "trecho": "A água de coco não vem da chuva que entra pela casca, nem é armazenada no fruto por alguma abertura. Ela chega pela própria planta, que absorve água do solo pelas raízes e a transporta por tecidos vasculares até os frutos em desenvolvimento. Dentro do coco, o líquido faz parte…",
+   "fonte_texto": "Globo Rural",
+   "cat": "agro",
+   "hora": "2027-01-01T06:00-03:00",
+   "fontes": [
+    {
+     "nome": "Globo Rural",
+     "link": "https://globorural.globo.com/agricultura/hortifruti/noticia/2027/01/de-onde-vem-a-agua-do-coco.ghtml",
+     "paywall": false
+    }
+   ]
+  }
+ ],
+ "fontes_indisponiveis": [],
+ "fontes_consultadas": [
+  "A Tarde",
+  "Agência Brasil",
+  "BBC News Brasil",
+  "CNN Brasil",
+  "Canal Rural",
+  "DW Brasil",
+  "Estadão",
+  "Folha",
+  "G1",
+  "G1 Bahia",
+  "Globo Rural",
+  "Poder360",
+  "RFI Brasil",
+  "Tecnoblog",
+  "Valor Econômico",
+  "ge"
+ ],
+ "total_noticias_lidas": 422
+}
